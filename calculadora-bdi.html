@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de BDI 2027: Simples, presumido e CBS</title>
+<meta name="description" content="Calcule o BDI pela fórmula do TCU e veja o preço da obra antes e depois de 1º de março de 2027, quando a CBS entra no lugar de PIS e Cofins. Grátis.">
+<link rel="canonical" href="https://lucascdcarmo-byte.github.io/calculadora-bdi.html">
+<meta property="og:title" content="Calculadora de BDI 2027: Simples, presumido e CBS">
+<meta property="og:description" content="Calcule o BDI pela fórmula do TCU e veja o preço da obra antes e depois de 1º de março de 2027, quando a CBS entra no lugar de PIS e Cofins. Grátis.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://lucascdcarmo-byte.github.io/calculadora-bdi.html">
+<meta property="og:site_name" content="Lucas Correia do Carmo">
+<meta property="og:image" content="https://lucascdcarmo-byte.github.io/og-calculadora-bdi.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Calculadora de BDI 2027: Simples, presumido e CBS">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/condensada-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=75623edc">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de BDI","description":"Calcule o BDI pela fórmula do TCU e veja o preço da obra antes e depois de 1º de março de 2027, quando a CBS entra no lugar de PIS e Cofins. Grátis.","url":"https://lucascdcarmo-byte.github.io/calculadora-bdi.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Lucas Correia do Carmo","jobTitle":"Engenheiro civil e perito judicial"}}</script>
+</head>
+<body>
+<header class="topo"><div class="l"><b><a href="./">Lucas Correia do Carmo</a></b><nav aria-label="Principal"><a href="ross-heidecke.html">Ross-Heidecke</a><a href="tratamento-por-fatores.html"><span class="d">Tratamento por </span><span class="m">fatores</span></a><a href="como-ser-perito-judicial.html">Perito judicial</a><a href="orcamento-de-obra-sinapi.html" aria-current="page">Orçamento</a><a href="./#cursos">Cursos</a></nav></div></header>
+<main>
+<div class="abre l"><h1>Calculadora de BDI</h1><p>Informe o custo da obra e o regime da empresa. Você recebe o BDI, o preço e o que muda em 1º de março de 2027, quando a CBS entra no lugar de PIS e Cofins.</p></div>
+<div class="q"><div class="g">
+<form class="ent" onsubmit="return false">
+<label class="c"><span>Custo direto da obra (R$)</span><input id="custo" inputmode="decimal" value="100.000,00"><small>Material, mão de obra com encargos, equipamento e administração local.</small></label>
+<label class="c"><span>Regime da empresa</span><select id="regime"><option value="r" selected>Lucro presumido ou real</option><option value="s">Simples Nacional, Anexo IV</option></select></label>
+<div id="so-simples" hidden><label class="c"><span>Receita dos últimos 12 meses (R$)</span><input id="receita" inputmode="decimal" value="600.000,00"><small id="efetiva"></small></label></div>
+<div id="so-regular"><label class="c"><span>Cliente</span><select id="cliente"><option value="p" selected>Pessoa física, condomínio ou empresa do Simples</option><option value="e">Empresa fora do Simples</option><option value="g">Prefeitura, estado ou União</option></select></label>
+<div class="dois"><label class="c"><span>Material com nota (% do custo)</span><input id="mat" inputmode="decimal" value="50"></label><label class="c"><span>ICMS dentro do material (%)</span><input id="icms" inputmode="decimal" value="19"></label></div>
+<label class="c"><span>ISS do município (%)</span><input id="iss" inputmode="decimal" value="3,00"><small>Se o município desconta o material da base, use a alíquota efetiva.</small></label></div>
+<label class="c"><span>Percentuais do BDI</span><select id="tipo"><option value="edif" selected>Médios do TCU: edifícios e reformas</option><option value="agua">Médios do TCU: redes de água e esgoto</option><option value="rua">Médios do TCU: rodovias e pavimentação</option><option value="meu">Os da minha empresa</option></select></label>
+<div class="dois"><label class="c"><span>Administração central (%)</span><input id="ac" inputmode="decimal" value="4,00"></label><label class="c"><span>Seguro e garantia (%)</span><input id="sg" inputmode="decimal" value="0,80"></label><label class="c"><span>Risco (%)</span><input id="ri" inputmode="decimal" value="1,27"></label><label class="c"><span>Despesa financeira (%)</span><input id="df" inputmode="decimal" value="1,23"></label><label class="c"><span>Lucro (%)</span><input id="lu" inputmode="decimal" value="7,40"></label></div>
+<p id="erro" role="alert" hidden></p>
+</form>
+<div class="sai"><div id="saida" aria-live="polite">
+<dl class="num bdi"><div id="um"><dt id="rot-bdi">BDI até 28/02/2027</dt><dd id="bdi0">23,54%</dd></div><div class="so-r"><dt>BDI a partir de 1º/03/2027</dt><dd id="bdi1">20,95%</dd></div><div id="dois"><dt id="rot-preco">Preço até 28/02/2027</dt><dd id="preco0">R$&nbsp;123.535,50</dd></div><div class="so-r"><dt>Preço a partir de 1º/03/2027</dt><dd id="preco1">R$&nbsp;120.952,83</dd></div></dl>
+<p id="frase" class="fr"></p><p id="soma"></p>
+<figure class="graf so-r"><figcaption>Quanto o preço muda em março, conforme o peso do material. O ponto vermelho é a sua obra.</figcaption><div id="graf"></div></figure>
+</div></div>
+</div></div>
+<section class="mem" id="memoria"><div class="l"><h2>Para onde vai o preço</h2><div class="r" tabindex="0" role="region" aria-label="Parcelas do preço" id="quadro" style="margin-top:18px;max-width:860px"></div><h2 style="margin-top:44px">Memória de cálculo</h2><div class="cx" id="texto"></div><button id="copiar" type="button">Copiar memória de cálculo</button><span class="ok" id="aviso" role="status"></span></div></section>
+<section class="s am"><div class="l"><h2>Como a conta é feita</h2>
+<p>O BDI paga o que não está na obra: escritório, seguro, risco, dinheiro parado, lucro e tributos. A fórmula é a do Acórdão 2.622/2013 do TCU.</p>
+<p class="f">K = (1 + AC + S + R) × (1 + DF) × (1 + L)</p><p class="f">Preço = custo × K ÷ (1 − T)</p><p class="f">BDI = preço ÷ custo − 1</p>
+<p>AC é administração central, S é seguro e garantia, R é risco, DF é despesa financeira, L é lucro e T são os tributos sobre a nota.</p>
+<h3>Por que não somar os percentuais</h3><p>O tributo incide sobre o preço, não sobre o custo. Por isso ele divide. Quem soma tudo cobra menos do que precisa, e a diferença sai do lucro.</p>
+<h3>No Simples</h3><p>Construção é Anexo IV. O T é a alíquota efetiva do DAS, que já traz ISS, PIS, Cofins, IRPJ e CSLL. O INSS da folha fica fora do DAS: entra no custo, com a tabela sem desoneração.</p>
+<h3>No presumido e no real</h3><p>Até fevereiro, o T é PIS de 0,65%, Cofins de 3,00% e o ISS do município. Vale também para o lucro real, porque a receita de obra de construção civil ficou no regime cumulativo (Lei nº&nbsp;10.833/2003, art.&nbsp;10, XX). IRPJ e CSLL saem do lucro.</p></div></section>
+<section class="s"><div class="l"><h2>O que muda em 1º de março de 2027</h2>
+<p>A CBS entra no lugar de PIS e Cofins. Seria em janeiro, mas o STF homologou em 21 de dezembro de 2026 um acordo que adiou a cobrança. A decisão já vale e ainda passa pelo Plenário.</p>
+<div class="r" style="margin-top:22px"><table><thead><tr><th scope="col">Regime</th><th scope="col">O que muda no BDI</th></tr></thead><tbody><tr><th scope="row">Simples</th><td>Quase nada. A CBS vai dentro do DAS, com a mesma tabela do Anexo IV até R$&nbsp;3,6 milhões de receita.</td></tr><tr><th scope="row">Presumido ou real</th><td>PIS e Cofins saem do divisor. A CBS é cobrada por fora do preço, e o imposto do material vira crédito.</td></tr></tbody></table></div>
+<p class="f">Preço = (custo × K − crédito) × (1 + CBS da obra) ÷ (1 − ISS)</p>
+<h3>A CBS da obra é 5,25%</h3><p>A alíquota de 2027 é 10,5%, somando 10,4% de CBS e 0,1% de IBS. A construção civil paga metade. Em obra para prefeitura, estado ou União, cai mais 39,7%.</p>
+<h3>O material decide se o preço sobe ou cai</h3><p>Com os percentuais médios do TCU para edifícios, ISS de 3% e ICMS de 19%, o equilíbrio fica perto de 19% do custo em material com nota. Acima disso o preço cai. Abaixo, sobe: é o caso de quem fornece só mão de obra.</p>
+<h3>Quem contrata muda o crédito</h3><p>Se o cliente é pessoa física, condomínio ou empresa do Simples, o crédito do material vai só até o valor da CBS da própria obra. Para empresa fora do Simples e para o poder público, esse limite não existe.</p>
+<h3>O que a conta supõe</h3><p>Que o preço do material na nota fica igual, com a CBS no lugar de PIS e Cofins. Fornecedor do Simples dá crédito menor: nesse caso, reduza o percentual de material.</p></div></section>
+<section class="s am"><div class="l"><h2>Que percentual usar</h2><p>Nenhuma lei fixa o BDI de obra particular. As faixas do TCU são de obra pública e servem para você saber onde está.</p>
+<div class="r" tabindex="0" role="region" aria-label="Percentuais do TCU" style="margin-top:22px"><table class="q4"><thead><tr><th scope="col">BDI, com tributos</th><th scope="col" class="n">1º quartil</th><th scope="col" class="n">Médio</th><th scope="col" class="n">3º quartil</th></tr></thead><tbody><tr><th scope="row">Edifícios e reformas</th><td class="n">20,34%</td><td class="n">22,12%</td><td class="n">25,00%</td></tr><tr><th scope="row">Redes de água e esgoto</th><td class="n">20,76%</td><td class="n">24,18%</td><td class="n">26,44%</td></tr><tr><th scope="row">Rodovias e pavimentação</th><td class="n">19,60%</td><td class="n">20,97%</td><td class="n">24,23%</td></tr></tbody></table></div>
+<h3>A sua administração central</h3><p>Some o que o escritório gasta no ano e divida pelo custo direto das obras do ano. Escritório de R$&nbsp;96.000,00 com R$&nbsp;1.200.000,00 em obras dá 8%, o dobro da média do TCU. Usar 4% nesse caso é pagar para trabalhar.</p>
+<h3>O risco</h3><p>É a reserva para o que dá errado e ninguém paga: retrabalho, chuva, perda. Reforma pede mais do que obra nova, porque a parede só mostra o problema depois de aberta.</p></div></section>
+<section class="s"><div class="l"><h2>Três erros no BDI</h2>
+<h3>Colocar a administração da obra dentro dele</h3><p>Engenheiro, encarregado, barraco, água e energia da obra são custo direto. Se entram no custo e no BDI, contam duas vezes. Se não entram em nenhum, saem do lucro.</p>
+<h3>Copiar o BDI de outra empresa</h3><p>O percentual do vizinho paga o escritório do vizinho. Mude só o lucro para fechar negócio, e saiba quanto sobrou.</p>
+<h3>Assinar contrato que passa de março sem cláusula de tributo</h3><p>Se o preço foi feito com PIS e Cofins e a nota sai com CBS, alguém perde. Escreva que o valor é revisto, para mais ou para menos, se o tributo mudar.</p>
+<p class="fon" style="max-width:none"><strong>Fontes:</strong> TCU, Acórdão 2.622/2013; <a href="https://www.gov.br/compras/pt-br/acesso-a-informacao/cursos-e-capacitacoes/materiais-de-apoio/2026-11-seminario-da-reforma-tributaria/reforma-tributaria-bdi-e-reequilibrios-de-obras-na-reforma-tributaria.pptx" target="_blank" rel="noopener">BDI na reforma tributária, apresentação de auditor do TCU, 11/2026</a>; <a href="https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm" target="_blank" rel="noopener">Lei Complementar nº&nbsp;214/2025</a>, arts.&nbsp;12, 255 e 261; <a href="https://www2.camara.leg.br/legin/fed/ressen/2026/resolucao-61-10-dezembro-2026-800467-publicacaooriginal-182479-pl.html" target="_blank" rel="noopener">Resolução do Senado nº&nbsp;61/2026</a>; STF, ADIs 8.053 e 8.071, <a href="https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027" target="_blank" rel="noopener">decisão de 21/12/2026</a>. Conferido em 27/12/2026.</p></div></section>
+</main>
+<section class="eb kt"><div class="l"><img src="curso-orcamento.webp?v=9ea3abbd" width="380" height="380" alt="Capa do Curso de Orçamento de Obras com SINAPI" loading="lazy"><div><h2>Orce uma casa inteira, com a conta escrita</h2><p>O Curso de Orçamento de Obras com SINAPI vai do projeto ao preço, com planilha de 8.549 composições já com preço, casa resolvida linha por linha, prova com gabarito e certificado. São 32 aulas em texto. R$&nbsp;49,90, com 7 dias de garantia.</p><a class="bt" href="https://go.hotmart.com/F98803082V?src=calc-bdi">Ver o curso</a></div></div></section>
+<footer class="pe"><div class="l"><p>Feito por Lucas Correia do Carmo, engenheiro civil e perito judicial. Ferramenta gratuita de apoio ao cálculo. Não é consultoria tributária: quem confirma regime e alíquota é o contador. O que você digita fica no seu navegador.</p><p>© 2026 Lucas Correia do Carmo. Textos e código protegidos pelas Leis nº&nbsp;9.610/1998 e nº&nbsp;9.609/1998. É proibido copiar ou republicar sem autorização.</p></div></footer>
+<script src="calc-bdi.js?v=9a802e9b"></script>
+</body>
+</html>
