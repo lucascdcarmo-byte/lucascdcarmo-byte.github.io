@@ -197,6 +197,7 @@ th,td{padding:8px 6px}
 .prods a:hover h3{text-decoration:underline;text-decoration-thickness:3px}
 @media(max-width:1000px){.mods{columns:2}.prods{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){
+.duas>div+div{margin-top:26px}
 .art{padding-bottom:40px}
 .art>.l{grid-template-columns:minmax(0,1fr)}
 .lat{display:none}
