@@ -1,6 +1,6 @@
-# Calculadoras de avaliação de imóveis
+# Avaliação, perícia e orçamento
 
-Calculadora Ross-Heidecke e calculadora de tratamento por fatores, gratuitas e sem cadastro.
+Calculadoras Ross-Heidecke e de tratamento por fatores, guias de perícia judicial, laudo e orçamento de obras. Gratuitos e sem cadastro.
 
 Acesse: https://lucascdcarmo-byte.github.io/
 
