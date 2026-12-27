@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tratamento por fatores: calculadora de homogeneização de amostra</title>
+<meta name="description" content="Homogeneíze a amostra da avaliação de imóveis: média, coeficiente de variação, intervalo de confiança de 80%, grau de precisão e campo de arbítrio. Grátis.">
+<link rel="canonical" href="https://lucascdcarmo-byte.github.io/tratamento-por-fatores.html">
+<meta property="og:title" content="Tratamento por fatores: calculadora de homogeneização de amostra">
+<meta property="og:description" content="Homogeneíze a amostra da avaliação de imóveis: média, coeficiente de variação, intervalo de confiança de 80%, grau de precisão e campo de arbítrio. Grátis.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://lucascdcarmo-byte.github.io/tratamento-por-fatores.html">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="fontes/condensada-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de tratamento por fatores","description":"Homogeneíze a amostra da avaliação de imóveis: média, coeficiente de variação, intervalo de confiança de 80%, grau de precisão e campo de arbítrio. Grátis.","url":"https://lucascdcarmo-byte.github.io/tratamento-por-fatores.html","applicationCategory":"BusinessApplication","operatingSystem":"Any","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"},"author":{"@type":"Person","name":"Lucas Correia do Carmo","jobTitle":"Engenheiro civil e perito judicial"}}</script>
+</head>
+<body>
+<header class="topo"><div class="l"><b><a href="./">Calculadoras de avaliação</a></b><nav aria-label="Principal"><a href="ross-heidecke.html">Ross-Heidecke</a><a href="tratamento-por-fatores.html" aria-current="page"><span class="d">Tratamento por </span><span class="m">fatores</span></a><a href="https://go.hotmart.com/M107468032J?src=calc-menu">Ebook</a></nav></div></header>
+<main>
+<div class="abre l"><h1>Tratamento por fatores</h1><p>Lance a pesquisa de mercado, aplique os fatores e veja a dispersão, o grau de precisão e o campo de arbítrio. No fim, copie a tabela pronta para o laudo.</p></div>
+<section class="s" style="padding-top:36px"><div class="l"><h2 class="sr">Pesquisa de mercado</h2>
+<div class="r" tabindex="0" role="region" aria-label="Elementos da amostra"><table class="am-t"><thead><tr><th scope="col">Usar</th><th scope="col">Nº</th><th scope="col" class="curt">Área (m²)</th><th scope="col" class="larg">Valor (R$)</th><th scope="col" class="curt">Oferta</th><th scope="col" class="larg"><input class="nome-f" aria-label="Nome do primeiro fator" value="Localização"></th><th scope="col" class="larg"><input class="nome-f" aria-label="Nome do segundo fator" value="Testada"></th><th scope="col" class="larg"><input class="nome-f" aria-label="Nome do terceiro fator" value="Topografia"></th><th scope="col" class="n">R$/m²<br>homogeneizado</th><th scope="col">Motivo do descarte</th></tr></thead><tbody id="corpo"></tbody></table></div>
+<div class="acoes"><button id="mais" type="button">Adicionar elemento</button><button id="limpar" type="button" class="b2">Começar do zero</button><button id="exemplo" type="button" class="b2">Voltar ao exemplo</button></div>
+<p style="margin-top:18px">O exemplo é a avaliação de um lote de 300 m², em meio de quadra, com oito ofertas pesquisadas. Para tirar um elemento do cálculo, desmarque e escreva o motivo.</p>
+</div></section>
+<div class="q"><div class="g"><div class="ent"><label class="c"><span>Área do imóvel avaliado (m²)</span><input id="area" inputmode="decimal" value="300"></label><div id="falta">Lance pelo menos três elementos com área e valor.</div><h3 style="margin-top:26px">Alertas</h3><ul class="av" id="avisos" aria-live="polite"></ul></div>
+<div class="sai"><div id="saida"><dl class="num"><div class="t"><dt>Valor unitário</dt><dd id="unit" style="font-size:clamp(44px,5vw,70px)">R$&nbsp;489,00</dd></div><div class="t" id="bloco-total"><dt>Valor do imóvel</dt><dd id="total" style="font-size:clamp(30px,3.4vw,46px)">R$&nbsp;146.700,00</dd></div></dl><table class="st" style="margin-top:22px"><tbody id="est"></tbody></table></div></div></div></div>
+<section class="mem" id="memoria"><div class="l"><h2>Tabela para o laudo</h2><div class="cx" id="texto" style="max-width:none"></div><button id="copiar" type="button">Copiar tabela e texto</button><span class="ok" id="aviso" role="status"></span></div></section>
+<section class="s am"><div class="l"><h2>Como a conta é feita</h2>
+<h3>Fator oferta primeiro</h3><p>Anúncio é o que o vendedor pede, não o que ele recebe. O fator oferta aproxima o pedido da venda. Se o elemento é uma transação registrada, use 1,00.</p>
+<h3>Os outros fatores em somatório</h3><p>Cada fator ajusta o elemento à condição do avaliando. Eles entram somados, sempre sobre o valor original, para um ajuste não multiplicar o outro.</p>
+<p class="f">Vh = (valor ÷ área) × oferta × [ 1 + Σ (F − 1) ]</p>
+<h3>Dispersão e precisão</h3><p>Com os valores homogeneizados saem média, desvio padrão amostral e coeficiente de variação. O intervalo de confiança de 80% usa a distribuição t de Student, e a amplitude dele define o grau de precisão.</p>
+<h3>Campo de arbítrio</h3><p>É a faixa de 15% para cima e para baixo da média. Adotar um valor diferente da média, dentro dela, exige justificativa escrita.</p></div></section>
+<section class="s"><div class="l"><h2>Limites usados na calculadora</h2><p>São os da NBR 14653-2:2011 para o tratamento por fatores. Com menos de cinco dados, o ajuste do conjunto de fatores fica limitado a 0,80 a 1,25.</p>
+<div class="r" style="margin-top:22px"><table><thead><tr><th scope="col">Item</th><th scope="col">Grau III</th><th scope="col">Grau II</th><th scope="col">Grau I</th></tr></thead><tbody><tr><th scope="row">Dados efetivamente usados</th><td>12</td><td>5</td><td>3</td></tr><tr><th scope="row">Ajuste do conjunto de fatores</th><td>0,80 a 1,25</td><td>0,50 a 2,00</td><td>0,40 a 2,50</td></tr><tr><th scope="row">Amplitude do intervalo de confiança de 80%</th><td>até 30%</td><td>até 40%</td><td>até 50%</td></tr></tbody></table></div>
+<p>O grau de fundamentação do laudo depende também da caracterização do imóvel e da identificação dos dados. Esses dois itens só você consegue pontuar.</p></div></section>
+<section class="s am"><div class="l"><h2>Descartar não é escolher resultado</h2><p>A calculadora aponta o elemento discrepante pelo critério de Chauvenet, mas não tira ninguém sozinha. Dado fora da curva é um aviso para conferir: anúncio velho, área errada, esquina, construção não informada. Se o motivo existe, escreva. Se o único motivo é o número incomodar, o elemento fica.</p></div></section>
+</main>
+<section class="eb"><div class="l"><img src="capa.webp" width="380" height="380" alt="Capa do ebook Avaliação de Imóveis na Prática" loading="lazy"><div><h2>Da conta ao laudo</h2><p>O ebook Avaliação de Imóveis na Prática mostra o caminho inteiro, da vistoria à ART, com planilha, modelo de laudo em Word e checklists. R$&nbsp;99,90, com 7 dias de garantia.</p><a class="bt" href="https://go.hotmart.com/M107468032J?src=calc-fatores">Ver o ebook</a></div></div></section>
+<footer class="pe"><div class="l"><p>Feito por Lucas Correia do Carmo, engenheiro civil e perito judicial. Ferramenta gratuita de apoio ao cálculo: a responsabilidade técnica pelo laudo é de quem assina. Confira os limites na edição da NBR 14653 em vigor na data do laudo.</p><p>O que você digita fica no seu navegador. Nada é enviado.</p><p>© 2026 Lucas Correia do Carmo. Textos e código protegidos pelas Leis nº 9.610/1998 e nº 9.609/1998. É proibido copiar ou republicar sem autorização.</p></div></footer>
+<script src="calc-fatores.js"></script>
+</body>
+</html>
