@@ -1,0 +1,1098 @@
+codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
+000010400324	20040106		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial	C		RGC 58 Celular 50 ohms	RGC 58 Celular 50 ohms	1
+000020400324	20040106		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial	C		RGC 11 Celular 75 ohms	RGC 11 Celular 75 ohms	1
+000030401933	20040106		Radio Frequency Systems	0	França	Antena Direcional	C	20051223	APX 906513, APX 906515, APX 906516, APX 906512	APX 906512, APX 906513, APX 906515, APX 906516	0
+000040401705	20040106		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20100827	855DD90T3ESX, DB855DD90ESX, DB858DD90ESX, 854DG90VTESX, 854DG90T6ESX, DB854DG90ESX	855DD90T3ESX, DB855DD90ESX, DB858DD90ESX, 854DG90VTESX, 854DG90T6ESX, DB854DG90ESX, DB856DG90ESX, 858DG90T3ESX	1
+000050400706	20040106		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Omnidirecional	C	20051212	CE-1549T/BD	CE-1549T/BD	1
+000060400706	20040106		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Omnidirecional	S	20090213	CE-1549T	CE-1549T	1
+000070401792	20040107		Ericsson AB	0	Suécia	Multiplexador de Dados	E		BASIC 3	BASIC 3	1
+000080401853	20060215		BenQ Mobile	0	Alemanha	Telefone Móvel Celular	C	20041219	SX1	SX1	0
+000090400730	20051116		Sea Tel, Inc	0	Estados Unidos	Antena para Estação Terrena	C	20051027	4996T	4996T	0
+000100400865	20061031		Nortel Networks Telecom do Brasil Ind e Com Ltda	0	Brasil	Transceptor para Estação Rádio Base	S	20091126	MFRM-2	MFRM-2	1
+000110402162	20040108		Ericsson Radio System AB	0	Suécia	Transceptor para Estação Rádio Base	C	20051104	KRC 161 31/056	KRC 161 31/056	1
+000120400421	20040108		Harris Corporation	0	Canadá	Transceptor Digital	S	20051113	Galaxy 23 GHz	Galaxy 23 GHz	0
+000130401592	20070712		Nokia do Brasil Ltda.	0	Brasil	Transceptor para Estação Rádio Base	S	20120720	UltraSite GSM/EDGE 1800	UltraSite GSM/EDGE 1800	1
+000140401886	20040108		Handspring Inc.	0	Estados Unidos	Estação Terminal de Acesso	S	20041016	Treo 600	Treo 600	0
+000150401705	20041103		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20111212	DB848H35E-SY, DB842H35E-SY, DB844H35E-SY	DB848H35E-SY, DB842H35E-SY, DB844H35E-SY	1
+000160400643	20040108		AsGa S/A.	0	Brasil	Terminal de Linha Óptica com Multiplex Integrado	E		MMO 2E1 Ad-XT	MMO 2E1 Ad-XT	1
+000170401597	20170904		Huawei Technologies Co. Ltd.	0	China	Multiplex SDH - Equipamento SDXC-4/1	E		Optix Metro 1050	Optix Metro 1050	1
+000180402155	20040108		SAF Tehnika AS	0	Letônia	Transceptor Digital	C	20051017	CFM-15-FO2E1	CFM-15-FO2E1	0
+000190402155	20040108		SAF Tehnika AS	0	Letônia	Transceptor Digital	C	20051021	CFM-15-LM	CFM-15-LM	0
+000200402155	20040108		SAF Tehnika AS	0	Letônia	Transceptor Digital	C	20051021	CFM-23-LM	CFM-23-LM	0
+000210402155	20040108		SAF Tehnika AS	0	Letônia	Transceptor Digital	C	20051021	CFM-23-FO2E1	CFM-23-FO2E1	0
+000220401882	20040108		Ericsson Telecomunicações S.A.	0	Brasil	Transceptor para Estação Rádio Base	C	20051023	KRC 131 48/16	KRC 131 48/16	1
+000230402160	20040108		Tekelec Inc.	0	Estados Unidos	Multiplexador de Dados	E		EAGLE STP	EAGLE STP	1
+000240402161	20040108		Quintum Tecnologies, Inc	0	Estados Unidos	Multiplexador de Dados	E		Tenor CMS	Tenor CMS	0
+000250400702	20040108		Telemática Sistemas Inteligentes Ltda	0	Brasil	Telefone Móvel Celular	C	20050107	talento	talento	1
+000260400706	20040109		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	C	20051217	CE-1709X-10	CE-1709X-10	1
+000270400706	20040109		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	C	20051219	CE-1709-1	CE-1709-1	1
+000280401547	20050513		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	C	20060502	6820, 6822	6820, 6822	0
+000290401547	20040109		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	C	20050105	3660	3660	0
+000310402153	20040113		ADVA Optical Networking Limited	0	Reino Unido	Multiplexador de Dados	E		FSP 1000	FSP 1000	0
+000320402169	20040112		Cummins Brasil Ltda	0	Brasil	Unidade de Supervisão CA	E		USCA 1.1	USCA 1.1	1
+000330401416	20040112		Lepton Indústria e Comércio Ltda.	0	Brasil	Telefone de Assinante	C	20041124	Padrão, Classic	Padrão, Classic	1
+000340400580	20040112		Jwsat- Industria E Comercio De Equipamentos Eletronicos E Radiodifusao Ltda	0	Brasil	Retransmissor de TV	S	20091218	STR 25/50 V, STR 25 V, STR 10 V	STR 25/50 V, STR 25 V, STR 10 V	1
+000350401086	20040113		Cisco Systems, Inc.	0	Estados Unidos	Multiplexador de Dados	E		MGX 8800 Series	MGX 8800 Series	0
+000360401989	20040115		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20051118	BreezeNET DS.11	BreezeNET DS.11	0
+000370401443	20040115		Nera Networks Inc.	0	Estados Unidos	Transceptor Digital	S	20100213	Compact 23	Compact 23	0
+000380401629	20040115		Avaya ECS Ltd.	0	Reino Unido	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20051110	PC24E-11-FC/R	PC24E-11-FC/R	0
+000390401629	20040115		Avaya ECS Ltd.	0	Reino Unido	Central Privada de Comutação Telefônica	C	20041106	40USC0002USEK, 40USC0002USEA	40USC0002USEK, 40USC0002USEA	0
+000400401629	20040116		Avaya ECS Ltd.	0	Reino Unido	Central Privada de Comutação Telefônica	C	20041111	40USC0002USEF, 40USC0002USEE	40USC0002USEF, 40USC0002USEE	0
+000410402184	20040116		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20050925	RAY-45	RAY-45	0
+000420402184	20040116		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20050624	RAY-53	RAY-53	0
+000430402184	20040116		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20050806	RAY-230	RAY-230	0
+000440400421	20040116		Harris Corporation	0	Canadá	Transceptor Digital	S	20051222	MicroStar 23 GHz	MicroStar 23 GHz	0
+000450401865	20040116	sony	Sony France AS	0	França	Telefone Móvel Celular	C	20050107	P900	P900	1
+000460401808	20040116	sony	Sony Ericsson Mobile Communications Taiwan	0	Taiwan	Telefone Móvel Celular	C	20050106	Z200	Z200	1
+000480401872	20040116		Motorola Communications Israel Ltd.	0	Israel	Transceptor Analógico Troncalizado - Móvel	C	20041216	F3456 (VRM650 900MHz)	F3456 (VRM650 900MHz)	1
+000490401872	20040116		Motorola Communications Israel Ltd.	0	Israel	Transceptor Analógico Troncalizado - Móvel	S	20091216	F3454 (VRM650 800MHz), F4454 (VRM850 800MHz)	F3454 (VRM650 800MHz), F4454 (VRM850 800MHz)	1
+000500400545	20060602		Siemens Ltda	0	Brasil	Estação Terminal de Acesso	S	20091119	MC35i, MC39i, MC35i Terminal	MC35i, MC39i, MC35i Terminal	1
+000510400545	20060602		Siemens Ltda	0	Brasil	Estação Terminal de Acesso	C	20061119	TC35i	TC35i	1
+000520400199	20040116		Siemens AG	0	Alemanha	Multiplex SDH - Equipamento STM-4	E		SURPASS hiT 7050	SURPASS hiT 7050	1
+000530400199	20040116		Siemens AG	0	Alemanha	Multiplex SDH - Equipamento STM-64	E		SURPASS hiT 7070	SURPASS hiT 7070	1
+000540400554	20040116		Digitel S/A - Indústria Eletrônica	0	Brasil	Multiplex PDH	E		ACCESS MUX COMPACT	ACCESS MUX COMPACT	1
+000550402173	20040116		Leipzig Electronic Systems GmbH	0	Alemanha	Estação Terminal de Acesso	C	20041119	TC45	TC45	0
+000560401705	20040116		Andrew do Brasil Ltda.	0	Brasil	Antena Omnidirecional	C	20050926	DB796DM5N-KL, DB794SM5N-KL, DB791SD5S-KL	DB794SM5N-KL, DB791SD5S-KL, DB796DM5N-KL	1
+000570401705	20040116		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	C	20060913	ASPPD2988	ASPPD2988	1
+000580401705	20081107		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20100913	DB878H83E-SX, DB874H83-SX	DB874H83-SX, DB878H83E-SX	1
+000590401705	20040116		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	C	20051006	DB796SP5TNC-M	DB796SP5TNC-M	1
+000600401547	20040116		Microsoft Mobile Oy	0	Finlândia	Estação Terminal de Acesso	C	20041211	Nokia 12	Nokia 12	0
+000610400563	20040116		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20041219	6585i	6585i	1
+000620402166	20040123		Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20051219	BEFW11S4	BEFW11S4	0
+000630402200	20040123		Shenzhen Jingneng Telecom Co., Ltd	0	China	Sistema de Telefone sem Cordão	C	20041219	TK-SEF	TK-SEF	0
+000640402049	20040123		Shenzhen Gaoxinqi Technology Co., Ltd.	0	China	Sistema de Telefone sem Cordão	C	20060609	TK-SEFIC	TK-SEFIC	0
+000650401130	20040121		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	C	20041205	PSC2500	PSC2500	1
+000660401985	20040121		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	C	20041205	BOISB-0306-01	BOISB-0306-01	1
+000670401985	20040121		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	C	20041205	BOISB-0307-00	BOISB-0307-00	1
+000680401761	20040121		Brother Industries, Ltd (Johor) SDN. BHD.	0	Malásia	Equipamento de Fac-Símile	C	20041007	FAX-565	FAX-565	1
+000690401934	20040121		Panasonic System Networks Malaysia Sdn. Bhd.	0	Malásia	Equipamento de Fac-Símile	C	20041127	KX-FPG378BR	KX-FPG378BR	1
+000700402208	20040121		CD TEC Tecnologia em Telecomunicação Ltda.	0	Brasil	Modem Analógico	C	20091009	CD V34 ML, CD V34 MG, CD V34 BL, CD V34 BG	CD V34 ML, CD V34 MG, CD V34 BL, CD V34 BG	1
+000710401788	20040121		Altice Labs, S.A	0	Portugal	Multiplexador de Dados	E		E2V8	E2V8	0
+000720400502	20040326	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050309	C355v (G 9/1.8)	C355v (G 9/1.8)	1
+000730401631	20040123		RGCom Ltda.	0	Brasil	Estação Terminal de Acesso	C	20041219	CELF T2000	CELF T2000	1
+000740401631	20040123		RGCom Ltda.	0	Brasil	Estação Terminal de Acesso	C	20041219	CELF C2000	CELF C2000	1
+000750402201	20070202		Interconnection Serviço e Comércio Informática Ltd	0	Brasil	Estação Terminal de Acesso	S	20071223	NX3000G, NX3500G	NX3000G, NX3500G	1
+000760402130	20040123		RFcast	0	Estados Unidos	Transmissor de Radiodifusão Sonora em FM	C	20050919	MT 1K	MT 1K	0
+000770401806	20040123		RF Telavo Telecomunicações Ltda	0	Brasil	Transmissor de Televisão	S	20080112	MMDS4C1W	MMDS4C1W	1
+000780401350	20050622		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor para Estação Rádio Base	C	20070603	UltraSite GSM 900	UltraSite GSM 900	1
+000790401592	20070712		Nokia do Brasil Ltda.	0	Brasil	Transceptor para Estação Rádio Base	S	20120728	UltraSite GSM/EDGE 900	UltraSite GSM/EDGE 900	1
+000800401702	20040123		Comtech EF Data	0	Estados Unidos	Transceptor para Estação Terrena (não SMM)	S	20120109	CSAT 5060 - 100, CSAT 5060 - 025, CSAT 5060 - 005	CSAT 5060 - 100, CSAT 5060 - 025, CSAT 5060 - 005	0
+000810401877	20040123		New Japan Radio Co. Ltd.	0	Japão	Transmissor para Estação Terrena	C	20130213	NJT 5025F	NJT 5025F	0
+000820401877	20040123		New Japan Radio Co. Ltd.	0	Japão	Transmissor para Estação Terrena	C	20080228	NJT 5016F	NJT 5016F	0
+000830401956	20040205		IDT Communication Technology Ltd	0	China	Transceptor Portátil FM	S	20070622	TP-329	TP-329	0
+000840402019	20040210		Continental Automotive GmbH	0	República Tcheca	Equipamento de Radiocomunicação de Radiação Restrita	C	20040702	Sender S4300	Sender S4300	0
+000850402131	20040210		RVR Elettronica SLR (Bo)	0	Itália	Transmissor para Serviço Auxiliar de Radiodifusão Sonora	C	20050919	PTRLNV/HP	PTRLNV/HP	0
+000860401378	20040210		First International Computer do Brasil Ltda.	0	Brasil	Modem Analógico	C	20040905	I56PSP-F4	I56PSP-F4	1
+000870400640	20040202		American Banknote Ltda.	0	Brasil	Cartão para Telefone de Uso Público	S	20081208	ABNC-1	ABNC-1	1
+000880402209	20040206		Sharp Appliances (Thailand) Ltd.	0	Tailândia	Equipamento de Fac-Símile	S	20071219	UX-45, UX-67	UX-45, UX-67	0
+000890402199	20040202		Belson Equipamentos Eletrônicos Ltda.	0	Brasil	Telefone de Assinante	C	20041219	Padrão	Padrão	1
+000900402082	20040205		Ericsson Radio Access AB	0	Suécia	Amplificador de Potência RF	C	20050818	KRY 11261/1, KRY 11261/2, KRY 11220/1, KRY 11220/2, KRY 11220/3, KRY 11220/5	KRY 11261/1, KRY 11261/2, KRY 11220/1, KRY 11220/2, KRY 11220/3, KRY 11220/5, KRY 11220/6, KRY 11220/7	1
+000910401334	20040206		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Portátil FM	C	20051027	VX-210U	VX-210U	0
+000920401334	20040206		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Móvel FM	C	20051027	VX-3200V	VX-3200V	0
+000930401334	20040206		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Portátil FM	C	20051027	VX-210V	VX-210V	0
+000940401334	20040206		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Portátil FM	C	20051027	VX-160U	VX-160U	0
+000950401334	20040206		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Móvel FM	C	20051027	VX-3200U	VX-3200U	0
+000960401334	20040210		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Portátil FM	C	20051027	VX-160V	VX-160V	0
+000970400137	20040210		Marti Electronics Inc.	0	Estados Unidos	Transmissor para Serviço Auxiliar de Radiodifusão Sonora	C	20051209	RPT-30	RPT-30	0
+000980402203	20040205		ViaSat Inc.	0	Estados Unidos	Modem para Estação Terrena	C	20090418	LinkWay 2100	LinkWay 2100	0
+000990402203	20040205		ViaSat Inc.	0	Estados Unidos	Modem para Estação Terrena	C	20051216	LinkStar	LinkStar	0
+001000401501	20040210		Siemens Ltda.	0	Brasil	Central Privada de Comutação Telefônica	C	20041121	HiPath 1120	HiPath 1120	1
+001010401771	20070411		Northern Telecom Ltd.	0	Canadá	Central Privada de Comutação Telefônica	S	20080109	Communication Server 1000, Succession 1000	Succession 1000, Communication Server 1000	0
+001020402216	20040205		Brother Industries (Shenzhen) Ltd.	0	China	Equipamento de Fac-Símile	C	20041114	MFC-3220C	MFC-3220C	1
+001030401684	20060206		GatesAir Inc.	0	Estados Unidos	Transmissor de Radiodifusão Sonora em AM	S	20071020	DX-100	DX-100	0
+001040401684	20060206		GatesAir Inc.	0	Estados Unidos	Transmissor de Radiodifusão Sonora em AM	S	20111020	3DX50	3DX50	0
+001050401684	20040210		GatesAir Inc.	0	Estados Unidos	Transmissor de Radiodifusão Sonora em AM	C	20051218	DX25U	DX25U	0
+001060401124	20040205		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-4	E		6320 (AC1)	6320 (AC1)	0
+001070402003	20040210		Nera Broadband Satellite AS	0	Noruega	Transceptor para Estação Terrena (não SMM)	C	20060121	NERA SatLink 1901	NERA SatLink 1901	0
+001080402198	20040206		Intel Corporation	1	França	Modem Analógico	C	20050112	537EPG	537EPG	0
+001090402142	20040901		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060702	SL-3045	SL-3045	0
+001100402198	20040206		Intel Corporation	1	França	Modem Analógico	C	20041218	PRO/100 SP Mobile Combo Adapter	PRO/100 SP Mobile Combo Adapter	0
+001110401547	20040211		Microsoft Mobile Oy	0	Finlândia	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060114	HS-3W	HS-3W	0
+001120400502	20040805	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Móvel FM	S	20120805	LAM50KNC9AA1AN (EM200 VHF), LAM50KNF9AA1AN (EM400 VHF)	LAM50KNC9AA1AN (EM200 VHF), LAM50KNF9AA1AN (EM400 VHF)	1
+001130400502	20040805	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Móvel FM	S	20140805	LAM50KQC9AA1AN (EM200 VHF), LAM50KQF9AA1AN (EM400 VHF)	LAM50KQC9AA1AN (EM200 VHF), LAM50KQF9AA1AN (EM400 VHF)	1
+001140400502	20040210	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Móvel FM	S	20120119	LAM50RNC9AA1AN (EM200 UHF), LAM50RNF9AA1AN (EM400 UHF)	LAM50RNC9AA1AN (EM200 UHF), LAM50RNF9AA1AN (EM400 UHF)	1
+001150400502	20040210	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Móvel FM	S	20120119	LAM50RPF9AA1AN (EM400 UHF), LAM50RPC9AA1AN (EM200 UHF)	LAM50RPC9AA1AN (EM200 UHF), LAM50RPF9AA1AN (EM400 UHF)	1
+001160401684	20060206		GatesAir Inc.	0	Estados Unidos	Transmissor de Radiodifusão Sonora em FM	S	20091020	HT35CD	HT35CD	0
+001170401968	20210406		HDL da AmazOnia IndUstria EletrOnica Ltda.	0	Brasil	Central Privada de Comutação Telefônica	S	20260208	HDL 2-08, HDL 4-12		1
+001180401086	20041214		Cisco Systems, Inc.	0	Estados Unidos	Multiplexador de Dados	E		BPX 8620	BPX 8620	0
+001190401705	20040205		Andrew do Brasil Ltda.	0	Brasil	Antena Omnidirecional	S	20120203	DB810KE-SY, DB810K-SY	DB810KE-SY, DB810K-SY	1
+001200401933	20050504		Radio Frequency Systems	0	França	Antena Direcional	S	20070503	APXV86-906515F, APXV86-906513F, APX86-906516L, APXV86-906516, APX86-906513L	APX86-906513L, APX86-906516L, APXV86-906513F, APXV86-906515F, APXV86-906516	0
+001210400525	20051202		Ericsson Microwave Systems AB	0	Suécia	Transceptor Digital	S	20070909	Mini-Link RAU1 L7, Mini-Link RAU1 N7	Mini-Link RAU1 L7, Mini-Link RAU1 N7	1
+001220401281	20040210		Trio Tecnologia Industrial Ltda.	0	Brasil	Bloqueador de Chamada Telefônica	S	20090619	Bloq Fácil	Bloq Fácil	1
+001230401702	20040210		Comtech EF Data	0	Estados Unidos	Amplificador de Potência RF	S	20080123	CPA 200	CPA 200	0
+001240400657	20040805		Icom Incorporated	0	Japão	Transceptor Portátil FM	C	20060630	IC-F3GS	IC-F3GS	0
+001250400657	20040210		Icom Incorporated	0	Japão	Transceptor Móvel AM	C	20051210	IC-A110	IC-A110	0
+001260400657	20040805		Icom Incorporated	0	Japão	Transceptor Portátil FM	C	20060630	IC-F3GT	IC-F3GT	0
+001270400521	20040210		Soluções Operacionais Indústria e Comércio de Prod	0	Brasil	Sistema de Telefone sem Cordão	C	20050127	AVANT 3000	AVANT 3000	1
+001280401749	20040211		Tait International Limited	0	Nova Zelândia	Transceptor Analógico Troncalizado - Móvel	C	20050128	T 2035-511-A00, T 2030-511-A00, T 2040-511-A00	T 2030-511-A00, T 2035-511-A00, T 2040-511-A00	0
+001290401749	20040211		Tait International Limited	0	Nova Zelândia	Transceptor Analógico Troncalizado - Portátil	C	20050128	TOP-H2120, TOP-H2220	TOP-H2120, TOP-H2220	0
+001300401341	20040210		Celwave do Brasil Ltda	0	Brasil	Antena Direcional	C	20060203	APL866513-12T0, APL866516-12T0	APL866513-12T0, APL866516-12T0	1
+001310402199	20040210		Belson Equipamentos Eletrônicos Ltda.	0	Brasil	Sistema de Telefone sem Cordão	C	20050203	M-1	M-1	1
+001320401124	20040211		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-4	E		Tellabs 6310 Edge Node - Compact	Tellabs 6310 Edge Node - Compact	1
+001330401124	20040211		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-4	E		Tellabs 6310 Edge Node - Flexible	Tellabs 6310 Edge Node - Flexible	1
+001340401124	20040211		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-16	E		Tellabs 6340 Switch Node	Tellabs 6340 Switch Node	1
+001350401124	20040211		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-4	E		Tellabs 6320 Edge Node	Tellabs 6320 Edge Node	1
+001360401934	20040211		Panasonic System Networks Malaysia Sdn. Bhd.	0	Malásia	Equipamento de Fac-Símile	S	20090113	KX-FL513BR	KX-FL513BR	1
+001370401293	20040211		Kathrein Mobilcom Brasil Ltda	0	Brasil	Antena Direcional	C	20060116	813 023 / A0678SHP, 813 033 / A0978SHP, 813 043 / A1278SHP, 813 053 / A1878SHP, 813 063 / A2478SHP, 813 173 / 	813 023 / A0678SHP, 813 033 / A0978SHP, 813 043 / A1278SHP, 813 053 / A1878SHP, 813 063 / A2478SHP, 813 173 / A3078SHP, 813 183 / A3778SHP	1
+001380402212	20261019		HDL da Amazônia Industria Eletrônica Ltda	0	Brasil	Central Privada de Comutação Telefônica	E	20280112	HDL 312P, HDL 152P		1
+001390401163	20040211		Airspan Communications Ltd.	0	Reino Unido	Transceptor Digital	C	20051222	BSR 3.5GHz Int FDD (4)	BSR 3.5GHz Int FDD (4)	0
+001400401163	20040213		Airspan Communications Ltd.	0	Reino Unido	Transceptor Digital	C	20051222	SPR 3.5GHz Int FDD (4)	SPR 3.5GHz Int FDD (4)	0
+001410400347	20040213	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050129	SGH-E100	SGH-E100	1
+001420400347	20040213	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050129	SGH-X100	SGH-X100	1
+001430400953	20040213	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050203	SGH-E100	SGH-E100	1
+001440400953	20040213	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050203	SGH-X100	SGH-X100	1
+001450400160	20040213	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Central Privada de Comutação Telefônica	S	20160127	CORP 8000	CORP 8000	1
+001460400160	20040213	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Central Privada de Comutação Telefônica	S	20130127	CORP 6000	CORP 6000	1
+001470400502	20040213	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Portátil FM	S	20120126	LAH65RDH9AA4AN (EP450 UHF), LAH65RDC9AA2AN (EP450 UHF)	LAH65RDC9AA2AN (EP450 UHF), LAH65RDH9AA4AN (EP450 UHF)	1
+001480400502	20040805	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Portátil FM	S	20120805	LAH65KDC9AA2AN (EP450 VHF), LAH65KDH9AA4AN (EP450 VHF)	LAH65KDC9AA2AN (EP450 VHF), LAH65KDH9AA4AN (EP450 VHF)	1
+001490400800	20040804		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-AS200-S NR/RC	CFOA-SM-AS200-S NR/RC	1
+001500401693	20100514		Pst Eletronica Ltda.	0	Brasil	Dispositivo de Operação Periódica	S	20131204	RC-60, RC-61	RC-60, RC-61	1
+001510401086	20040213		Cisco Systems, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060116	AIR-BR350-A-K9	AIR-BR350-A-K9	0
+001520401328	20040213		ST Engineering iDirect (Europe) Cy NV	0	Bélgica	Modem para Estação Terrena	C	20060127	NTC/2180.xA	NTC/2180.xA	0
+001530400731	20100323		MCL, Inc	0	Estados Unidos	Amplificador de Potência RF	S	20080127	MT-3400	MT-3400	0
+001540402113	20040213		Zyxel Communications Co.	0	Taiwan	Modem Digital XDSL	C	20050115	Prestige 645R-A1	Prestige 645R-A1	0
+001550402113	20040213		Zyxel Communications Co.	0	Taiwan	Modem Digital XDSL	C	20050115	Prestige 630-C1	Prestige 630-C1	0
+001560401514	20040213		Brasfio Indústria e Comércio S/A	0	Brasil	Cabo de Fibras Ópticas	C		CFOA-SM-AS200-G NR/RC	CFOA-SM-AS200-G NR/RC	1
+001570400800	20061018		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo Telefônico - Uso Interno	S	20130108	CI-CM	CI-CM	1
+001580401381	20040217		Gilat Satellite Networks Ltd.	0	Israel	Transceptor para Estação Terrena (não SMM)	C	20060120	AN 003710	AN 003710	0
+001590402131	20040217		RVR Elettronica SLR (Bo)	0	Itália	Transmissor de Radiodifusão Sonora em FM	C	20050919	VJ 10000-TR	VJ 10000-TR	0
+001600402131	20040217		RVR Elettronica SLR (Bo)	0	Itália	Transmissor de Radiodifusão Sonora em FM	C	20050917	VJ 5000-TR	VJ 5000-TR	0
+001610402217	20040217		Samsung Electronics Co Ltd.	0	Coreia do Sul	Equipamento de Fac-Símile	C	20050120	WorkCentre PE16	WorkCentre PE16	0
+001620401869	20040217		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060202	BCM92035NMD	BCM92035NMD	0
+001630402221	20040323		Paradyne Networks Inc.	0	Estados Unidos	Multiplex de Acesso DSL - DSLAM	E		BitStorm 4800 4821-A1-420 0BR, BitStorm 4800 4821-A1-422 0BR, BitStorm 4800 4821-A1-440 0BR, BitStorm 4800 482	BitStorm 4800 4821-A1-420 0BR, BitStorm 4800 4821-A1-422 0BR, BitStorm 4800 4821-A1-440 0BR, BitStorm 4800 4821-A1-442 0BR	1
+001650400692	20040407		Zirok Eletrônica Ltda.	0	Brasil	Antena Direcional	S	20110918	WLL-244	WLL-244	1
+001660400583	20040219		Indel Indústria Eletrônica Ltda.	0	Brasil	Sistema de Retificadores	E		SR 1200A/-48V/2.4.3	SR 1200A/-48V/2.4.3	1
+001670400692	20051114		Zirok Eletrônica Ltda.	0	Brasil	Antena para Estação Terrena	S	20110721	VSAT-90, VSAT-120	VSAT-90, VSAT-120	1
+001680401003	20040219	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20050212	G7100	G7100	1
+001690402226	20040219	lg	LG Electronics Inc. Mobile Communications Company	0	Coreia do Sul	Telefone Móvel Celular	C	20050212	G7100	G7100	1
+001700401003	20040219	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20050212	G5300i	G5300i	1
+001710402226	20040219	lg	LG Electronics Inc. Mobile Communications Company	0	Coreia do Sul	Telefone Móvel Celular	C	20050212	G5300i	G5300i	1
+001720401003	20040219	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20050212	G5400	G5400	1
+001730402226	20040219	lg	LG Electronics Inc. Mobile Communications Company	0	Coreia do Sul	Telefone Móvel Celular	C	20050212	G5400	G5400	1
+001740400639	20040805		Alcatel Cabos Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-NZD-DD-G	CFOA-NZD-DD-G	1
+001750402180	20040219		Sender S/A	0	Chile	Transmissor de Radiodifusão Sonora em AM	C	20051202	AM 120000 SS, AM 60000 SS, AM 25000 SS, AM 15000 SS, AM 7500 SS, AM 3000 SS	AM 120000 SS, AM 60000 SS, AM 25000 SS, AM 15000 SS, AM 7500 SS, AM 3000 SS, AM 1500 SS	0
+001760402211	20040407		Vocollect Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060108	TT-600-37360	TT-600-37360	0
+001770401631	20040302		RGCom Ltda.	0	Brasil	Estação Terminal de Acesso	C	20050211	CELF G2000	CELF G2000	1
+001780402142	20040302		3Com Corporation	0	Estados Unidos	Equipamento de Rede de Dados	E		Router 5640	Router 5640	0
+001790401869	20040308		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20050825	BCM94301MPL	BCM94301MPL	0
+001800401990	20110311		APB Automação S.A.	0	Brasil	Transceptor de Radiação Restrita	S	20120115	V3066	V3066	1
+001830402137	20040302		SpectraLink Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20050827	3616, 3626	3616, 3626	0
+001850401177	20040302		Clamper Industria E Comercio Ltda	0	Brasil	Módulo Protetor	E		MP-N (S)	MP-N (S)	1
+001860401177	20040302		Clamper Industria E Comercio Ltda	0	Brasil	Módulo Protetor	E		MP-R (G)	MP-R (G)	1
+001870401049	20040302		Optel Ltda.	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-AS200-G NR/RC	CFOA-SM-AS200-G NR/RC	1
+001880401387	20040308		Wi Lan Inc	0	Canadá	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20111106	VIP 110-24	VIP 110-24	0
+001900402138	20040308		Nortel Networks Inc	0	Estados Unidos	Multiplexador de Dados	E		Passport 5430	Passport 5430	1
+001910402138	20040308		Nortel Networks Inc	0	Estados Unidos	Multiplexador de Dados	E		ARN	ARN	1
+001920401872	20050825	motorola	Motorola Communications Israel Ltd.	0	Israel	Estação Terminal de Acesso	S	20080810	C18	C18	1
+001930402142	20040308		3Com Corporation	0	Estados Unidos	Equipamento para Interconexão de Redes	E		3Com Router 5680	3Com Router 5680	0
+001940402142	20040308		3Com Corporation	0	Estados Unidos	Equipamento para Interconexão de Redes	E		3Com Router 5231	3Com Router 5231	0
+001950401597	20170904		Huawei Technologies Co. Ltd.	0	China	Multiplexador de Dados	E		Quidway R1760	Quidway R1760	1
+001960400347	20040308	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050217	SCH-A655	SCH-A655	1
+001970400953	20040308	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050217	SCH-A655	SCH-A655	1
+001980401808	20040308	sony	Sony Ericsson Mobile Communications Taiwan	0	Taiwan	Estação Terminal de Acesso	C	20050218	GC75	GC75	1
+002000402206	20040308		Olitec S.A.	0	França	Modem Digital XDSL	C	20041205	V3	V3	0
+002010401332	20040323		Midas Communication Technologies PVT. Ltd.	0	Índia	Central de Comutação e Controle	E		DIU-200	DIU-200	0
+002020401931	20040308		D-Link Corporation	0	Taiwan	Modem Digital XDSL	C	20061212	DSL-502G	DSL-502G	0
+002030401931	20040308		D-Link Corporation	0	Taiwan	Modem Digital XDSL	C	20041212	DSL-504G	DSL-504G	0
+002040401381	20040308		Gilat Satellite Networks Ltd.	0	Israel	Modem para Estação Terrena	C	20060219	IDU SkyStar 360E, IDU SkyStar 360	IDU SkyStar 360E, IDU SkyStar 360	0
+002050401381	20040308		Gilat Satellite Networks Ltd.	0	Israel	Modem para Estação Terrena	C	20060219	SkyStar Advantage, SkyStar DialAway IP	SkyStar Advantage, SkyStar DialAway IP	0
+002060402219	20040308		Wavesat Wireless Inc.	0	Canadá	Amplificador de Potência RF	C	20060122	WPA-14014542-16-ES-01	WPA-14014542-16-ES-01	0
+002070402205	20040316		K-best Technology Inc	0	Taiwan	Amplificador de Potência RF	C	20051219	BL2011N9, BL2012N9	BL2011N9, BL2012N9	0
+002080402082	20040316		Ericsson Radio Access AB	0	Suécia	Amplificador de Potência RF	S	20060127	KRY 112 14/12	KRY 112 14/12	1
+002090401900	20040316		Panasonic Corporation	0	Japão	Transceptor para Estação Terrena (não SMM)	C	20060130	KX-G7201N	KX-G7201N	0
+002100402224	20040316		Komatsu LTD	0	Japão	Transceptor para Estação Terrena (não SMM)	C	20060130	TC300	TC300	1
+002110402219	20040316		Wavesat Wireless Inc.	0	Canadá	Transmissor para Estação Terrena	C	20060218	WTX-596443-70-ES-20	WTX-596443-70-ES-20	0
+002120401065	20040316		Mikom GmbH	0	Alemanha	Repetidor Celular	C	20060220	MR801B Power, MR801B	MR801B Power, MR801B	0
+002130400657	20040316		Icom Incorporated	0	Japão	Transceptor Portátil FM	C	20051210	IC-F4GS	IC-F4GS	0
+002140400657	20040316		Icom Incorporated	0	Japão	Repetidor não TV	C	20051210	IC-FR4000	IC-FR4000	0
+002150400657	20040316		Icom Incorporated	0	Japão	Transceptor Portátil FM	C	20051210	IC-F12	IC-F12	0
+002160400657	20080811		Icom Incorporated	0	Japão	Transceptor Móvel FM	S	20110711	IC-F121, IC-F121S	IC-F121, IC-F121S	0
+002170400657	20040326		Icom Incorporated	0	Japão	Transceptor Portátil FM	C	20051210	IC-F4GT	IC-F4GT	0
+002180400517	20100618		Prestec Indústria, Comércio e Serviços Ltda.	0	Brasil	Transmissor de Radiodifusão Sonora em AM	S	20160305	HTM-10	HTM-10	1
+002190401403	20040702		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20080220	FR651100*B2, FR651100DB3, FR651105*B2, FR651105DB3, FR651110*B2, FR651110DB3	FR651100*B2, FR651100DB3, FR651105*B2, FR651105DB3, FR651110*B2, FR651110DB3, FR651200*BL2, FR651200DBL3	1
+002200401403	20050502		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20080220	FR901105DBL3, FR901110*B2, FR901110DB3, FR901110*BL2, FR901110DBL3, FR901200*B2	FR900900*B2, FR900900DB3, FR900905*B2, FR900905DB3, FR900910*B2, FR900910DB3, FR901100*B2, FR901100DB3	1
+002210401403	20040316		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20070308	FV651700XC, RV651800XC3, RV651802XC3, RV651804XC3, RV651806XC3, RV651804XC	FV651700XC, FV651702XC, FV651704XC, FV651700XC2, FV651702XC2, FV651704XC2, FV651700XC3, FV651702XC3	1
+002220400192	20040614		Nec Corporation	0	Japão	Transceptor Digital	C	20060504	Pasolink 8 GHz	Pasolink 8 GHz	0
+002230400347	20040325	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050309	SGH-E700	SGH-E700	1
+002240400953	20040325	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050309	SGH-E700	SGH-E700	1
+002250400421	20040325		Harris Corporation	0	Canadá	Transceptor Digital	C	20060217	MICROSTAR 15 GHz	MICROSTAR 15 GHz	0
+002260400502	20041122	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050812	V600 (G 8/9/1.8/1.9)	V600 (G 8/9/1.8/1.9)	1
+002270402228	20040325		Transcore Inc.	0	Estados Unidos	Antena Direcional	C	20060216	AA3152 / 05180-04	AA3152 / 05180-04	0
+002280402228	20041019		Transcore Inc.	0	Estados Unidos	Transceptor Digital	C	20060830	eGo 2210 05653-01, eGo 2110 05652-01	eGo 2210 05653-01, eGo 2110 05652-01	0
+002290402194	20040325		Syntech Information CO.,Ltd	0	Taiwan	Equipamento de Radiocomunicação de Radiação Restrita	C	20041226	3510, 8110	8110, 3510	0
+002300402248	20090803		Trunknet Comércio E Telecomunicações Ltda.	0	Brasil	Transceptor Fixo FM	S	20080129	TKN-460	TKN-460	1
+002310401381	20040325		Gilat Satellite Networks Ltd.	0	Israel	Transceptor para Estação Terrena (não SMM)	C	20090115	AN 165010	AN 165010	0
+002320402066	20040329		Codan Limited	0	Austrália	Transceptor Móvel AM	C	20060216	NGT SR, NGT VR	NGT SR, NGT VR	0
+002330400185	20060125		Advantech	0	Estados Unidos	Amplificador de Potência RF	S	20080113	AWSA-C150-CGE	AWSA-C150-CGE	0
+002340401938	20090129		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-AS200-G RC	CFOA-SM-AS200-G RC	1
+002350402246	20040323		Quake Global, Inc.	0	Estados Unidos	Transceptor para Estação Terrena (não SMM)	C	20060308	Q2000	Q2000	0
+002360400164	20040325		Symbol Technologies, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060107	LA -4121	LA -4121	0
+002370400164	20040325		Symbol Technologies, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060107	LA -302(x) Family	LA -302(x) Family	0
+002380402247	20040323		Multiband Antennas Limited	0	Irlanda	Antena Omnidirecional	C	20060308	Dynaflex	Dynaflex	0
+002390400733	20210201		Digitro Tecnologia Ltda	0	Brasil	Central Privada de Comutação Telefônica	E	20280218	NGC office	NGC office	1
+002400401636	20040329	motorola	Motorola Inc	0	Estados Unidos	Central de Comutação e Controle	E		MSS-C	MSS-C	1
+002410400853	20040329		Technicolor Brasil Midia E Entretenimento Ltda.	0	Brasil	Modem Digital XDSL	C	20030918	Speed Touch 570	Speed Touch 570	1
+002420402231	20040325		Johnson Controls Automotive Electr. do Brasil Ltda	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	C	20060227	CR 7003	CR 7003	1
+002430401124	20040329		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-64	E		6350	6350	0
+002440400733	20040329		Digitro Tecnologia Ltda	0	Brasil	Central Privada de Comutação Telefônica	C	20050226	NGC business	NGC business	1
+002450400733	20240416		Digitro Tecnologia Ltda	0	Brasil	Central Privada de Comutação Telefônica	E	20280404	NGC corporate		1
+002460401712	20071031		Verifone Inc.	0	Estados Unidos	Modem Analógico	S	20090831	OMNI 5150	OMNI 5150	1
+002550402088	20040326		Vanguard Networks Solutions, LLC	0	Estados Unidos	Equipamento para Interconexão de Redes	E		Vanguard 320	Vanguard 320	1
+002560402088	20040326		Vanguard Networks Solutions, LLC	0	Estados Unidos	Equipamento para Interconexão de Redes	E		Vanguard 340, Vanguard 342	Vanguard 340, Vanguard 342	1
+002600401714	20040329		Opticom Communications do Brasil Ltda.	0	Brasil	Modem Digital XDSL	S	20050312	DSLink 220U/E, DSLink 220E	DSLink 220U/E, DSLink 220E	1
+002610401569	20060316		Microsoft Corporation	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	S	20071020	1007 / 1008	1007 / 1008	1
+002620401989	20040325		Alvarion Ltd.	0	Israel	Transceptor para Estação Rádio Base	C	20060303	RPC	RPC	1
+002630401989	20040329		Alvarion Ltd.	0	Israel	Estação Terminal de Acesso	C	20050303	FAUb 1, FAUb 1D, FAUb 2, FAUb 2D, FAUb 4	FAUb 1, FAUb 1D, FAUb 2, FAUb 2D, FAUb 4	1
+002650400151	20040329		Moseley Associates Inc.	0	Estados Unidos	Transceptor Digital	C	20060317	NX64A	NX64A	0
+002660402243	20040325		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20050302	3105	3105	1
+002670402249	20061130		Omnilink Tecnologia S.A.	0	Brasil	Estação Terminal de Acesso	S	20070312	RI 1450, RI 1460 MAX, RI 1480 MAX, RI 1454 MAX	RI 1450, RI 1460 MAX, RI 1480 MAX, RI 1454 MAX	1
+002680402250	20181123		Kidasen Industria e Comercio de Antenas Ltda	0	Brasil	Antena Direcional	E	20280218	CF-914, CF-917, CF-920	CF-914, CF-917, CF-920	1
+002690402253	20040330		Triz Communication Group	0	Coreia do Sul	Modem Digital XDSL	S	20061028	TZ5500E	TZ5500E	0
+002700402253	20040330		Triz Communication Group	0	Coreia do Sul	Modem Digital XDSL	S	20061104	TZ3200U	TZ3200U	0
+002710400639	20040330		Alcatel Cabos Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-AS200-S NR/RC	CFOA-SM-AS200-S NR/RC	1
+002720401403	20040407		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20080322	FV651100XB2, FV651105XB2, FV651110XB2, FV651100XB3, FV651105XB3, FV651110XB3	FV651100XB2, FV651105XB2, FV651110XB2, FV651100XB3, FV651105XB3, FV651110XB3, FV651200XBL2, FV651205XBL2	1
+002730400502	20040407	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	19010101	C151	C151	1
+002740400532	20040407		Multitone Electronics PLC	0	Reino Unido	Transmissor de Radiochamada	C	20060322	P251	P251	1
+002750402258	20040407		Aperto Networks Inc.	0	Estados Unidos	Antena Direcional	C	20060302	PWA3500-80	PWA3500-80	0
+002760400333	20040407		Central de Radiocomunicação Telecom Ltda.	0	Brasil	Transmissor de Supervisão e Controle	C	20060316	DXNET_4E	DXNET_4E	1
+002770402249	20060626		Omnilink Tecnologia S.A.	0	Brasil	Estação Terminal de Acesso	S	20070323	Rastreador Inteligente RI 3450	Rastreador Inteligente RI 3450	1
+002780401130	20060529		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	C	20050305	SDGOB-0306-02	SDGOB-0306-02	1
+002790400953	20040407	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050405	SCH-N395	SCH-N395	1
+002800401869	20040407		Broadcom Corporation	1	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	C	20060322	BCM92040LMF-M	BCM92040LMF-M	0
+002810402254	20040407		Techna Ind. e Com. de Eletroeletrônicos Ltda	0	Brasil	Bloqueador de Chamada Telefônica	C	20050316	Mini Bloqueador Digital	Mini Bloqueador Digital	1
+002820402256	20040407		Romualdo Zampollo-ME/Asstran Telecomunicações	0	Brasil	Bloqueador de Chamada Telefônica	C	20050318	Mini Block Senior	Mini Block Senior	1
+002840400601	20040407		Ericsson AB (CDC Borás)	0	Suécia	Transceptor Digital	C	20060319	MDRS 155S 23 GHz	MDRS 155S 23 GHz	0
+002850402252	20220704		Nome não mostrado	0	Brasil	Transmissor de Radiodifusão Sonora em FM	S	20240310	FM3000, S10K FM, FM1000		1
+002860402232	20040504		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060303	WUSB11	WUSB11	0
+002870401547	20040407		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	C	20050318	7200	7200	0
+002880402086	20040407		Panasonic Mobile Communic. of the Philippines	0	Filipinas	Telefone Móvel Celular	C	20050309	EB-G51M, EB-G51E	EB-G51M, EB-G51E	1
+002890401514	20040407		Brasfio Indústria e Comércio S/A	0	Brasil	Cabo de Fibras Ópticas	C		CFOA-SM-AS200 NR	CFOA-SM-AS200 NR	1
+002900402221	20040407		Paradyne Networks Inc.	0	Estados Unidos	Multiplex de Acesso DSL - DSLAM	E		4222-A1-522 0BR, 4222-A1-531 0BR, 4223-A1-522 0BR, 4223-A1-531 0BR, 4229-A1-520 0BR, 4229-A1-531 0BR	4222-A1-522 0BR, 4222-A1-531 0BR, 4223-A1-522 0BR, 4223-A1-531 0BR, 4229-A1-520 0BR, 4229-A1-531 0BR	1
+002910401918	20040407		Kyocera Wireless do Brasil Ltda.	0	Brasil	Telefone Móvel Celular	C	20050318	Kyocera SE 44	Kyocera SE 44	1
+002920400347	20040407	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050405	SCH-N395	SCH-N395	1
+002940400648	20040407		Baytec Tecnologia Ltda.	0	Brasil	Conector de Blindagem	E		CBCT	CBCT	1
+002950400648	20040407		Baytec Tecnologia Ltda.	0	Brasil	Conector de Blindagem	E		CBVT	CBVT	1
+002960400192	20040407		Nec Corporation	0	Japão	Transceptor Digital	C	20060319	TRP-6G150MB	TRP-6G150MB	0
+002970400554	20040407		Digitel S/A - Indústria Eletrônica	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20080228	FlexWave 2410	FlexWave 2410	1
+002980400706	20040407		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20090827	CE-16418C	CE-16418C	1
+002990400706	20040407		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20060116	CE-1549D	CE-1549D	1
+003000400706	20040407		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20090928	CE-1709BD1	CE-1709BD1	1
+003010400706	20040407		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20060116	CE-15418D	CE-15418D	1
+003020401705	20040407		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20120322	UMWD-03319-2D, UMWD-03319-4D, UMWD-03319-6D, UMWD-03319-XD, UMWD-03319-0D	UMWD-03319-XD, UMWD-03319-0D, UMWD-03319-2D, UMWD-03319-4D, UMWD-03319-6D	1
+003030402233	20040407		Teletronics International Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060227	XI-325H	XI-325H	0
+003040400160	20040407	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Telefone de Assinante	S	20120618	INTELBRAS ID DTMF	INTELBRAS ID DTMF	1
+003050401668	20040407		Digitron da Amazônia Indústria e Comércio Ltda.	0	Brasil	Modem Analógico	C	20050211	PM560MS	PM560MS	1
+003060402236	20040407		Digitron da Bahia Indústria e Comércio Ltda	0	Brasil	Modem Analógico	C	20050211	PM560MS	PM560MS	1
+003070400657	20040407		Icom Incorporated	0	Japão	Transceptor Móvel FM	C	20060323	IC-F211, IC-F211S	IC-F211, IC-F211S	0
+003080402234	20070309		D-Link Corporation	0	Taiwan	Modem Digital XDSL	S	20080204	DSL-210	DSL-210	0
+003090401190	20040413		Powerwave Technologies Inc.	0	Suécia	Antena Direcional	C	20060308	7336-10 ALIC-800-2500-90/60-6/9i-N	7336-10 ALIC-800-2500-90/60-6/9i-N	1
+003120402239	20040413		Samsung Electro-Mechanics Co. Ltd.	0	Coreia do Sul	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060303	SWL-2300P	SWL-2300P	0
+003130400502	20040413	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050318	C357	C357	1
+003140402251	20040413		Shenzhen HYT Science & Technology Co., Ltd.	0	China	Transceptor Portátil FM	C	20060312	TC-268S	TC-268S	0
+003150402251	20040413		Shenzhen HYT Science & Technology Co., Ltd.	0	China	Transceptor Portátil FM	C	20060312	TC-368S	TC-368S	0
+003160401334	20040413		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Portátil FM	C	20050327	VX-210AU	VX-210AU	0
+003170401334	20040413		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Portátil FM	C	20050327	VX-210AV	VX-210AV	0
+003180402258	20040414		Aperto Networks Inc.	0	Estados Unidos	Transceptor Digital	C	20060402	PWR 3500-02, PWAP 3500-02, PWPR 3500-02, PWSR 3500-02, Packet Wave 230-35	PWR 3500-02, PWAP 3500-02, PWPR 3500-02, PWSR 3500-02, Packet Wave 230-35	0
+003190400855	20040414		Induscabos Condutores Elétricos Ltda.	0	Brasil	Fio Telefônico Interno	C	20041213	FI	FI	1
+003200400855	20040414		Induscabos Condutores Elétricos Ltda.	0	Brasil	Fio Telefônico Externo	C	20041213	FE-100	FE-100	1
+003210400160	20040414	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Central Privada de Comutação Telefônica	S	20160615	CORP 16000	CORP 16000	1
+003220400468	20040414		Evadin Industria Amazonia S.A.	0	Brasil	Telefone Móvel Celular	C	20050330	MTD-7500	MTD-7500	1
+003230400563	20040910		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20050422	3205n, 3205, 3205i	3205, 3205n, 3205i	1
+003240401919	20060209		Nokia Mobile Phones, Inc	0	Hungria	Telefone Móvel Celular	C	20060326	6230, 6230i	6230, 6230i	0
+003250400906	20190827		Newpower Sistemas de Energia Ltda.	0	Brasil	Acumulador de Energia Chumbo-Ácido Estacionário (ventilado)	S	20221030	46TFE-2750, 50TFE-3000, 54TFE-3300, 3TFE-25/3, 5TFE-50, 5TFE-50/3	3TFE-25/3, 5TFE-50, 5TFE-50/3, 7TFE-75, 7TFE-75/3, 7TFE-200, 7TFE-225, 9TFE-100	1
+003260400380	20040416		Parks S/A Comunicações Digitais	0	Brasil	Modem Digital XDSL	C	20050315	Altavia 614R-11	Altavia 614R-11	1
+003270402270	20040416		Lucent Technologies Inc	0	Estados Unidos	Multiplex Óptico WDM	E		Wavestar OLS 1.6T	Wavestar OLS 1.6T	0
+003280401914	20040416		ZTE Corporation	0	China	Transceptor Digital	S	20051219	ZXBWA AU-3E-ODU	ZXBWA AU-3E-ODU	1
+003290401086	20040416		Cisco Systems, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060323	AIR-AP1120B-A-K9	AIR-AP1120B-A-K9	0
+003300401914	20040416		ZTE Corporation	0	China	Transceptor Digital	C	20051219	ZXBWA SU-3E-ODU	ZXBWA SU-3E-ODU	1
+003320401914	20040416		ZTE Corporation	0	China	Multiplexador de Dados	E		ZXBWA-3E-AU	ZXBWA-3E-AU	1
+003330400485	20040416		Corning Comunicações Ópticas S.A.	0	Brasil	Conector para Cabo Telefônico	E		UP2	UP2	1
+003340400485	20040416		Corning Comunicações Ópticas S.A.	0	Brasil	Conector para Cabo Telefônico	E		UP3	UP3	1
+003350400485	20040416		Corning Comunicações Ópticas S.A.	0	Brasil	Conector para Cabo Telefônico	E		UY	UY	1
+003360400485	20040629		Corning Comunicações Ópticas S.A.	0	Brasil	Conector para Cabo Telefônico	E		UR	UR	1
+003370402257	20040420		Aethra SPA.	0	Itália	Modem Digital XDSL	C	20050416	STARBRIDGE EU	STARBRIDGE EU	0
+003380402266	20040420		Delphi Deutschland GmbH	0	Alemanha	Equipamento de Radiocomunicação de Radiação Restrita	C	20051201	WFS 125VO	WFS 125VO	0
+003390402267	20040420		Delphi Deutschland GmbH	0	Alemanha	Dispositivo de Operação Periódica	C	20060217	VO-AM 315 MHz	VO-AM 315 MHz	0
+003400400746	20040420		KF Tecnologia Ltda.	0	Brasil	Transceptor Digital	C	20060227	KFT400/4C	KFT400/4C	1
+003410401003	20040420	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20070323	LG-BX4170	LG-BX4170	1
+003420400574	20040420	lg	LG Electronics Inc.	0	Coreia do Sul	Telefone Móvel Celular	C	20050323	LG-BX4170	LG-BX4170	1
+003430401976	20040420	sony	Sony Ericsson Mobile Communications Beijing	0	China	Telefone Móvel Celular	C	20050402	T630	T630	1
+003440402268	20050801		Beuacom Co., Ltd.	0	Coreia do Sul	Telefone Móvel Celular	S	20070712	T301B	T301B	0
+003450402259	20040420		Venko Telecomunicações Ltda.	0	Brasil	Telefone Móvel Celular	C	20090115	Estilo	Estilo	1
+003470402142	20040901		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060702	WL-531	WL-531	0
+003480400457	20040429		Adema S/A	0	Argentina	Transmissor de Radiodifusão Sonora em AM	S	20100317	TXAM-102A, TXAM-302, TXAM-502, TXAM-103, TXAM-253	TXAM-102A, TXAM-302, TXAM-502, TXAM-103, TXAM-253	0
+003490400088	20040429		E.F. Johnson Company	0	Estados Unidos	Transceptor Móvel FM	C	20060407	242-5317-***-****	242-5317-***-****	0
+003500400805	20040429		Leucotron Tecnologia da Informacao Ltda.	0	Brasil	Central Privada de Comutação Telefônica	C	20050323	Soho Express, Soho Express/N	Soho Express, Soho Express/N	1
+003510400873	20040429		Orteng Equipamentos e Sistemas Ltda.	0	Brasil	Sistema de Retificadores	E		SR200A/-48V/1.3.4, SR400A/-48V/1.3.4, SR600A/-48V/1.3.4, SR100A/-48V/1.3.3, SR200A/-48V/1.3.3, SR400A/-48V/1.3	SR100A/-48V/1.3.3, SR200A/-48V/1.3.3, SR400A/-48V/1.3.3, SR600A/-48V/1.3.3, SR100A/-48V/1.3.4, SR200A/-48V/1.3.4, SR400A/-48V/1.3.4, SR600A/	1
+003520400583	20040429		Indel Indústria Eletrônica Ltda.	0	Brasil	Unidade Retificadora	E		UR 6A/-48V/4.1.2	UR 6A/-48V/4.1.2	1
+003530400583	20040429		Indel Indústria Eletrônica Ltda.	0	Brasil	Unidade Retificadora	E		UR 25A/-48V/4.1.2	UR 25A/-48V/4.1.2	1
+003540400583	20040429		Indel Indústria Eletrônica Ltda.	0	Brasil	Unidade Retificadora	E		UR 12A/-48V/4.1.2	UR 12A/-48V/4.1.2	1
+003550400192	20080523		Nec Corporation	0	Japão	Transmissor de Televisão	S	20100329	PCN-1615SSH/1x2, PCN-1615SSH/1, PCN-1601SSPEH/1S, PCN-1605SSH/1, PCN-1630SSPH/1, PCN-1605SSL/1	PCN-1615SSH/1x2, PCN-1615SSH/1, PCN-1601SSPEH/1S, PCN-1605SSH/1, PCN-1605SSL/1, PCN-1602SSH/1S, PCN-1610SSH/1, PCN-1620SSH/1	0
+003560401094	20040429		Digistar Telecomunicacoes S/A	0	Brasil	Central Privada de Comutação Telefônica	C	20050220	XE-32 (V2)	XE-32 (V2)	1
+003570401176	20040429		UtStarcom Inc	0	Estados Unidos	Multiplex de Acesso DSL - DSLAM	E		AN 2000 IB	AN 2000 IB	0
+003580400502	20040429	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050408	C202 (G 9/1.8)	C202 (G 9/1.8)	1
+003590401138	20171221		Teracom Telematica S.A.	0	Brasil	Terminal de Linha Óptica com Multiplex Integrado	E		DM4E1S	DM4E1S	1
+003600400563	20040429		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Estação Terminal de Acesso	C	20050413	2272	2272	1
+003610402261	20040429		Harmer and Simmons Ltd	0	Reino Unido	Unidade Retificadora	E		SM1800-54-34	SM1800-54-34	0
+003620401705	20040429		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20100408	CTSG-10513-0D	CTSG-10513-0D	1
+003630401693	20040429		Pst Eletronica Ltda.	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	S	20140329	TX4B-SAW	TX4B-SAW	1
+003640402265	20040429	dell	Wistron Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060220	HC02U	HC02U	0
+003650401868	20040429		Palm Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060413	Tungsten T3	Tungsten T3	0
+003660400502	20041207	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Troncalizado - Portátil	S	20080411	i830, i833	i830, i833	1
+003670400324	20040429		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Conector para Cabo Coaxial	E		Tipo N	Tipo N	1
+003680401431	20040429		Radio Frequency Systems	0	Estados Unidos	Conector para Cabo Coaxial	E		Tipo 7/16 DIN	Tipo 7/16 DIN	0
+003690400324	20040429		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Conector para Cabo Coaxial	E		Tipo 7/16 DIN	Tipo 7/16 DIN	1
+003700400484	20040511		3m Do Brasil Ltda	0	Brasil	Conector para Cabo Telefônico	E		4005-DPM-BR	4005-DPM-BR	1
+003710400484	20040503		3m Do Brasil Ltda	0	Brasil	Módulo Protetor	C		MC-BR	MC-BR	1
+003720400484	20080708		3m Do Brasil Ltda	0	Brasil	Conector para Cabo Telefônico	E		4000-D-BR	4000-D-BR	1
+003730400484	20080125		3m Do Brasil Ltda	0	Brasil	Conector para Cabo Telefônico	E		211-BR	211-BR	1
+003740400484	20080125		3m Do Brasil Ltda	0	Brasil	Conector para Cabo Telefônico	E		UB2-BR	UB2-BR	1
+003750400484	20080125		3m Do Brasil Ltda	0	Brasil	Conector para Cabo Telefônico	E		UR2-BR	UR2-BR	1
+003760400484	20080125		3m Do Brasil Ltda	0	Brasil	Conector para Cabo Telefônico	E		UY2-BR	UY2-BR	1
+003770402232	20040430		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060330	WPC11	WPC11	0
+003780401321	20040503		ABB Ltda.	0	Brasil	Equipamento de Ondas Portadoras	S	20080119	ETL 540, ETL 580, ETL 505	ETL 505, ETL 540, ETL 580	1
+003790402220	20040503		Fibracem Teleinformatica Ltda.	0	Brasil	Conector de Fibra Óptica	E		SC-APC-SM	SC-APC-SM	1
+003800402280	20040503		Growell Telecom Co, Ltd.	0	Coreia do Sul	Estação Terminal de Acesso	C	20050414	GW - 1031C	GW - 1031C	0
+003810401859	20040505		Canon Zhuhai Inc	0	China	Equipamento de Fac-Símile	C	20050326	ImageCLASS MF5550	ImageCLASS MF5550	0
+003820402273	20040505		Solectron Ind. Com. Serv. e Exp. do Brasil Ltda.	0	Brasil	Modem Digital XDSL	C	20050408	ARX-C, ARX-U, ARX-E	ARX-C, ARX-U, ARX-E	1
+003850401597	20040505		Huawei Technologies Co. Ltd.	0	China	Modem Digital XDSL	C	20050408	SmartAX MT800	SmartAX MT800	1
+003860400502	20040505	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050422	C358	C358	1
+003870401705	20040505		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	C	20060422	D100-0038	D100-0038	1
+003880402260	20040505		Lipman Electronic Engineering Ltd.	0	Israel	Estação Terminal de Acesso	S	20070502	Nurit 8000S	Nurit 8000S	0
+003890400627	20200821		ICA Telecomunicações Ltda.	0	Brasil	Telefone de Uso Público	S	20240326	TP5000C/LE		1
+003900402241	20040511		Seimac Limited	0	Canadá	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060308	SolidLink	SolidLink	0
+003910402093	20040511		Senao International Co, Ltd	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060316	SL-2611 CB3 PLUS (DELUXEXF200)	SL-2611 CB3 PLUS (DELUXEXF200)	0
+003920402093	20040511		Senao International Co, Ltd	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060317	SL-2511 BG PLUS	SL-2511 BG PLUS	0
+003930402093	20040511		Senao International Co, Ltd	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060329	SL-2511 CD Plus Ext2, SL-2511 CD Plus	SL-2511 CD Plus Ext2, SL-2511 CD Plus	0
+003940401003	20040511	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20050422	LG-BD2233	LG-BD2233	1
+003950400574	20040511	lg	LG Electronics Inc.	0	Coreia do Sul	Telefone Móvel Celular	C	20050422	LG-BD2233	LG-BD2233	1
+003960400330	20040511	motorola	Motorola Mobility LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060408	SYN0717A	SYN0717A	1
+003970402243	20040511		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060402	CK-1W	CK-1W	1
+003980402213	20040511		Scope Telematics International Sales Limited	0	Irlanda	Estação Terminal de Acesso	C	20041204	MHub	MHub	0
+003990402079	20040511		Xicom Technology Inc.	0	Estados Unidos	Amplificador de Potência RF	C	20060416	XTU-750K	XTU-750K	0
+004000402120	20040511		Nortel Networks Inc	0	Canadá	Multiplex SDH - Equipamento STM-64	E		Optera Connect HDX Compact	Optera Connect HDX Compact	1
+004010401332	20040511		Midas Communication Technologies PVT. Ltd.	0	Índia	Repetidor Celular	S	20080210	RBS-100	RBS-100	0
+004020401504	20040511		Nortel Networks Inc.	0	Canadá	Transceptor para Estação Rádio Base	C	20060331	Compact Metro Cell	Compact Metro Cell	1
+004030401975	20040511		Stein Telecom Ltda	0	Brasil	Transceptor Fixo (Assinante Rural)	S	20070331	TMC-45 (Assinante)	TMC-45 (Assinante)	1
+004040401975	20040511		Stein Telecom Ltda	0	Brasil	Transceptor Fixo (Base Rural)	S	20080410	TMC-45 (Base)	TMC-45 (Base)	1
+004050400170	20040511		Tait Limited	0	Nova Zelândia	Transceptor Móvel FM	C	20051111	T2010	T2010	0
+004060401332	20060720		Midas Communication Technologies PVT. Ltd.	0	Índia	Estação Terminal de Acesso	S	20070210	FRS-100	FRS-100	0
+004070402221	20040511		Paradyne Networks Inc.	0	Estados Unidos	Multiplex de Acesso DSL - DSLAM	E		GranDSLAM 8820	GranDSLAM 8820	1
+004080402221	20040511		Paradyne Networks Inc.	0	Estados Unidos	Multiplex de Acesso DSL - DSLAM	E		GranDSLAM 8620	GranDSLAM 8620	1
+004100401065	20040511		Mikom GmbH	0	Alemanha	Repetidor Celular	C	20060322	Britecell	Britecell	0
+004110402221	20040511		Paradyne Networks Inc.	0	Estados Unidos	Modem Digital XDSL	C	20050416	BitStorm 6200 6210-A1-200 0BR, BitStorm 6200 6211-A1-200 0BR	BitStorm 6200 6210-A1-200 0BR, BitStorm 6200 6211-A1-200 0BR	1
+004120400164	20040517		Symbol Technologies, Inc	0	Estados Unidos	Modem Analógico	C	20050331	MDM9000	MDM9000	1
+004130402279	20040622		Lite-On Technology Corp	0	Taiwan	Modem Analógico	C	20050416	D-1156I/#A1A	D-1156I/#A1A	0
+004140402285	20040517		4RF Comunications Ltd.	0	Nova Zelândia	Transceptor Digital	C	20060322	Aprisa SE	Aprisa SE	0
+004150401119	20040517		Actiontec Electronics, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20050722	BTM200	BTM200	0
+004160400800	20040518		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOI-SM-MF COG	CFOI-SM-MF COG	1
+004170402002	20060303		Siemens SA División Informática y Comunicaciones	0	Argentina	Identificador de Chamada Telefônica	C	20050422	ID 300	ID 300	1
+004180402096	20040518		JVCKenwood Corporation	0	Japão	Transceptor Portátil FM	S	20080122	TK-280	TK-280	0
+004190402096	20040518		JVCKenwood Corporation	0	Japão	Transceptor Portátil FM	S	20080122	TK-353	TK-353	0
+004200402234	20040518		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060209	DWL-520+	DWL-520+	0
+004210401872	20040518	motorola	Motorola Communications Israel Ltd.	0	Israel	Estação Terminal de Acesso	C	20060110	G20	G20	1
+004220402284	20040518		ZTE do Brasil Ltda.	0	Brasil	Telefone Móvel Celular	C	20050426	C133	C133	1
+004230400502	20040518	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050503	C340	C340	1
+004240402289	20040518		palm Comércio de Aparelhos Eletrônicos Ltda.	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060426	Zire 72	Zire 72	1
+004250401119	20040518		Actiontec Electronics, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060405	BMDC200 Rev.B	BMDC200 Rev.B	0
+004260400330	20040917	motorola	Motorola Mobility LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060507	SYN9826A, SYN9826B	SYN9826A, SYN9826B	1
+004270401402	20040518		Marconi Communications Limited	0	Reino Unido	Multiplex SDH - Equipamento STM-16	E		OMS 16-64	OMS 16-64	1
+004280401124	20040518		Tellabs Oy	0	Finlândia	Modem Banda Básica	S	20050405	STU-160	STU-160	1
+004290401124	20040518		Tellabs Oy	0	Finlândia	Modem Digital XDSL	S	20050402	Tellabs 8110 Network Terminating Unit CTE-R	Tellabs 8110 Network Terminating Unit CTE-R	1
+004300400545	20100120		Siemens Ltda	0	Brasil	Transceptor para Estação Rádio Base	S	20151203	S30861-U2325-X, S30861-U2400-X	S30861-U2325-X, S30861-U2400-X	1
+004310402262	20040518		Nokia Corp. Oy	0	Finlândia	Central de Comutação e Controle	E		MSCi, Transit MSCi, Compact MSCi	MSCi, Transit MSCi, Compact MSCi	0
+004320401334	20040525		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Móvel AM	C	20060405	SYSTEM 600	SYSTEM 600	0
+004360401423	20061020		Santel Tecnologia em Comunicações Ltda.Santel	0	Brasil	Telefone de Assinante	S	20150423	GAMA 600	GAMA 600	1
+004380401086	20040709		Cisco Systems, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		Catalyst 4500 Series	Catalyst 4500 Series	0
+004390400873	20040524		Orteng Equipamentos e Sistemas Ltda.	0	Brasil	Unidade de Supervisão CA	E		USCA 1.1	USCA 1.1	1
+004400402281	20040524		Lucent Technologies Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		APX 8000	APX 8000	0
+004410402287	20160419		Haze Battery Co., Ltd.	0	China	Acumulador de Energia Chumbo-Ácido Estacionário (VRLA)	E		HZB2-50, HZB2-100, HZB2-150, HZB2-200, HZB2-250, HZB2-300	HZB2-50, HZB2-100, HZB2-150, HZB2-200, HZB2-250, HZB2-300, HZB2-375, HZB2-400	0
+004420402234	20040524		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060331	DWL-900AP+	DWL-900AP+	0
+004430401722	20040524		Loop Telecommunication International Inc.	0	Taiwan	Multiplexador de Dados	E		3440-CHA	3440-CHA	0
+004440402283	20040524		TV Cable Del Este Sociedad Colectiva	0	Uruguai	Transmissor de Televisão	S	20091107	47L	47L	0
+004560402288	20040528		Radyne Comstream Inc	0	Estados Unidos	Modem para Estação Terrena	C	20090304	DMD 20	DMD 20	0
+004570402288	20040528		Radyne Comstream Inc	0	Estados Unidos	Modem para Estação Terrena	C	20090304	DMD 20 LBST	DMD 20 LBST	0
+004580402162	20040528		Ericsson Radio System AB	0	Suécia	Transceptor para Estação Rádio Base	C	20060524	KRC 131 138/01	KRC 131 138/01	1
+004590402112	20040528		Vertex Standard LMR, Inc.	0	Japão	Transceptor Móvel FM	C	20060526	VX 4204-0-50	VX 4204-0-50	0
+004600400514	20050111		Marconi Communications S.p.A	0	Itália	Multiplex de Acesso DSL - DSLAM	E		AXH Access Hub S4	AXH Access Hub S4	1
+004610401593	20040528		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	C	20060518	SRA Series 3/18 GHz - WB	SRA Series 3/18 GHz - WB	1
+004620402290	20040528		Billion Electric Co. Ltd.	0	Taiwan	Modem Digital XDSL	C	20050504	BIPAC-7100S	BIPAC-7100S	0
+004630402269	20040528		ClearOne Communications	0	China	Sistema de Telefone sem Cordão	C	20050322	MAX WIRELESS	MAX WIRELESS	0
+004640402292	20040528		Invsat Limited	0	Reino Unido	Antena para Estação Terrena	C	20060330	1200SE	1200SE	0
+004650402292	20040528		Invsat Limited	0	Reino Unido	Antena para Estação Terrena	C	20060414	2400SE	2400SE	0
+004660401938	20130510		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-DD-G 144FO NR, CFOA-SM-DD-G 144FO RC	CFOA-SM-DD-G 144FO NR, CFOA-SM-DD-G 144FO RC	1
+004670401938	20090430		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-DD-S	CFOA-SM-DD-S	1
+004680401938	20110502		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo xDSL	S	20140505	CTS-APL-xDSL-40	CTS-APL-xDSL-40	1
+004690401938	20040528		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo Telefônico	C		CTP-APL-xDSL-40	CTP-APL-xDSL-40	1
+004700401938	20100209		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Fio Telefônico Externo	S	20130505	FE-AA-80 PE	FE-AA-80 PE	1
+004710401597	20170904		Huawei Technologies Co. Ltd.	0	China	Plataforma Multisserviço	E		Honet	Honet	1
+004720400746	20040528		KF Tecnologia Ltda.	0	Brasil	Transceptor Digital	C	20060506	KFT400/4E1	KFT400/4E1	1
+004740400380	20040531		Parks S/A Comunicações Digitais	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060504	Netair 2000B	Netair 2000B	1
+004750400601	20040818		Ericsson AB (CDC Borás)	0	Suécia	Transceptor Digital	C	20100603	MDRS 155S 18GHz	MDRS 155S 18GHz	0
+004760401749	20040603		Tait International Limited	0	Nova Zelândia	Transceptor Troncalizado - Portátil	C	20050511	T3030-5212-M10, T3035-5212-M10, T3040-5212-M10	T3030-5212-M10, T3035-5212-M10, T3040-5212-M10	0
+004770400540	20060529		Qualcomm Inc.	0	Estados Unidos	Transceptor Móvel por Satélite	S	20160526	10-J1462	10-J1462	0
+004780400666	20040603		CSM Cartões de Segurança SA	0	Brasil	Cartão para Telefone de Uso Público	C	20050517	Cartão Indutivo para TUP	Cartão Indutivo para TUP	1
+004790400635	20040603		Alcatel France	0	França	Transceptor para Estação Rádio Base	C	20060521	TRAG	TRAG	1
+004800400635	20040603		Alcatel France	0	França	Transceptor para Estação Rádio Base	C	20060521	TAGH	TAGH	1
+004810401975	20040603		Stein Telecom Ltda	0	Brasil	Antena Direcional	S	20140521	YS-4517, YS-4517/2, YS-4517/4, YS-4513, YS-4513/2, YS-4513/4	YS-4513, YS-4513/2, YS-4513/4, YS-4517, YS-4517/2, YS-4517/4	1
+004820400502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20080614	C650 (G 9/1.8/1.9)	C650 (G 9/1.8/1.9)	1
+004830401501	20040603		Siemens Ltda.	0	Brasil	Central Privada de Comutação Telefônica	C	20050513	HiPath 1190	HiPath 1190	1
+004840402293	20040603		JVCKenwood Corporation	0	Singapura	Transceptor Portátil FM	C	20060309	TK-2160	TK-2160	0
+004850402293	20040603		JVCKenwood Corporation	0	Singapura	Transceptor Portátil FM	C	20060309	TK-3160	TK-3160	0
+004860402293	20040603		JVCKenwood Corporation	0	Singapura	Transceptor Portátil FM	S	20060413	TK-2202, TK-2206	TK-2202, TK-2206	0
+004870402293	20040603		JVCKenwood Corporation	0	Singapura	Transceptor Portátil FM	S	20060413	TK-3202, TK-3206	TK-3202, TK-3206	0
+004880400502	20040603	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20081121	C115 (G 9/1.8)	C115 (G 9/1.8)	1
+004890400160	20040603	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Equipamento de Radiocomunicação de Uso Geral	C	20110121	FREEVOX	FREEVOX	1
+004900401130	20040604		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	C	20050518	SDGOB-0304-01	SDGOB-0304-01	1
+004910402033	20040604		Sihuid G. Credit Eletronic Co. Ltd.	0	China	Telefone de Assinante	S	20120620	KXT 3026J	KXT 3026J	0
+004920401547	20040923		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	C	20060517	6600	6600	0
+004930400804	20050603		Brascopper CBC Brasileira de Condutores Ltda.	0	Brasil	Fio Telefônico Externo	C	20060225	FE-AA-80-PE	FE-AA-80-PE	1
+004940401788	20040607		Altice Labs, S.A	0	Portugal	Multiplex SDH - Equipamento STM-4	E		EMILO S14	EMILO S14	0
+004950400643	20040617		AsGa S/A.	0	Brasil	Terminal de Linha Óptica com Multiplex Integrado	E		MMO16E1B-XT	MMO16E1B-XT	1
+004960402272	20040617		Setal Telecom S/A	0	Brasil	Plataforma Multisserviço	E		m@ss	m@ss	1
+004970402162	20070905		Ericsson Radio System AB	0	Suécia	Transceptor para Estação Rádio Base	S	20120531	KRC 161 84/2	KRC 161 84/2	1
+004980402299	20040701		Digicast Eletrônica Ltda.	0	Brasil	Transmissor de Radiodifusão Sonora em AM	C	20060526	AM3000, AM1500	AM3000, AM1500	1
+004990401872	20040617		Motorola Communications Israel Ltd.	0	Israel	Transceptor Troncalizado - Móvel	S	20100526	F4451A (VRM850 UHF)	F4451A (VRM850 UHF)	1
+005000400192	20040617		Nec Corporation	0	Japão	Central Privada de Comutação Telefônica	C	20050430	NEAX 2400 IPX	NEAX 2400 IPX	0
+005010401869	20040617		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060202	BCM92035NMD	BCM92035NMD	0
+005020401146	20050310		Eltek Energy AS	0	Noruega	Unidade Retificadora	E		UR25A/-48V/4.1.2	UR25A/-48V/4.1.2	0
+005030401146	20050310		Eltek Energy AS	0	Noruega	Unidade Retificadora	E		UR 45A/-48V/4.1.2	UR 45A/-48V/4.1.2	0
+005040401046	20040617		BRTEC Equipamentos de Telecomunicações Ltda.	0	Brasil	Telefone de Assinante	S	20150518	Smart	Smart	1
+005050402298	20050310		Eltek Sistemas De Energia Industria E Comercio S.A.	0	Brasil	Sistema de Retificadores	E		SR200A/-48/1.4.3, SR400A/-48/1.4.3, SR600A/-48/1.4.3, SR200A/-48/1.4.2, SR400A/-48/1.4.2, SR600A/-48/1.4.2	SR200A/-48/1.4.3, SR400A/-48/1.4.3, SR600A/-48/1.4.3, SR200A/-48/1.4.2, SR400A/-48/1.4.2, SR600A/-48/1.4.2, SR200A/-48/1.4.4, SR400A/-48/1.4	1
+005060402298	20050310		Eltek Sistemas De Energia Industria E Comercio S.A.	0	Brasil	Sistema de Retificadores	E		SR1000A/-48/2.4.2, SR1200A/-48/2.4.2, SR600A/-48/2.4.4, SR800A/-48/2.4.4, SR1000A/-48/2.4.4, SR1200A/-48/2.4.4	SR600A/-48/2.4.3, SR800A/-48/2.4.3, SR1000A/-48/2.4.3, SR1200A/-48/2.4.3, SR600A/-48/2.4.2, SR800A/-48/2.4.2, SR1000A/-48/2.4.2, SR1200A/-48	1
+005070402298	20050310		Eltek Sistemas De Energia Industria E Comercio S.A.	0	Brasil	Sistema de Retificadores	E		SR100A/-48/1.4.3, SR200A/-48/1.4.3, SR400A/-48/1.4.3, SR600A/-48/1.4.3, SR100A/-48/1.4.2, SR200A/-48/1.4.2	SR100A/-48/1.4.3, SR200A/-48/1.4.3, SR400A/-48/1.4.3, SR600A/-48/1.4.3, SR100A/-48/1.4.2, SR200A/-48/1.4.2, SR400A/-48/1.4.2, SR600A/-48/1.4	1
+005080401046	20040618		BRTEC Equipamentos de Telecomunicações Ltda.	0	Brasil	Telefone de Assinante	S	20140527	DUETO 1018	DUETO 1018	1
+005090401046	20040618		BRTEC Equipamentos de Telecomunicações Ltda.	0	Brasil	Telefone de Assinante	C	20050527	Gondola Lider	Gondola Lider	1
+005100402286	20040618		Enterasys Networks, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060413	CSIBD-AA-128	CSIBD-AA-128	0
+005110402286	20040618		Enterasys Networks, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060413	CSICD-AW-128	CSICD-AW-128	0
+005120402281	20040618		Lucent Technologies Inc.	0	Estados Unidos	Central de Comutação e Controle	E		5ESS-2000	5ESS-2000	0
+005130402281	20040618		Lucent Technologies Inc.	0	Estados Unidos	Central de Comutação Digital	E		5ESS	5ESS	0
+005150400096	20040618		Furuno Electric Co., Ltd.	0	Japão	Transceptor Móvel FM	C	20060330	FM-3000	FM-3000	0
+005160400657	20040618		Icom Incorporated	0	Japão	Transceptor Móvel FM	C	20060330	IC-M602	IC-M602	0
+005170401938	20110930		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-AS200-G NR	CFOA-SM-AS200-G NR	1
+005180401938	20090129		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-LV-G NR/RC	CFOA-SM-LV-G NR/RC	1
+005190402023	20200729		Shenzhen Ketexun Eletronics Co., Ltd.	0	China	Telefone de Assinante	E	20220504	929i		0
+005200400746	20040618		KF Tecnologia Ltda.	0	Brasil	Transceptor Digital	C	20060517	KFT 1500 / 4E1	KFT 1500 / 4E1	1
+005210401680	20060922		NB Corporation	0	Coreia do Sul	Acumulador de Energia Chumbo-Ácido	S		FNC2750, FNC21000, FNC21250, FNC21750, FNC211000, FNC212500	FNC2750, FNC21000, FNC21250, FNC21750, FNC22000, FNC22250, FNC22500, FNC23000	0
+005220400746	20040618		KF Tecnologia Ltda.	0	Brasil	Repetidor Celular	C	20060517	KFT 9020M/WB	KFT 9020M/WB	1
+005230400746	20040618		KF Tecnologia Ltda.	0	Brasil	Repetidor Celular	C	20060517	KFT 9020M/SC	KFT 9020M/SC	1
+005240400502	20040618	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060524	WiB-20 (RDH432XA)	WiB-20 (RDH432XA)	1
+005250402301	20090206	motorola	Motorola Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20100110	Canopy 5700AP, Canopy 5701AP, Canopy 5750AP, Canopy 5751AP, Canopy 5700APC, Canopy 5750APC	Canopy 5700AP, Canopy 5701AP, Canopy 5750AP, Canopy 5751AP, Canopy 5700APC, Canopy 5750APC, Canopy 5700 SMHZ, Canopy 5750 SMHZ	1
+005260402301	20060215	motorola	Motorola Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20100528	Canopy 5700BH, Canopy 5701BH, Canopy 5700BH20, Canopy 5701BH20	Canopy 5700BH, Canopy 5701BH, Canopy 5700BH20, Canopy 5701BH20	1
+005270402301	20060303	motorola	Motorola Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20110316	Canopy 5700SM, Canopy 5701SM, Canopy 5750SM, Canopy 5751SM, Canopy 5760SM	Canopy 5700SM, Canopy 5701SM, Canopy 5750SM, Canopy 5751SM, Canopy 5760SM	1
+005280402076	20040621		Stracta Ind. e Com. de Prod. de Telecom. Ltda. EPP	0	Brasil	Telefone Dedicado	C	20050527	CONFERENCE PHONE	CONFERENCE PHONE	1
+005290402076	20040621		Stracta Ind. e Com. de Prod. de Telecom. Ltda. EPP	0	Brasil	Identificador de Chamada Telefônica	C	20050527	IDPC DUAL	IDPC DUAL	1
+005300402076	20040621		Stracta Ind. e Com. de Prod. de Telecom. Ltda. EPP	0	Brasil	Identificador de Chamada Telefônica	C	20050527	IDPC MULTILINE	IDPC MULTILINE	1
+005310402158	20040618		Gradiente Eletrônica S/A	0	Brasil	Telefone Móvel Celular	C	20050504	Strike Smart GX-1g	Strike Smart GX-1g	1
+005320402158	20040618		Gradiente Eletrônica S/A	0	Brasil	Telefone Móvel Celular	C	20050504	Indie GX-3	Indie GX-3	1
+005330402158	20040618		Gradiente Eletrônica S/A	0	Brasil	Telefone Móvel Celular	C	20050504	MovieMaker GX-7	MovieMaker GX-7	1
+005340402303	20040618	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050609	SCH-N345	SCH-N345	1
+005350402133	20040618		Pantech Co. Ltd	0	Coreia do Sul	Telefone Móvel Celular	C	20050608	G700	G700	1
+005360402300	20040618		Nikon Corporation	0	Japão	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060413	WT-1	WT-1	0
+005370402297	20040618		Atlinks Hong Kong Limited	0	China	Sistema de Telefone sem Cordão	C	20060519	BZ26938GE*-P	BZ26938GE*-P	0
+005380402297	20080403		Atlinks Hong Kong Limited	0	China	Sistema de Telefone sem Cordão	S	20070721	BZ26929GE*-A	BZ26929GE*-A	0
+005390400484	20200915		3m Do Brasil Ltda	0	Brasil	Módulo Protetor	E		MP-N-BR		1
+005400401914	20040621		ZTE Corporation	0	China	Multiplex de Acesso DSL - DSLAM	E		ZXDSL 8220	ZXDSL 8220	1
+005410402119	20051213		BIOTRONIK SE & Co. KG	0	Alemanha	Sistema de Comunicação de Implantes Médicos (MICS)	C	20071125	LEXOS DR-T	LEXOS DR-T	1
+005420401003	20040625	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20050517	LG-BX6170	LG-BX6170	1
+005430400574	20040625	lg	LG Electronics Inc.	0	Coreia do Sul	Telefone Móvel Celular	C	20050517	LG-BX6170	LG-BX6170	1
+005440400256	20060616		Lightera Latam S.A.	0	Brasil	Cabo xDSL	S	20160614	CTP-APL-xDSL-40x1800 8,5MHz	CTP-APL-xDSL-40x1800 8, 5MHz	1
+005450401086	20100406		Cisco Systems, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20100528	AIR-AP1231G-A-K9, AIR-LAP1231G-A-K9	AIR-AP1231G-A-K9, AIR-LAP1231G-A-K9	0
+005460401086	20090518		Cisco Systems, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20100528	Aironet 1100 Series	Aironet 1100 Series	0
+005470401086	20060911		Cisco Systems, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20120528	AIR-BR1410A-A-K9-N	AIR-BR1410A-A-K9-N	0
+005480400192	20040625		Nec Corporation	0	Japão	Multiplex SDH - Equipamento STM-64	E		U NODE	U NODE	0
+005490401933	20050429		Radio Frequency Systems	0	França	Antena Direcional	S	20070428	APX 13G0-15D2, APX 15GV-15DV, APX 15GV-15DVB, APX 13G0-15D2-B	APX 13G0-15D2-B, APX 15GV-15DVB, APX 13G0-15D2, APX 15GV-15DV	0
+005500402303	20040625	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050615	SCH-A685	SCH-A685	1
+005520402307	20040625		Robert Bosch GmbH.	0	Alemanha	Sensor de Variação de Campo Eletromagnético em Veículos	C	20060325	ACC1	ACC1	0
+005530402269	20040625		ClearOne Communications	0	China	Sistema de Telefone sem Cordão	C	20050322	MAX WIRELESS	MAX WIRELESS	0
+005540401675	20040701		Conexant Systems France S.A.S.	0	França	Modem Analógico	C	20070609	RD01-D620	RD01-D620	0
+005550400502	20040830	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050803	V510	V510	1
+005560400800	20040701		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-DER-G	CFOA-SM-DER-G	1
+005570400800	20040701		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-DDR-G	CFOA-SM-DDR-G	1
+005580400800	20040701		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOI-SM-UB COG	CFOI-SM-UB COG	1
+005590400800	20040701		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo Telefônico	E		CTP-APL-G	CTP-APL-G	1
+005600401597	20170904		Huawei Technologies Co. Ltd.	0	China	Equipamento para Interconexão de Redes	E		U-SYS UMG8900	U-SYS UMG8900	1
+005620402096	20040701		JVCKenwood Corporation	0	Japão	Transceptor Portátil FM	S	20080607	TK 380	TK 380	0
+005630402311	20040701		Gigacom do Brasil Ltda	0	Brasil	Transceptor Digital	S	20080616	TERALINK ATX 140	TERALINK ATX 140	1
+005640402309	20040701		VH Telecom Comércio e Serviços Ltda.	0	Brasil	Repetidor Celular	C	20060604	VHT-800	VHT-800	1
+005650400953	20040701	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050616	SCH-N345	SCH-N345	1
+005660400953	20040701	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050616	SCH-A685	SCH-A685	1
+005670401003	20040701	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20050528	G1500	G1500	1
+005680402226	20040701	lg	LG Electronics Inc. Mobile Communications Company	0	Coreia do Sul	Telefone Móvel Celular	C	20050528	G1500	G1500	1
+005690401547	20040701		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	S	20090415	7610	7610	0
+005700400563	20040701		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20060602	2300	2300	1
+005720401924	20040702		Force-Line Ind. e Com. de Componentes Eletrônicos	0	Brasil	Identificador de Chamada Telefônica	S	20110512	892	892	1
+005730400330	20040701	motorola	Motorola Mobility LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060608	HS820	HS820	1
+005740401403	20040701		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20080407	FV900900*B2, FV900905*B2, FV900910*B2, FV900900DB3, FV900905DB3, FV900910DB3	FV900900*B2, FV900905*B2, FV900910*B2, FV900900DB3, FV900905DB3, FV900910DB3, FV901100*B2, FV901105*B2	1
+005750401298	20040702		CI - Circuitos Inteligentes Ltda.	0	Brasil	Bloqueador de Chamada Telefônica	S	20050609	InteliBlock sem chave, InteliBlock com chave, InteliBlock Pré	InteliBlock sem chave, InteliBlock com chave, InteliBlock Pré	1
+005760402007	20040705		Panasonic Communications de Mexico, S.A. de C.V.	0	México	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20050601	KX-TG2343LBB	KX-TG2343LBB	1
+005770402007	20040702		Panasonic Communications de Mexico, S.A. de C.V.	0	México	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20050601	KX-TG2323LBB	KX-TG2323LBB	1
+005780402007	20040702		Panasonic Communications de Mexico, S.A. de C.V.	0	México	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20050601	KX-TG2314LBF	KX-TG2314LBF	1
+005790402007	20040702		Panasonic Communications de Mexico, S.A. de C.V.	0	México	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20050601	KX-TG2313LBB	KX-TG2313LBB	1
+005800402007	20040702		Panasonic Communications de Mexico, S.A. de C.V.	0	México	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20050106	KX-TG2303LBB	KX-TG2303LBB	1
+005810401900	20040702		Panasonic Corporation	0	Japão	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20050603	KX-TG5230LBM, KX-TGA520LBM	KX-TG5230LBM, KX-TGA520LBM	1
+005820400324	20040705		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial	C		RG 59	RG 59	1
+005830402286	20040705		Enterasys Networks, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	S		XSR-1805	XSR-1805	0
+005840401860	20040706	elgin	Canon Hi-Tech Ltda	0	Tailândia	Equipamento de Fac-Símile	C	20050430	Faxphone B40	Faxphone B40	0
+005850401855	20040706	bosch	Bosch (Zhuhai) Security Systems Co. Ltd.	0	China	Modem Analógico	S	20100416	CC406P2, CC408P2, CC486P1, CC488P1	CC406P2, CC408P2, CC486P1, CC488P1	1
+005860400380	20070817		Parks S/A Comunicações Digitais	0	Brasil	Modem Digital XDSL	S	20130801	Power 2048 SHDSL-2F	Power 2048 SHDSL-2F	1
+005870402210	20040706		Datalinc Group	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060514	FastLinc FLC810E	FastLinc FLC810E	0
+005880400069	20040707		Fuji Xerox Co. Ltd.	0	Japão	Equipamento de Fac-Símile	C	20050531	WorkCentre M24	WorkCentre M24	0
+005890401675	20040707		Conexant Systems France S.A.S.	0	França	Modem Analógico	C	20070609	RD01-D620	RD01-D620	0
+005900400228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	S	20060625	CF62	CF62	1
+005910401938	20110502		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo xDSL	S	20130505	CTP-APL-xDSL-40-8MHz	CTP-APL-xDSL-40-8MHz	1
+005920402290	20040709		Billion Electric Co. Ltd.	0	Taiwan	Modem Digital XDSL	C	20050517	BIPAC-7100	BIPAC-7100	0
+005930401086	20040709		Cisco Systems, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		Catalyst 4000 Series	Catalyst 4000 Series	0
+006030402321	20040712		Vtech Communications Ltd	0	China	Modem Analógico	S	20090613	PRESTO 210p	PRESTO 210p	0
+006040401086	20060118		Cisco Systems, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		Cisco MWR 1900 Series	Cisco MWR 1900 Series	0
+006050401171	20170906		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Equipamento para Interconexão de Redes	E		U-SYS TMG8010	U-SYS TMG8010	0
+006060400265	20220805		Amphenol Tfc Do Brasil Ltda	0	Brasil	Cabo Telefônico - Uso Interno	S	20230827	CCI-CM		1
+006070402158	20040726		Gradiente Eletrônica S/A	0	Brasil	Telefone Móvel Celular	C	20050621	Strike Flippy GC-1	Strike Flippy GC-1	1
+006080402158	20040726		Gradiente Eletrônica S/A	0	Brasil	Telefone Móvel Celular	C	20050621	Neo Cam GX-5 II	Neo Cam GX-5 II	1
+006090402158	20040726		Gradiente Eletrônica S/A	0	Brasil	Telefone Móvel Celular	C	20050623	Expert GX-1w	Expert GX-1w	1
+006110400502	20041122	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050806	V710	V710	1
+006120401702	20040726		Comtech EF Data	0	Estados Unidos	Transceptor para Estação Terrena (não SMM)	C	20060623	KST 2000 - 25 Watts	KST 2000 - 25 Watts	0
+006130402274	20040726		Sanmina-SCI	0	Estados Unidos	Modem Analógico	C	20050326	TR 114+uP4L TBR 21	TR 114+uP4L TBR 21	0
+006140401124	20060710		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-64	E		Tellabs 6350 Switch Node	Tellabs 6350 Switch Node	1
+006150402304	20040803		Wave Link Componentes Lltda. - EPP	0	Brasil	Transceptor de Radiação Restrita - Híbrido	S	20080528	WFLEX	WFLEX	1
+006160400502	20040726	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Troncalizado - Portátil	C	20050623	i860	i860	1
+006170401699	20171017		Motorola Solutions, Inc.	0	Estados Unidos	Transceptor Móvel FM	S	20180628	M20KSS9PW1AN (XTL5000 VHF), M28KSS9PW1AN (XTL1500 VHF), M21KSM9PW1AN (XTL2500 VHF), M21KSM9PW1ANI (XTL2200 VHF		1
+006180402306	20040726		Thales Broadcast & Multimedia	0	Estados Unidos	Transmissor de Televisão	C	20050224	SD 1500	SD 1500	0
+006190400251	20040726		Daruma Telecomunicacoes E Informatica S/A	0	Brasil	Modem Digital XDSL	C	20050628	1939	1939	1
+006200401931	20040726		D-Link Corporation	0	Taiwan	Modem Digital XDSL	S	20060615	DSL-500T	DSL-500T	0
+006210402315	20040726	tcl-semp	Toshiba TEC Corporation	0	Japão	Equipamento de Fac-Símile	C	20060624	GD 1080	GD 1080	0
+006220402315	20040726	tcl-semp	Toshiba TEC Corporation	0	Japão	Equipamento de Fac-Símile	C	20050624	GD 1060	GD 1060	0
+006230402322	20040726		Sychip, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060701	WLAN6065SDX	WLAN6065SDX	0
+006240400502	20040726	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050705	V60p	V60p	1
+006250400502	20040726	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050705	V400p (G 8/9/1.8/1.9)	V400p (G 8/9/1.8/1.9)	1
+006260401332	20040726		Midas Communication Technologies PVT. Ltd.	0	Índia	Estação Terminal de Acesso	C	20050527	MWS-200	MWS-200	0
+006280401664	20170731		Avaya LLC.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		G350 Media Gateway, Distributed Office i120	G350 Media Gateway, Distributed Office i120	0
+006290401171	20170904		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Equipamento para Interconexão de Redes	E		Quidway NetEngine 40-4	Quidway NetEngine 40-4	0
+006300401955	20040726		Ericsson Diax A/S	0	Dinamarca	Equipamento de Rede de Dados	E		ESN 310	ESN 310	1
+006310401989	20040726		Alvarion Ltd.	0	Israel	Multiplexador de Dados	E		BS-BU	BS-BU	0
+006320401989	20040726		Alvarion Ltd.	0	Israel	Transceptor Digital	C	20060528	TS-RFU 3.5GHz Band B	TS-RFU 3.5GHz Band B	0
+006330401989	20040726		Alvarion Ltd.	0	Israel	Transceptor Digital	C	20060528	BS-RFU 3.5GHz Band B	BS-RFU 3.5GHz Band B	0
+006340401869	20040726		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060628	BCM94306MPSG	BCM94306MPSG	0
+006350400607	20040726		Maxon Systens Co. Ltd.	0	Tailândia	Transceptor Fixo FM	C	20060716	SD164	SD164	0
+006390402264	20040726		Northrop Grumman Electronic Systems Sperry Marine	0	Estados Unidos	Transceptor para Sistema Automático de Identificação de Navios	C	20060319	R3 AIS	R3 AIS	0
+006410401149	20040729		Tekmar Sistemi S. R. L.	0	Itália	Repetidor Celular	C	20060714	MicroAmp50 - Full Celular Band	MicroAmp50 - Full Celular Band	0
+006420401149	20040729		Tekmar Sistemi S. R. L.	0	Itália	Repetidor Celular	C	20060714	MicroAmp50 - Full Trunking Band	MicroAmp50 - Full Trunking Band	0
+006430402312	20040726		Lucent Technologies	0	Estados Unidos	Multiplex de Acesso DSL - DSLAM	E		STGR Unit	STGR Unit	1
+006440400811	20040726		Lucent Technologies do Brasil Ind. e Com. Ltda.	0	Brasil	Multiplex de Acesso DSL - DSLAM	E		STGRFSP Unit	STGRFSP Unit	1
+006450402320	20040726		Philips do Brasil Ltda.	0	Brasil	Central Privada de Comutação Telefônica	S	20090629	SOPHO 2000 IPS	SOPHO 2000 IPS	1
+006460401955	20040726		Ericsson Diax A/S	0	Dinamarca	Equipamento de Rede de Dados	E		ESN 108	ESN 108	1
+006470402318	20100816		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20131119	PB 0675, PB 1275	PB 0675, PB 1275	1
+006480402318	20161228		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Ponto a Ponto	S	20190216	PB 5575	PB 5575	1
+006490402305	20040729		Elpro Technologies PTY Ltd.	0	Austrália	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060430	905U-1, 905U-2, 905U-3, 905U-4	905U-1, 905U-2, 905U-3, 905U-4	0
+006500402305	20040729		Elpro Technologies PTY Ltd.	0	Austrália	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060430	905U-K	905U-K	0
+006510402305	20040729		Elpro Technologies PTY Ltd.	0	Austrália	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060430	905U-G	905U-G	0
+006520402305	20040729		Elpro Technologies PTY Ltd.	0	Austrália	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060430	905U-D	905U-D	0
+006530400251	20100312		Daruma Telecomunicacoes E Informatica S/A	0	Brasil	Estação Terminal de Acesso	S	20101207	ICG-110	ICG-110	1
+006540401844	20040729		FinLine Technologies Ltd	0	Canadá	Retransmissor de TV	C	20060513	HPA - S100I/3	HPA - S100I/3	0
+006550401844	20040729		FinLine Technologies Ltd	0	Canadá	Transmissor de Televisão	C	20060513	MMDS - IDT10	MMDS - IDT10	0
+006560401403	20040729		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20080720	MB60RR900000DCB, MB60RR900405DCB, MB60RR900410DCB, MB74RR900000DCB, MB74RR900405DCB, MB74RR900410DCB	MB60RR900000DCB, MB60RR900405DCB, MB60RR900410DCB, MB74RR900000DCB, MB74RR900405DCB, MB74RR900410DCB, MB100RR900000DCB, MB100RR900405DCB	1
+006570401403	20050318		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20080720	MB74RR650410DCB, MB100RR65VVDCB, MB100RR650000DCB, MB74RR650000DCB, MB60RR650405DCB, MB100RR650410DCB	MB60RR650000DCB, MB60RR650405DCB, MB60RR650410DCB, MB74RR650000DCB, MB74RR650405DCB, MB74RR650410DCB, MB100RR650000DCB, MB100RR650405DCB	1
+006580401403	20040729		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20080720	RR451400DBL2, RR451405DBL2, RR451400DBL3, RR451405DBL3	RR451400DBL2, RR451405DBL2, RR451400DBL3, RR451405DBL3	1
+006590401914	20040729		ZTE Corporation	0	China	Modem Digital XDSL	C	20050628	ZXDSL 831C	ZXDSL 831C	1
+006600401144	20040729		Trellis Tecnologia Sociedade Ltda.	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060608	W101514	W101514	1
+006610401802	20040729		Hon Hai Precision Ind. Co., Ltd.	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	C	20060614	J07H069.02 (W400)	J07H069.02 (W400)	0
+006620401802	20040729		Hon Hai Precision Ind. Co., Ltd.	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	C	20060614	J07H069.01 (W500)	J07H069.01 (W500)	0
+006630400228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	S	20050706	C65	C65	1
+006640400228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	S	20050706	CX65	CX65	1
+006650400352	20210526		KOKUSAI DENKI Electric Linear S/A	0	Brasil	Transmissor de Televisão	S	20230522	LD510K, LD55K0, LD52K0, LD51K0, LD5500, LD2250		1
+006660400352	20190619		KOKUSAI DENKI Electric Linear S/A	0	Brasil	Transmissor de Televisão	S	20230328	LD610K, LD65K0, LD62K0, LD61K0, LD6500, LD3250		1
+006670400352	20040729		KOKUSAI DENKI Electric Linear S/A	0	Brasil	Transmissor de Televisão	S	20080721	LD710K	LD710K	1
+006680401919	20040729		Nokia Mobile Phones, Inc	0	Hungria	Telefone Móvel Celular	S	20070727	5140	5140	0
+006690400160	20040729	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Identificador de Chamada Telefônica	C	20050607	Quem é	Quem é	1
+006700402142	20040729		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060721	3CRWE154G72	3CRWE154G72	0
+006710401065	20061213		Mikom GmbH	0	Alemanha	Repetidor Celular	S	20100707	MR341	MR341	0
+006720401171	20170904		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Equipamento para Interconexão de Redes	E		U-SYS SoftX3000	U-SYS SoftX3000	0
+006730402086	20040729		Panasonic Mobile Communic. of the Philippines	0	Filipinas	Telefone Móvel Celular	C	20050716	EB-A100	EB-A100	1
+006740402086	20040729		Panasonic Mobile Communic. of the Philippines	0	Filipinas	Telefone Móvel Celular	C	20050716	EB-X300	EB-X300	1
+006750402210	20040729		Datalinc Group	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20090914	SRM6000, SRM6000/DIAG/B, SRM6210E/B	SRM6000, SRM6000/DIAG/B, SRM6210E/B	0
+006760401232	20040729		Hewlett Packard Singapore (Pte) Ltd.	0	Singapura	Equipamento de Fac-Símile	C	20050712	SNPRC-0303	SNPRC-0303	1
+006770402327	20040729		Intel Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20080716	Intel PRO/Wireless 2200BG Network Connection	Intel PRO/Wireless 2200BG Network Connection	0
+006780400563	20040729		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20050726	6012	6012	1
+006790400563	20040729		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20050726	2112	2112	1
+006800400554	20040806		Digitel S/A - Indústria Eletrônica	0	Brasil	Terminal de Linha Óptica com Multiplex Integrado	E		Metrofiber	Metrofiber	1
+006810401556	20040806		Siemens AG	0	Alemanha	Central de Comutação e Controle	E		D 900/1800	D 900/1800	1
+006820402308	20040806		Invensys Energy System (NZ) Limited	0	Nova Zelândia	Unidade Retificadora	E		INTERGY AR 1248 SERIES	INTERGY AR 1248 SERIES	0
+006830401705	20100525		Andrew do Brasil Ltda.	0	Brasil	Antena Omnidirecional	S	20120715	DB809KE-SY, DB809KT3E-Y, DB812KE-Y, DB583-Y, DB586T3-Y, DB586-Y	DB583-Y, DB586T3-Y, DB586-Y, DB589T3-Y, DB589-Y, DB809KE-SY, DB809KT3E-Y, DB812KE-Y	1
+006840402049	20090206		Shenzhen Gaoxinqi Technology Co., Ltd.	0	China	Telefone de Assinante	S	20140530	TL-2046	TL-2046	0
+006870402217	20040806		Samsung Electronics Co Ltd.	0	Coreia do Sul	Equipamento de Fac-Símile	C	20050628	WorkCentre M20i	WorkCentre M20i	0
+006880402317	20040806		SagemCom SAS	0	França	Modem Digital XDSL	C	20050629	SAGEM F@ST 800	SAGEM F@ST 800	1
+006890402317	20040806		SagemCom SAS	0	França	Modem Digital XDSL	C	20050629	SAGEM F@ST 908	SAGEM F@ST 908	1
+006900402329	20040806		Panasonic System Networks Zhuhai CO.,Ltd.	0	China	Equipamento de Fac-Símile	C	20050727	KX-FT902BR, KX-FT908BR, KX-FT904BR	KX-FT908BR, KX-FT904BR, KX-FT902BR	1
+006910401802	20050328		Hon Hai Precision Ind. Co., Ltd.	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	S	20080701	T60H786	T60H786	0
+006920401845	20200619	hp	Mult	0	Estados Unidos	Modem Analógico	E	20200619	MT5634SMI	MT5634SMI	0
+006940402216	20040806		Brother Industries (Shenzhen) Ltd.	0	China	Equipamento de Fac-Símile	C	20050706	MFC-8840D	MFC-8840D	1
+006950401387	20040806		Wi Lan Inc	0	Canadá	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20090112	ULTIMA3 LCPE, ULTIMA3 AP, ULTIMA3 CPE, ULTIMA3 RD, ULTIMA3 ER, ULTIMA3 SR	ULTIMA3 LCPE, ULTIMA3 AP, ULTIMA3 CPE, ULTIMA3 RD, ULTIMA3 ER, ULTIMA3 SR	0
+006960402005	20040806		Braxcomm Eletrônica Ltda.	0	Brasil	Repetidor Celular	S	20160716	BXC 800 C	BXC 800 C	1
+006970401171	20170904		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Equipamento de Rede de Dados	E		Quidway S3526E	Quidway S3526E	0
+006980401955	20040806		Ericsson Diax A/S	0	Dinamarca	Equipamento para Interconexão de Redes	E		EXN 104	EXN 104	1
+006990400380	20070817		Parks S/A Comunicações Digitais	0	Brasil	Modem Analógico	S	20120726	GLOBALINK 3420	GLOBALINK 3420	1
+007000401171	20170904		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Equipamento para Interconexão de Redes	E		U-SYS SG7000	U-SYS SG7000	0
+007010401504	20040806		Nortel Networks Inc.	0	Canadá	Transceptor para Estação Rádio Base	C	20060721	MFRM-2 1900	MFRM-2 1900	1
+007020402076	20090811		Stracta Ind. e Com. de Prod. de Telecom. Ltda. EPP	0	Brasil	Modem Digital XDSL	S	20100508	NM200, NM200i	NM200, NM200i	1
+007030401555	20040806	sony	Sony Ericsson Mobile Communications	0	Malásia	Telefone Móvel Celular	C	20050804	K700i	K700i	1
+007040401577	20040806		DMC Stratex Networks, Inc	0	Estados Unidos	Transceptor Digital	S	20080719	DXR 103 4xE1	DXR 103 4xE1	0
+007050402115	20040810		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor Digital	S	20060429	FLEXLINK 7GHz	FLEXLINK 7GHz	0
+007060401675	20060130		Conexant Systems France S.A.S.	0	França	Modem Analógico	S	20100729	RD02-D110	RD02-D110	0
+007070402279	20040810		Lite-On Technology Corp	0	Taiwan	Modem Analógico	C	20050416	D-1156I/#A1A	D-1156I/#A1A	0
+007080402319	20240626		Shenzhen Center Power Tech. Co. Ltd.	0	China	Acumulador de Energia Chumbo-Ácido Estacionário (VRLA)	E	20270624	UP400D, UP600C, UP800D, UP65, UP800S, UP1000S	UP 200, UP 300, UP 400, UP 500, UP 600, UP 800, UP 1000, UP 1500	0
+007090402257	20040810		Aethra SPA.	0	Itália	Modem Digital XDSL	C	20050721	STARBRIDGE-PLUS ES1020	STARBRIDGE-PLUS ES1020	0
+007100402257	20040810		Aethra SPA.	0	Itália	Modem Digital XDSL	C	20050726	STARGATE AS1011	STARGATE AS1011	0
+007110400908	20130923		TDN Telecomunicações Brasil S/A	0	Brasil	Plataforma Multisserviço	E		BroadAccess	BroadAccess	1
+007120402323	20050110		Media5 Corporation	0	Canadá	Equipamento de Rede de Dados	E		1124, 1104	1104, 1124	0
+007130402323	20040812		Media5 Corporation	0	Canadá	Equipamento de Rede de Dados	E		1102, 2102	2102, 1102	0
+007140402325	20040812		Smart.net Brasil Ltda.	0	Brasil	Estação Terminal de Acesso	S	20070708	MODEM NET.FLEX GPRS	MODEM NET.FLEX GPRS	1
+007150400251	20040812		Daruma Telecomunicacoes E Informatica S/A	0	Brasil	Estação Terminal de Acesso	C	20050727	ICG-150	ICG-150	1
+007160401705	20040816		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20120729	DB992HG28N-B	DB992HG28N-B	1
+007170402086	20040816		Panasonic Mobile Communic. of the Philippines	0	Filipinas	Telefone Móvel Celular	C	20050730	EB-A102	EB-A102	1
+007180400330	20040816	motorola	Motorola Mobility LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060802	DC600	DC600	1
+007190401531	20050118	sony	Sony Ericsson Mobile Communication do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20060919	T230, T290i	T230, T290i	1
+007200402149	20040816		AUMOVIO Germany GmbH	0	Alemanha	Dispositivo de Operação Periódica	S	20080512	5WK49123	5WK49123	1
+007210402149	20040816		AUMOVIO Germany GmbH	0	Alemanha	Dispositivo de Operação Periódica	S	20080512	5WK49143	5WK49143	1
+007220400502	20040816	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050810	MPx 220 (G 8/9/1.8/1.9)	MPx 220 (G 8/9/1.8/1.9)	1
+007230400502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050722	V220 (G 9/1.8/1.9)	V220 (G 9/1.8/1.9)	1
+007240400502	20040816	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Estação Terminal de Acesso	C	20050730	C210 (C 1.9)	C210 (C 1.9)	1
+007250401344	20040816		Engenius Technologies Inc.	0	Estados Unidos	Central Privada de Comutação Telefônica	C	20050712	SN-920 UL	SN-920 UL	0
+007260400160	20040816	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Central Privada de Comutação Telefônica	C	20050727	IXS 2000	IXS 2000	1
+007270401185	20040816		Alcatel SEL	0	Alemanha	Multiplex SDH - Equipamento STM-64	E		1678 MCC	1678 MCC	1
+007280402227	20040816		Celite Systems, Inc	0	Estados Unidos	Modem Digital XDSL	C	20050209	CS1, CS4	CS1, CS4	0
+007290400953	20040816	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050813	SGH-N700	SGH-N700	1
+007300402303	20040816	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050813	SGH-N700	SGH-N700	1
+007310402303	20040816	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20050803	SGH-C200	SGH-C200	1
+007320400953	20040816	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050803	SGH-C200	SGH-C200	1
+007340401332	20040818		Midas Communication Technologies PVT. Ltd.	0	Índia	Transceptor para Estação Rádio Base	S	20080406	CBS-400	CBS-400	0
+007350400160	20040818	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Sistema de Telefone sem Cordão	C	20050810	ISF 900	ISF 900	1
+007360401663	20040818		High Tech Computer Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060803	HSTNH-H03C-WL	HSTNH-H03C-WL	0
+007370401663	20040818		High Tech Computer Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060809	HSTNH-H02C	HSTNH-H02C	0
+007380402326	20040818	lg	LG Electronics Inc. Mobile Communications Company	0	Coreia do Sul	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20091013	ACC-W5100	ACC-W5100	1
+007390401003	20050822	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20060812	C1100	C1100	1
+007400401913	20040818		LGC Wireless	0	Estados Unidos	Antena Direcional	C	20060528	10A-403 15-01	10A-403 15-01	0
+007410402121	20040818		DTR Informática Ltda.	0	Brasil	Antena Direcional	S	20100629	PTX-12	PTX-12	1
+007420402121	20040818		DTR Informática Ltda.	0	Brasil	Antena Direcional	S	20120629	PTX-18	PTX-18	1
+007430401684	20060206		GatesAir Inc.	0	Estados Unidos	Transmissor de Televisão	S	20080106	DVA 2500, DVA 5000, DVA 10000, DVA 20000, DVA 30000	DVA 2500, DVA 5000, DVA 10000, DVA 20000, DVA 30000	0
+007470402313	20040831		Associated Industries Wireless.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060511	AIWCSU-0124BR	AIWCSU-0124BR	0
+007480402313	20040831		Associated Industries Wireless.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060329	AIWBS-5114BR	AIWBS-5114BR	0
+007490402313	20040831		Associated Industries Wireless.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060329	AIWBS-5214BR	AIWBS-5214BR	0
+007500400228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	C	20040520	A57	A57	1
+007510401330	20040831		Alps Automotive Inc.	0	Estados Unidos	Dispositivo de Operação Periódica	C	20060729	1L2T-15K601-B	1L2T-15K601-B	0
+007520401913	20040831		LGC Wireless	0	Estados Unidos	Repetidor Celular	C	20060528	10A-40320-01	10A-40320-01	0
+007530401913	20040831		LGC Wireless	0	Estados Unidos	Repetidor Celular	C	20060528	10A-40320-02	10A-40320-02	0
+007540400421	20040831		Harris Corporation	0	Canadá	Transceptor Digital	C	20060726	MicroStar 18 GHz	MicroStar 18 GHz	0
+007550402337	20201001		Superior Tecnologia em Radiodifusão Ltda	0	Brasil	Modulador de Áudio e Vídeo	S	20220810	MVA100		1
+007560401065	20040831		Mikom GmbH	0	Alemanha	Repetidor Celular	S	20060811	MR303	MR303	0
+007570401065	20040831		Mikom GmbH	0	Alemanha	Repetidor Celular	S	20060811	MR403	MR403	0
+007590401778	20120618		Shenzhen City Zhong Feng Xun Electronics Co., Ltd.	0	China	Telefone de Assinante	S	20130609	TK-SLIM	TK-SLIM	0
+007600401931	20040831		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060511	DWL-650+	DWL-650+	0
+007610400484	20040831		3m Do Brasil Ltda	0	Brasil	Módulo Protetor	E		Magazine de Proteção SID MP-N-BR	Magazine de Proteção SID MP-N-BR	1
+007630400444	20040831		Miteq Inc.	0	Estados Unidos	Conversor de Subida para Estação Terrena	C	20060802	U-9693-1	U-9693-1	0
+007640402337	20050629		Superior Tecnologia em Radiodifusão Ltda	0	Brasil	Transmissor de Televisão	C	20070623	TTU 080, TTU 250, TTU 500, TTU 030, TTU5K0, TTU1K0	TTU2K0, TTU1K0, TTU 500, TTU 250, TTU 120, TTU 080, TTU 030, TTU5K0	1
+007650401086	20100531		Cisco Systems, Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		Cisco IP Phone 7900 Series	Cisco IP Phone 7900 Series	0
+007660402335	20040831		Vertex Standard Co., Inc.	0	Japão	Transceptor Portátil FM	C	20060802	VX-210AV	VX-210AV	0
+007670402335	20040831		Vertex Standard Co., Inc.	0	Japão	Transceptor Portátil FM	C	20060802	VX-210AU	VX-210AU	0
+007680402335	20040831		Vertex Standard Co., Inc.	0	Japão	Transceptor Móvel FM	C	20060802	VX-3200U	VX-3200U	0
+007690402335	20040831		Vertex Standard Co., Inc.	0	Japão	Transceptor Móvel FM	C	20060802	VX-3200V	VX-3200V	0
+007700401664	20040831		Avaya LLC.	0	Estados Unidos	Equipamento para Interconexão de Redes	R		G650 Media Gateway	G650 Media Gateway	0
+007710402297	20070309		Atlinks Hong Kong Limited	0	China	Telefone de Assinante	S	20090730	BZ29252GH*-A	BZ29252GH*-A	0
+007720400251	20040831		Daruma Telecomunicacoes E Informatica S/A	0	Brasil	Modem Digital XDSL	C	20050817	1940, 1941	1940, 1941	1
+007730401086	20040831		Cisco Systems, Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		IGX 8400 Series	IGX 8400 Series	0
+007740401086	20060511		Cisco Systems, Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		Cisco 800 Series	Cisco 800 Series	0
+007750402314	20041019		Verso Technologies Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		SDM 9220, SDM 9230	SDM 9230, SDM 9220	0
+007760400256	20180207		Lightera Latam S.A.	0	Brasil	Cabo Telefônico	E		CHP-APL-xDSL-40 / FOA-SM	CHP-APL-xDSL-40 / FOA-SM	1
+007770400563	20040903		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20060806	3120	3120	1
+007780400502	20040903	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050729	C215	C215	1
+007790400502	20040903	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050812	V185 (G 9/1.8/1.9)	V185 (G 9/1.8/1.9)	1
+007800401403	20040903		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20060810	FV451400*BL2, FV451405*BL2, FV451410*BL2, FV451400DBL3, FV451405DBL3, FV451410DBL3	FV451200*B2, FV451200DB3, FV451400*BL2, FV451405*BL2, FV451410*BL2, FV451400DBL3, FV451405DBL3, FV451410DBL3	1
+007810401989	20040903		Alvarion Ltd.	0	Israel	Antena Direcional	C	20060702	BS ANT 3.5/90V - P/N 300067	BS ANT 3.5/90V - P/N 300067	0
+007820401845	20040903		Mult	0	Estados Unidos	Modem Analógico	C	20050519	MT2456SMI	MT2456SMI	0
+007830402066	20040903		Codan Limited	0	Austrália	Amplificador de Potência RF	C	20060729	60W C-Band, 120W C-Band	120W C-Band, 60W C-Band	0
+007840401387	20040903		Wi Lan Inc	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	C	20060630	Libra 5800-AP	Libra 5800-AP	0
+007850402142	20040903		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060318	SL-3040	SL-3040	0
+007860401597	20170906		Huawei Technologies Co. Ltd.	0	China	Equipamento de Rede de Dados	E		Quidway Eudemon 200	Quidway Eudemon 200	1
+007870401065	20040903		Mikom GmbH	0	Alemanha	Repetidor não TV	C	20060813	NODE-C 1943	NODE-C 1943	0
+007880402310	20040910		Comha	0	Suécia	Antena Direcional	S	20100510	HAA2303_09, HAA2306_09, HAA2312_09	HAA2303_09, HAA2306_09, HAA2312_09	0
+007890402310	20040910		Comha	0	Suécia	Antena Direcional	S	20100510	HAA1812_09, HAA1806_09, HAA1803_09	HAA1803_09, HAA1806_09, HAA1812_09	0
+007900402310	20040910		Comha	0	Suécia	Antena Direcional	S	20100510	HAA1503_09, HAA1506_09, HAA1512_09	HAA1503_09, HAA1506_09, HAA1512_09	0
+007910402310	20040910		Comha	0	Suécia	Antena Direcional	S	20100510	HAA1303_09, HAA1306_09, HAA1312_09	HAA1303_09, HAA1306_09, HAA1312_09	0
+007920402310	20040910		Comha	0	Suécia	Antena Direcional	S	20100526	HAA0806_09, HAA0812_09	HAA0806_09, HAA0812_09	0
+007930402310	20040910		Comha	0	Suécia	Antena Direcional	S	20100526	HAA0706_09, HAA0712_09	HAA0706_09, HAA0712_09	0
+007940402142	20040910		3Com Corporation	0	Estados Unidos	Equipamento de Rede de Dados	E		5009	5009	0
+007950401869	20040910		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060816	BCM94306MPLNA	BCM94306MPLNA	0
+007960400670	20140502		BrasilSat Harald S/A	0	Brasil	Antena Ponto a Ponto	S	20180615	ADS144-24, ADS144-06, ADS144-12, ADS144-18	ADS144-06, ADS144-12, ADS144-18, ADS144-24	1
+007970400670	20200511		BrasilSat Harald S/A	0	Brasil	Antena Ponto a Ponto	S	20220615	ADS77-45, ADS77-12, ADS77-06, ADS77-24, ADS77-36, ADS77-30	ADS77-06, ADS77-12, ADS77-18, ADS77-24, ADS77-30, ADS77-36, ADS77-45	1
+007980400670	20140502		BrasilSat Harald S/A	0	Brasil	Antena Ponto a Ponto	S	20160615	PSS77-36, PSS77-06, PSS77-18, PSS77-12, PSS77-24, PSS77-45	PSS77-06, PSS77-12, PSS77-18, PSS77-24, PSS77-30, PSS77-36, PSS77-45	1
+007990401577	20040910		DMC Stratex Networks, Inc	0	Estados Unidos	Transceptor Digital	C	20060819	Altium 7/8 GHz STM 1	Altium 7/8 GHz STM 1	0
+008000401859	20080424		Canon Zhuhai Inc	0	China	Equipamento de Fac-Símile	S	20150625	Faxphone L80	Faxphone L80	0
+008010400865	20090710		Nortel Networks Telecom do Brasil Ind e Com Ltda	0	Brasil	Transceptor para Estação Rádio Base	S	20100803	MFRM-2 1900	MFRM-2 1900	1
+008020400001	20040910		APEL - Aplicações Eletrônicas Ind. e Com. Ltda.	0	Brasil	Transmissor de Radiodifusão Comunitária	S	20140802	ATFM-RC	ATFM-RC	1
+008030401989	20040910		Alvarion Ltd.	0	Israel	Transceptor Digital	C	20060527	BS-RFU 3.5GHz Band C	BS-RFU 3.5GHz Band C	0
+008040401989	20040910		Alvarion Ltd.	0	Israel	Transceptor Digital	C	20060527	TS-RFU 3.5 GHz V/H BAND C	TS-RFU 3.5 GHz V/H BAND C	0
+008050402336	20040910		Valeo Comfort And Driving Assistance	0	França	Dispositivo de Operação Periódica	C	20060727	736 675 A, 736 674 A	736 674 A, 736 675 A	0
+008060400486	20040910		Tyco Electronics Brasil Ltda.	0	Brasil	Módulo Protetor	E		MP-N (5 pinos)	MP-N (5 pinos)	1
+008070402336	20040910		Valeo Comfort And Driving Assistance	0	França	Equipamento de Radiocomunicação de Radiação Restrita	C	20060729	736 676 A	736 676 A	0
+008080401989	20040910		Alvarion Ltd.	0	Israel	Transceptor Digital	S	20060826	TS RFU 10.5GHz	TS RFU 10.5GHz	1
+008090401989	20040910		Alvarion Ltd.	0	Israel	Transceptor Digital	S	20060826	BS RFU 10.5GHz	BS RFU 10.5GHz	1
+008100402331	20040910	tcl-semp	CastleNet Technology Inc.	0	Taiwan	Modem Analógico	C	20070729	76-050095-50	76-050095-50	0
+008110402030	20040910		Keymile Ltd.	0	Suíça	Multiplex de Acesso DSL - DSLAM	E		FOX 515	FOX 515	0
+008120402336	20040910		Valeo Comfort And Driving Assistance	0	França	Equipamento de Radiocomunicação de Radiação Restrita	C	20060729	736 677 A	736 677 A	0
+008130402336	20040910		Valeo Comfort And Driving Assistance	0	França	Equipamento de Radiocomunicação de Radiação Restrita	C	20060729	736 653 A	736 653 A	0
+008140402336	20040910		Valeo Comfort And Driving Assistance	0	França	Dispositivo de Operação Periódica	C	20060729	736 652 A	736 652 A	0
+008160401989	20040910		Alvarion Ltd.	0	Israel	Transceptor Digital	C	20060909	BreezeACCESS XL - Subscriber Unit	BreezeACCESS XL - Subscriber Unit	0
+008170401989	20040910		Alvarion Ltd.	0	Israel	Transceptor Digital	C	20060120	BreezeACCESS XL - Base Station Unit	BreezeACCESS XL - Base Station Unit	0
+008180401989	20040910		Alvarion Ltd.	0	Israel	Antena Direcional	C	20060817	BS ANT 3.5/90H	BS ANT 3.5/90H	1
+008190402318	20090612		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20130525	PB0635, PB1235	PB0635, PB1235	1
+008200402318	20090407		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20130316	PB6057, PB1257	PB6057, PB1257	1
+008210402318	20090518		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20130406	PB0625, PB1225	PB0625, PB1225	1
+008220402318	20040910		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	C	20060524	YBM913, YBM916	YBM913, YBM916	1
+008230400344	20040910		Flextronics (Israel) Ltd.	0	Israel	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060819	F4415A (HDT600), F4415A VA00024AD (HDT600 WLAN)	F4415A (HDT600), F4415A VA00024AD (HDT600 WLAN)	0
+008240400344	20040910		Flextronics (Israel) Ltd.	0	Israel	Estação Terminal de Acesso	C	20050819	F4415A VA00016AA (HDT600 GPRS), F4415A VA00016AA VA00024AD (HDT600 GPRS WLAN)	F4415A VA00016AA (HDT600 GPRS), F4415A VA00016AA VA00024AD (HDT600 GPRS WLAN)	0
+008250402330	20040910		Navini Networks	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060315	Ripwave 2,4GHz CPE	Ripwave 2, 4GHz CPE	0
+008260402330	20040910		Navini Networks	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060315	Ripwave 2,4GHz Base Station	Ripwave 2, 4GHz Base Station	0
+008270401334	20040910		Vertex Standard USA, Inc.	0	Estados Unidos	Transmissor Portátil FM	C	20060607	VX-160U	VX-160U	0
+008280401334	20040910		Vertex Standard USA, Inc.	0	Estados Unidos	Transmissor Portátil FM	C	20060614	VX-160V	VX-160V	0
+008290401597	20170906		Huawei Technologies Co. Ltd.	0	China	Equipamento de Rede de Dados	E		U-SYS IAD101E, U-SYS IAD102E	U-SYS IAD101E, U-SYS IAD102E	1
+008300401597	20170906		Huawei Technologies Co. Ltd.	0	China	Equipamento de Rede de Dados	E		U-SYS IAD132E(T)	U-SYS IAD132E(T)	1
+008310400800	20040914		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Fio Telefônico Externo	S	20140805	FE-AA-80 PE	FE-AA-80 PE	1
+008320400706	20090902		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20141129	CE-1419LY, CE-1419LY-2, CE-1419LY-4, CE-1409Y, CE-1419SY, CE-1419Y	CE-1419LY, CE-1419LY-2, CE-1419LY-4, CE-1409Y, CE-1419SY, CE-1419Y	1
+008330400706	20040914		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20120805	CE-1129B4	CE-1129B4	1
+008340400706	20040914		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20120805	CE-2005/928	CE-2005/928	1
+008350401955	20040915		Ericsson Diax A/S	0	Dinamarca	Equipamento de Rede de Dados	E		ECN 320	ECN 320	1
+008360402349	20040915		Digicore Electronics (Pty) Ltd.	0	África do Sul	Estação Terminal de Acesso	C	20050827	C-Track ASSIST	C-Track ASSIST	0
+008370402349	20040915		Digicore Electronics (Pty) Ltd.	0	África do Sul	Estação Terminal de Acesso	C	20050827	C-Track SOLO	C-Track SOLO	0
+008380401046	20040917		BRTEC Equipamentos de Telecomunicações Ltda.	0	Brasil	Telefone de Assinante	S	20101208	Capta Phone Plus	Capta Phone Plus	1
+008390400485	20040917		Corning Comunicações Ópticas S.A.	0	Brasil	Módulo Protetor	E		MPDG-R	MPDG-R	1
+008400400485	20101209		Corning Comunicações Ópticas S.A.	0	Brasil	Módulo Protetor	E		MPDG N-S, MPDG N-G	MPDG N-G, MPDG N-S	1
+008410400762	20090407		Kathrein-Werke KG	0	Alemanha	Antena Omnidirecional	S	20150316	K 75 11 21, 721 387, 721 388, 742 155, 720 880, 720 842	K 75 11 21, 721 387, 721 388, 742 155, 720 880, 720 842	1
+008420401547	20040929		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	C	20060901	2650	2650	0
+008430401938	20120418		Prysmian Telecom. Cabos e Sistemas do Brasil S/A	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-AS200-S RC e NR	CFOA-SM-AS200-S RC e NR	1
+008440402351	20040920		ITM Eletrônica e Telecomunicações Ltda.	0	Brasil	Telefone Dedicado	S	20140809	Prima7, Prima9	Prima7, Prima9	1
+008450401593	20040920		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20080209	SRA 4 7,5GHz	SRA 4 7, 5GHz	1
+008460401593	20050808		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20080902	SRAL XD 38GHz	SRAL XD 38GHz	1
+008470401593	20050808		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20080901	SRAL XD 23GHz	SRAL XD 23GHz	1
+008480401593	20040920		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20080901	SRAL XD 15GHz	SRAL XD 15GHz	1
+008490401171	20170906		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Multiplex de Acesso DSL - DSLAM	E		SmartAX S3026V	SmartAX S3026V	0
+008500401171	20040920		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Modem Digital XDSL	C	20040911	SmartAX MT900	SmartAX MT900	0
+008510401702	20040920		Comtech EF Data	0	Estados Unidos	Transceptor para Estação Terrena (não SMM)	C	20060810	DST C-300L	DST C-300L	0
+008520401702	20090313		Comtech EF Data	0	Estados Unidos	Transceptor para Estação Terrena (não SMM)	S	20100810	DST C-600L	DST C-600L	0
+008530402333	20170410		Concerto Software Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		DCP-00	DCP-00	0
+008540402194	20040923		Syntech Information CO.,Ltd	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060813	8150, 3550	8150, 3550	0
+008560402067	20050412		Conducabo Ind. e Com. de Condutores Elétricos Ltda	0	Brasil	Fio Telefônico Interno	S	20100827	FI	FI	1
+008570401788	20040923		Altice Labs, S.A	0	Portugal	Estação Terminal de Acesso	C	20050716	ArQoS	ArQoS	0
+008580400955	20040923		Northern Telecom Ltd.	0	Estados Unidos	Multiplex SDH - Equipamento STM-1	E		SPM - Spectrum Peripheral Module	SPM - Spectrum Peripheral Module	0
+008590402342	20220512		Cyberguar Corporation	0	Estados Unidos	Equipamento de Rede de Dados	C		Netgate 7100	Netgate 7100	0
+008600402332	20040923		Planet Technology Corporation	0	Taiwan	Modem Digital XDSL	C	20050507	ADE 3100A	ADE 3100A	0
+008610401989	20040923		Alvarion Ltd.	0	Israel	Antena Direcional	C	20060915	BS ANT 10,5 90V	BS ANT 10, 5 90V	1
+008630400953	20040923	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20040911	SCH-A725	SCH-A725	1
+008640402303	20040923	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20040911	SCH-A725	SCH-A725	1
+008650400953	20040923	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20050903	SGH-X460	SGH-X460	1
+008660402303	20040923	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20040911	SGH-X460	SGH-X460	1
+008670400468	20040923		Evadin Industria Amazonia S.A.	0	Brasil	Telefone Móvel Celular	S	20070608	VS-8U	VS-8U	1
+008680402120	20040923		Nortel Networks Inc	0	Canadá	Multiplex Óptico WDM	E		OPTera LH DT	OPTera LH DT	1
+008710401931	20070326		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita	S	20100914	DI-624+	DI-624+	0
+008720401931	20040923		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060914	DWL-2000AP+	DWL-2000AP+	0
+008730402142	20040923		3Com Corporation	0	Estados Unidos	Equipamento de Rede de Dados	E		3012	3012	0
+008740402142	20040923		3Com Corporation	0	Estados Unidos	Equipamento de Rede de Dados	E		3013	3013	0
+008750401593	20040923		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	C	20060916	SRA 4 18GHz	SRA 4 18GHz	1
+008770401171	20170906		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Multiplex Óptico WDM	E		Optix BWS 1600G	Optix BWS 1600G	0
+008780401171	20170906		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Multiplex SDH - Equipamento STM-64	E		Optix OSN 9500	Optix OSN 9500	0
+008790400502	20040923	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20080831	C385 (G 9/1.8/1.9)	C385 (G 9/1.8/1.9)	1
+008800401714	20040924		Opticom Communications do Brasil Ltda.	0	Brasil	Estação Terminal de Acesso	C	20050915	AirMODEM 300, AirMODEM 290	AirMODEM 300, AirMODEM 290	1
+008840400164	20041004		Symbol Technologies, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060616	21-64381-01	21-64381-01	1
+008850400164	20041004		Symbol Technologies, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060616	21-64436	21-64436	1
+008870401119	20041004		Actiontec Electronics, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060903	802CAG	802CAG	0
+008880400953	20041004	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20040911	SGH-E320	SGH-E320	1
+008890402303	20041004	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20040911	SGH-E320	SGH-E320	1
+008900400502	20041004	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20080916	V265	V265	1
+008910401989	20070713		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita	S	20091001	AU-RE-HP-2.4, AU-RA-HP-2.4	AU-RE-HP-2.4, AU-RA-HP-2.4	1
+008920401402	20061006		Marconi Communications Limited	0	Reino Unido	Multiplex SDH - Equipamento STM-1	E		OMS 1200(UC)	OMS 1200(UC)	0
+008940402285	20041004		4RF Comunications Ltd.	0	Nova Zelândia	Transceptor Digital	C	20060908	APRISA XE 1400	APRISA XE 1400	0
+008950400563	20041004		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20060831	2600	2600	1
+008960402323	20110317		Media5 Corporation	0	Canadá	Equipamento para Interconexão de Redes	E		1204	1204	0
+008970401861	20080822		Copyer Industries Development Co., Ltd.	0	China	Equipamento de Fac-Símile	S	20140528	image RUNNER 2200, image RUNNER 3300, image RUNNER 2220i, image RUNNER 3320i	image RUNNER 2220i, image RUNNER 3320i, image RUNNER 2200, image RUNNER 3300	0
+008980402054	20041004		Xavi Technologies Corporation	0	Taiwan	Modem Digital XDSL	C	20050812	X8121r	X8121r	0
+008990401693	20041004		Pst Eletronica Ltda.	0	Brasil	Estação Terminal de Acesso	S	20070627	RASTREADOR	RASTREADOR	1
+009010402345	20041004		Global Connect Eletronics Ltd.	0	China	Telefone de Assinante	S	20060620	Teleji22	Teleji22	0
+009020401086	20050609		Cisco Systems, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		Catalyst 3550 series	Catalyst 3550 series	0
+009030400380	20041004		Parks S/A Comunicações Digitais	0	Brasil	Equipamento de Rede de Dados	E		Netlink SR-3102, Netlink SR-3101	Netlink SR-3101, Netlink SR-3102	1
+009040402363	20041004		Wooyoung Telecom Co. Ltd.	0	Coreia do Sul	Equipamento de Fac-Símile	C	20050910	HF 1000	HF 1000	0
+009050400643	20041004		AsGa S/A.	0	Brasil	Multiplexador de Dados	E		MA-10	MA-10	1
+009060401555	20041004	sony	Sony Ericsson Mobile Communications	0	Malásia	Telefone Móvel Celular	C	20050922	K500i	K500i	1
+009070401853	20060215		BenQ Mobile	0	Alemanha	Telefone Móvel Celular	C	20050917	S65	S65	0
+009080400228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	S	20050917	A65	A65	1
+009090401853	20060215		BenQ Mobile	0	Alemanha	Telefone Móvel Celular	C	20050917	M65	M65	0
+009110401714	20041004		Opticom Communications do Brasil Ltda.	0	Brasil	Estação Terminal de Acesso	S	20050915	AirMODEM 110	AirMODEM 110	1
+009120402384	20041004		Sendo Brasil Ltda. - Telefonia Celular	0	Brasil	Telefone Móvel Celular	C	20050930	S300	S300	1
+009150402054	20041004		Xavi Technologies Corporation	0	Taiwan	Modem Digital XDSL	C	20050812	X7768r	X7768r	0
+009160402054	20041004		Xavi Technologies Corporation	0	Taiwan	Modem Digital XDSL	C	20050812	X7722r+	X7722r+	0
+009170400502	20041005	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Troncalizado - Portátil	S	20080916	i265	i265	1
+009180401065	20041005		Mikom GmbH	0	Alemanha	Repetidor Celular	S	20100923	Node C 843	Node C 843	0
+009190401065	20041005		Mikom GmbH	0	Alemanha	Repetidor Celular	S	20060928	MR301BP	MR301BP	0
+009200401065	20041005		Mikom GmbH	0	Alemanha	Repetidor Celular	C	20060929	MCB9	MCB9	0
+009210401869	20041005		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060924	BCM94309MPC0	BCM94309MPC0	0
+009220402142	20041005		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060928	WL-535	WL-535	0
+009230401381	20041006		Gilat Satellite Networks Ltd.	0	Israel	Modem para Estação Terrena	S	20160922	Sky Edge IP, Sky Edge Pro, Sky Edge Call	Sky Edge IP, Sky Edge Pro, Sky Edge Call	0
+009240402346	20041006		Alps Automotive Inc.	0	Estados Unidos	Dispositivo de Operação Periódica	S	20080818	1X43-15K601-A	1X43-15K601-A	0
+009250400657	20041006		Icom Incorporated	0	Japão	Transceptor Analógico Troncalizado - Portátil	S	20070923	IC-F43TR	IC-F43TR	0
+009260400502	20041006	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	19000101	C155 (G9/1.8)	C155 (G9/1.8)	1
+009270401293	20041006		Kathrein Mobilcom Brasil Ltda	0	Brasil	Antena Direcional	S	20080921	822 202, 822 204	822 202, 822 204	1
+009280401293	20041006		Kathrein Mobilcom Brasil Ltda	0	Brasil	Antena Direcional	S	20080921	822 205, 822 203	822 203, 822 205	1
+009290401547	20041006		Microsoft Mobile Oy	0	Finlândia	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060825	AD-5B	AD-5B	0
+009300401919	20041006		Nokia Mobile Phones, Inc	0	Hungria	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20100825	CK-7W	CK-7W	0
+009310401989	20110715		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita	S	20120924	SU-E-5.8-54-BD-VL, AUS-E-SA-5.8-VL, BU/RB-B28-5.8, BU/RB-B14D-5.8, BU/RB-B28D-5.8, AU-E-SA-5.8-VL	BU/RB-B14-5.8, BU/RB-B28-5.8, BU/RB-B14D-5.8, BU/RB-B28D-5.8, AU-E-SA-5.8-VL, SU-E-5.8-3-BD-VL, SU-E-5.8-6-BD-VL, SU-E-5.8-54-BD-VL	1
+009320401989	20070309		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita	S	20091001	SU-I-1D-2.4-220V, SU-I-D-1D-2.4-110V, SU-I-D-1D-2.4-220V, SU-I-D-BD-2.4-110V, SU-I-D-BD-2.4-220V	SU-I-1D-2.4-220V, SU-I-D-1D-2.4-110V, SU-I-D-1D-2.4-220V, SU-I-D-BD-2.4-110V, SU-I-D-BD-2.4-220V	1
+009330401989	20041006		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita - Modulação Digital	C	20060929	SU-E-5.8-6-1D, SU-A-5.8-3-1D, SU-A-5.8-6-BD, SU-E-5.8-24-BD, SU-E-5.8-54-BD, RB-B14-5.8	SU-E-5.8-6-1D, SU-A-5.8-3-1D, SU-A-5.8-6-BD, SU-E-5.8-24-BD, SU-E-5.8-54-BD, RB-B14-5.8, RB-B28-5.8, RB-B14D-5.8	1
+009340401989	20041006		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060924	SU-R-1D-2.4, SU-R-BD-2.4, SU-R-1D1V-2.4, SU-R-BD1	SU-R-1D-2.4, SU-R-BD-2.4, SU-R-1D1V-2.4, SU-R-BD1	1
+009350401705	20100730		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20120908	DB874G90A-XY, DB876G90A-XY, DB878G90A-XY	DB874G90A-XY, DB876G90A-XY, DB878G90A-XY	1
+009360400563	20041006		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	S	20070930	3220	3220	1
+009370400442	20041008		Andrew Corporation	0	Estados Unidos	Cabo Coaxial	C		AVA5-50	AVA5-50	1
+009380401065	20041008		Mikom GmbH	0	Alemanha	Repetidor Celular	S	20060930	MR401BP - 1710MHz	MR401BP - 1710MHz	0
+009390400442	20041008		Andrew Corporation	0	Estados Unidos	Cabo Coaxial	C		AVA7-50	AVA7-50	1
+009410400265	20111110		Amphenol Tfc Do Brasil Ltda	0	Brasil	Fio Telefônico Externo	S	20121112	FE-AA-80 PE	FE-AA-80 PE	1
+009420401403	20041008		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20081004	FV801410DA3, FV801010DA3, FV801400DAL3, FV801400DA2, FV801405DA2, FV801410DA2	FV801000DA2, FV801005DA2, FV801010DA2, FV801000DA3, FV801005DA3, FV801100DAL2, FV801105DAL2, FV801110DAL2	1
+009430402274	20041019		Sanmina-SCI	0	Estados Unidos	Modem Analógico	C	20060326	TR 114+uP2L - Loop Start - TBR 21	TR 114+uP2L - Loop Start - TBR 21	0
+009450401538	20041019		Vtech Telecommunications Ltd	0	China	Sistema de Telefone sem Cordão	C	20050902	MA250 Plus	MA250 Plus	0
+009460401538	20041019		Vtech Telecommunications Ltd	0	China	Sistema de Telefone sem Cordão	C	20050902	MA200 Plus	MA200 Plus	0
+009480402375	20041019		Trendnet International Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060923	TEW-431BRP	TEW-431BRP	0
+009490402375	20041019		Trendnet International Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20080923	TEW-423PI	TEW-423PI	0
+009500402375	20041019		Trendnet International Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20080927	TEW-421PC	TEW-421PC	0
+009510400601	20041019		Ericsson AB (CDC Borás)	0	Suécia	Multiplex SDH - Equipamento STM-1	E		OMS 840	OMS 840	0
+009520402391	20041019		Filtronic Comtek Australia	0	Austrália	Amplificador de Potência RF	C	20060729	CA975F1V1	CA975F1V1	0
+009550402359	20041022		Sptel Engenharia Industria E Comércio Ltda.	0	Brasil	Central de Comutação Digital	E		DSX-100	DSX-100	1
+009560401636	20041022	motorola	Motorola Inc	0	Estados Unidos	Equipamento de Rede de Dados	E		WMS 5000	WMS 5000	1
+009570402391	20041025		Filtronic Comtek Australia	0	Austrália	Amplificador de Potência RF	C	20060728	CY065F1V1	CY065F1V1	0
+009580402391	20041025		Filtronic Comtek Australia	0	Austrália	Amplificador de Potência RF	C	20060729	CY063F1V1	CY063F1V1	0
+009590400502	20041025	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20050916	V260, V262	V260, V262	1
+009600400563	20041025		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20051013	6255	6255	1
+009610400563	20041025		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20051013	6260	6260	1
+009620400563	20041025		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	S	20060908	N-Gage QD	N-Gage QD	1
+009640401003	20041124	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20061005	LG-BX7000	LG-BX7000	1
+009660402303	20041025	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20051019	SCH-N415	SCH-N415	1
+009670400953	20041025	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20051019	SCH-N415	SCH-N415	1
+009680401124	20041022		Tellabs Oy	0	Finlândia	Modem Digital XDSL	S	20050615	Tellabs 8110 Network Terminating Unit CTE-S	Tellabs 8110 Network Terminating Unit CTE-S	1
+009700400521	20041022		Soluções Operacionais Indústria e Comércio de Prod	0	Brasil	Identificador de Chamada Telefônica	C	20050913	IC1000, IC1100	IC1000, IC1100	1
+009710401853	20060215		BenQ Mobile	0	Alemanha	Telefone Móvel Celular	C	20050917	SL65	SL65	0
+009720400228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	S	20050706	CX70	CX70	1
+009730401933	20041025		Radio Frequency Systems	0	França	Antena Direcional	S	20080805	SB1-380, SB2-380	SB1-380, SB2-380	0
+009750402376	20041025		Axess Telecom Co., Ltd.	0	Coreia do Sul	Estação Terminal de Acesso	C	20050915	ACW-1xT800 ( STARTEL 800xt )	ACW-1xT800 ( STARTEL 800xt )	0
+009760402385	20041026		AES Corporation	0	Estados Unidos	Transceptor Móvel FM	C	20060830	52-7080V	52-7080V	0
+009770400853	20041026		Technicolor Brasil Midia E Entretenimento Ltda.	0	Brasil	Modem Analógico	C	20051007	SLB 200	SLB 200	1
+009780401936	20041026		Advantech Wireless Technologies	0	Canadá	Amplificador de Potência RF	C	20061001	ARMA-C800-CTM, ARMA-C250-CTM	ARMA-C800-CTM, ARMA-C250-CTM	0
+009790400853	20041026		Technicolor Brasil Midia E Entretenimento Ltda.	0	Brasil	Modem Analógico	C	20051007	SLB 200R	SLB 200R	1
+009800402209	20041104		Sharp Appliances (Thailand) Ltd.	0	Tailândia	Equipamento de Fac-Símile	S	20070922	UX P 100, UX P 200	UX P 100, UX P 200	0
+009810402400	20050503		SONORA - Prod. e Com. de Equip de Telefonia Ltda.	0	Brasil	Telefone Dedicado	S	20071008	SONORA LINK	SONORA LINK	1
+009820401268	20041104		Xps Eletronica Ltda	0	Brasil	Unidade Retificadora	E		SAR10A/-48V	SAR10A/-48V	1
+009830401268	20071011		Xps Eletronica Ltda	0	Brasil	Unidade Retificadora	E		SAXM10A/-48V	SAXM10A/-48V	1
+009840401293	20041104		Kathrein Mobilcom Brasil Ltda	0	Brasil	Antena Direcional	S	20081019	800 10193 / AP19 - 1900/ 065 2T, 742 445 / AP18 - 1900/ 065 DAT	800 10193 / AP19 - 1900/ 065 2T, 742 445 / AP18 - 1900/ 065 DAT	1
+009850401637	20041104		Timex Corporation	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	C	20060909	M850 Speed + Distance GPS	M850 Speed + Distance GPS	0
+009860401637	20041104		Timex Corporation	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	S	20080909	M185	M185	0
+009870402142	20041104		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061015	WL-526	WL-526	0
+009880401931	20041104		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20101015	DWL-G650+	DWL-G650+	0
+009890402362	20041104		Livetech da Bahia Indústria e Comércio Ltda	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20060913	SYSW-R4B2203	SYSW-R4B2203	1
+009900400800	20041104		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo Telefônico	E		CTS-APL-G	CTS-APL-G	1
+009910400485	20110711		Corning Comunicações Ópticas S.A.	0	Brasil	Módulo Protetor	E		MP-N-G	MP-N-G	1
+009920402347	20041104		Suzhou Logitech Electronics Co, LTD	0	China	Sistema de Telecomando	C	20060909	MX-700	MX-700	0
+009930401276	20041104		Kyocera Wireless Corp.	0	Estados Unidos	Telefone Móvel Celular	C	20051015	K4130 (SoHo)	K4130 (SoHo)	1
+009940401276	20041104		Kyocera Wireless Corp.	0	Estados Unidos	Telefone Móvel Celular	C	20051015	KX2 (KOI)	KX2 (KOI)	1
+009950402423	20041104		VTC Vitelcom América Ltda.	0	Brasil	Telefone Móvel Celular	C	20051020	VTL 101	VTL 101	1
+009960402384	20041104		Sendo Brasil Ltda. - Telefonia Celular	0	Brasil	Telefone Móvel Celular	C	20051006	S330 (SND 330)	S330 (SND 330)	1
+009970402384	20041104		Sendo Brasil Ltda. - Telefonia Celular	0	Brasil	Telefone Móvel Celular	C	20051006	M570 (SND 570)	M570 (SND 570)	1
+009980402347	20041104		Suzhou Logitech Electronics Co, LTD	0	China	Sistema de Telecomando	C	20060820	Y-RJ20	Y-RJ20	0
+009990400108	20100212		Harris Corporation	0	Canadá	Transceptor Digital	S	20111117	TRuepoint 7,5 GHz	TRuepoint 7, 5 GHz	0
+010000402425	20041104	sony	Sony Ericsson Corporation Minokamo TEC	0	Japão	Telefone Móvel Celular	C	20051022	S700i	S700i	1
+010010401065	20041104		Mikom GmbH	0	Alemanha	Repetidor Celular	S	20061018	Node C 837	Node C 837	0
+010020402360	20041104		K & P Telecomunicações Ltda.	0	Brasil	Transceptor Fixo (Base Rural)	C	20050120	MONOKOM-UP	MONOKOM-UP	1
+010030401623	20041104		Arescom Inc.	0	Estados Unidos	Modem Digital XDSL	C	20050705	ARESCOM NDS1060 USB	ARESCOM NDS1060 USB	0
+010040401064	20041104		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061019	WL-527	WL-527	0
+010050400330	20041104	motorola	Motorola Mobility LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060930	HS805 (SYN0987A)	HS805 (SYN0987A)	1
+010060401171	20170904		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Equipamento para Interconexão de Redes	E		Quidway AR28-11-AC, Quidway AR28-10-AC	Quidway AR28-11-AC, Quidway AR28-10-AC	0
+010070402411	20041104		Lipman do Brasil Serv. de Autom. Comercial Ltda.	0	Brasil	Modem Analógico	S	20071008	NURIT 8320/8320S	NURIT 8320/8320S	1
+010080401663	20041104	dell	High Tech Computer Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20081015	HC03U	HC03U	0
+010090402419	20041104		Hewlett Packard Enterprise Company	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20081019	bt1300	bt1300	1
+010100401663	20041104	dell	High Tech Computer Corporation	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20081015	HC03UL	HC03UL	0
+010110400563	20041104		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20051025	6015	6015	1
+010120402318	20100205		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20111118	PBV12430, PBV20430, PBV30430	PBV12430, PBV20430, PBV30430	1
+010130402318	20090407		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20130216	PBF1257, PBF1857, PBF2257, PBF2657	PBF1257, PBF1857, PBF2257, PBF2657	1
+010140402318	20090622		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20130526	PBV12950, PBV20950, PBV30950	PBV12950, PBV20950, PBV30950	1
+010150402318	20090612		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20130528	PBV1215, PBV2015, PBV3015	PBV1215, PBV2015, PBV3015	1
+010160402318	20090407		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20130216	PBF1270, PBF1870, PBF2270, PBF2670	PBF1270, PBF1870, PBF2270, PBF2670	1
+010170402185	20041109		Satamatics Ltd.	0	Reino Unido	Estação Terminal de Acesso	C	20050914	SAT-101	SAT-101	0
+010180402424	20041109		ViaSat Inc.	0	Estados Unidos	Antena para Estação Terrena	C	20110415	8016A	8016A	0
+010190400001	20041122		APEL - Aplicações Eletrônicas Ind. e Com. Ltda.	0	Brasil	Transmissor de Radiodifusão Sonora em FM	S	20060921	T300	T300	1
+010200402043	20041122		Broadxent Inc	0	Estados Unidos	Modem Digital XDSL	C	20050921	8135	8135	0
+010210400691	20041109		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	S	20090319	IAPS SR 500A/-48V/2.4.2, IAPS SR 500A/-48V/1.4.4, IAPS SR 500A/-48V/1.4.3, IAPS SR 500A/-48V/1.4.2, IAPS SR 43	IAPS SR 62, 5A/-48V/2.4.4, 5A/-48V/2.4.3, 5A/-48V/2.4.2, 5A/-48V/1.4.4, 5A/-48V/1.4.3, 5A/-48V/1.4.2, IAPS SR 125A/-48V/2.4.4	1
+010230402184	20041109		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20051117	RAY-53	RAY-53	0
+010240402184	20041109		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20051117	RAY-230	RAY-230	0
+010250402184	20041109		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20050624	RAY-45	RAY-45	0
+010270402211	20041109		Vocollect Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061007	TT-600-50201	TT-600-50201	0
+010280402432	20041109		Hewlett Packard Enterprise	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20061027	RSLVD-0303	RSLVD-0303	1
+010290401086	20061116		Cisco Systems, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20121025	Cisco Aironet 1300 Series	Cisco Aironet 1300 Series	0
+010300401989	20041109		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060903	SU-I-1D-A10-900-220V	SU-I-1D-A10-900-220V	0
+010310401398	20041109		Ceragon Networks Ltd.	0	Israel	Transceptor de Radiação Restrita - Modulação Digital	S	20080914	FibeAir 4858	FibeAir 4858	0
+010320400502	20100316	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	S	20101026	V3 (G 8/9/1.8/1.9)	V3 (G 8/9/1.8/1.9)	1
+010330400502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20080105	V172 (G9/1.8)	V172 (G9/1.8)	1
+010340400502	20041109	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20081027	C381p (G9/1.8)	C381p (G9/1.8)	1
+010350401869	20041112		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20061025	BCM94309MP	BCM94309MP	0
+010360401641	20041112		Proxim Corp	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	C	20061027	ORiNOCO AP-600a	ORiNOCO AP-600a	0
+010370401641	20041112		Proxim Corp	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20061027	Tsunami MP.11a	Tsunami MP.11a	0
+010380402439	20041112		Zebra Technologies Corporation	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	S	20220726	R2844-Z	R2844-Z	0
+010390402407	20041112		Intel Technology SDN.BHD	0	Malásia	Transceptor de Radiação Restrita - Híbrido	C	20061007	PRO/Wireless 2915ABG Network Connection	PRO/Wireless 2915ABG Network Connection	0
+010400402395	20041112		Mitsubishi Electric Corporation	0	Japão	Modem PLC	C	20051110	CPE-AM-10-202S0	CPE-AM-10-202S0	0
+010410402395	20090211		Mitsubishi Electric Corporation	0	Japão	Transceptor PLC	S	20091007	LVE-AM10-210S0, REP-AM12-200S2	LVE-AM10-210S0, REP-AM12-200S2	0
+010420402232	20041112		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20061026	WUSB54G	WUSB54G	0
+010430402232	20041112		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20061026	WAP54G	WAP54G	0
+010440402232	20041112		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20061026	WMP54G	WMP54G	0
+010450402232	20041112		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20061026	WUSB54GP	WUSB54GP	0
+010460402427	20041112		Hana Microelectronics Public Co., Ltd.	0	Tailândia	Modem Analógico	S	20081015	400111-001	400111-001	0
+010470401547	20041122		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	C	20051104	9500	9500	0
+010480402397	20060720		Westech Korea Inc.	0	Coreia do Sul	Estação Terminal de Acesso	C	20050914	WS-1100, WS-1100F	WS-1100F, WS-1100	0
+010490401705	20101220		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20121105	DB845N65ZAXY	DB845N65ZAXY	1
+010500401705	20070216		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20121105	DB874G35A-XY	DB874G35A-XY	1
+010510401705	20041112		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20121105	DB874G105AXY, DB876G105AXY, DB878G105AXY	DB874G105AXY, DB876G105AXY, DB878G105AXY	1
+010520400502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20060524	V555 (G 8/9/1.8/1.9)	V555 (G 8/9/1.8/1.9)	1
+010530402380	20041122		Redline Communications, Inc.	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	C	20060928	AN-50 Wireless Ethernet Bridge	AN-50 Wireless Ethernet Bridge	0
+010540402410	20041122		Gemtek Technology Co., Ltd.	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	C	20061006	WL-611GD	WL-611GD	0
+010550400563	20041122		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20051110	3125	3125	1
+010560401276	20041122		Kyocera Wireless Corp.	0	Estados Unidos	Telefone Móvel Celular	C	20061111	KX440	KX440	1
+010570401171	20170906		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Multiplex SDH - Equipamento STM-16	E		OptiX OSN 1500	OptiX OSN 1500	0
+010580402442	20060519		M/A-COM, Inc.	0	Estados Unidos	Repetidor não TV	C	20061019	SXHPNX (MASTR III, MASTR III P25)	SXHPNX (MASTR III, MASTR III P25)	0
+010590401065	20041122		Mikom GmbH	0	Alemanha	Repetidor não TV	C	20061108	MR801BiP	MR801BiP	0
+010600400960	20041122		Nexans Brasil S/A	0	Brasil	Cabo para Transmissão de Dados	S	20101109	UTP - Backbone	UTP - Backbone	1
+010610402443	20041122		Amphenol Antenna Solutions	0	Estados Unidos	Antena Direcional	C	20061104	WPA 80090/6CF E-DIN, WPA 80090/8CF E-DIN, WPA 80090/4CF EDIN, WPA 80090/4CF E-DIN 5º	WPA 80090/4CF EDIN, WPA 80090/4CF E-DIN 5º, WPA 80090/6CF E-DIN, WPA 80090/8CF E-DIN	1
+010620402443	20041122		Amphenol Antenna Solutions	0	Estados Unidos	Antena Direcional	C	20061104	RWA-80020/20 EDIN	RWA-80020/20 EDIN	1
+010630402443	20041122		Amphenol Antenna Solutions	0	Estados Unidos	Antena Direcional	C	20061104	LPD-4019 E-DIN	LPD-4019 E-DIN	1
+010640402443	20080125		Amphenol Antenna Solutions	0	Estados Unidos	Antena Direcional	S	20081104	BXA 80063/4CF EDIN, BXA 80063/4CF E-DIN 5°, BXA 80063/8CF E-DIN 5°, BXA 80063/8CF E-DIN 10°, BXA 80063/6CF E-D	BXA 80063/4CF EDIN, BXA 80063/4CF E-DIN 5°, BXA 80063/6CF E-DIN, BXA 80063/6CF E-DIN 3°, BXA 80063/6CF E-DIN 6°, BXA 80063/8CF E-DIN, BXA 80	1
+010650402443	20041122		Amphenol Antenna Solutions	0	Estados Unidos	Antena Direcional	C	20061104	BXA 80090/8CF E-DIN 5º, BXA 80090/4CF EDIN, BXA 80090/6CF E-DIN, BXA 80090/8CF E-DIN	BXA 80090/4CF EDIN, BXA 80090/6CF E-DIN, BXA 80090/8CF E-DIN, BXA 80090/8CF E-DIN 5º	1
+010660402443	20110408		Amphenol Antenna Solutions	0	Estados Unidos	Antena Direcional	S	20141104	WPA 80063/4CF E-DIN, WPA 80063/4CF E-DIN 5°, WPA 80063/6CF E-DIN, WPA 80063/6CF E-DIN 5°, WPA 80063/8CF E-DIN,	WPA 80063/4CF E-DIN, WPA 80063/4CF E-DIN 5°, WPA 80063/6CF E-DIN, WPA 80063/6CF E-DIN 5°, WPA 80063/8CF E-DIN, WPA 80063/8CF E-DIN 2°, WPA 8	1
+010670401989	20041122		Alvarion Ltd.	0	Israel	Antena Direcional	C	20061109	AN 1125	AN 1125	1
+010680402384	20041122		Sendo Brasil Ltda. - Telefonia Celular	0	Brasil	Telefone Móvel Celular	C	20051117	S600	S600	1
+010690400192	20041122		Nec Corporation	0	Japão	Transceptor Digital	C	20061108	PASOLINK 7,5 GHZ	PASOLINK 7, 5 GHZ	0
+010700402448	20041122	sony	Sony Ericsson	0	México	Estação Terminal de Acesso	C	20051110	GC85	GC85	1
+010710402429	20041122	sony	Sony Ericsson	0	Taiwan	Estação Terminal de Acesso	C	20051025	GC79	GC79	1
+010720402404	20041122		Innostream Inc.	0	Coreia do Sul	Telefone Móvel Celular	C	20051116	INNO 90	INNO 90	0
+010730402413	20080613		Orbitel Telecomunicações e Informática Ltda.	0	Brasil	Transceptor de Radiação Restrita	S	20160511	OBT 5854 AMP NF, OBT 5854 PLUS NF, OBT 5854 NF, OBT 5854 24dBi, OBT 5854 24dBi PLUS, OBT 5854 20dBi	OBT 5854 AMP NF, OBT 5854 PLUS NF, OBT 5854 NF, OBT 5854 24dBi, OBT 5854 24dBi PLUS, OBT 5854 20dBi, OBT 5854 CPE	1
+010740402361	20041122		Visiontec Tecnologia Ltda.	0	Brasil	Antena Direcional	S	20100825	VT5825FC, VT5828FC	VT5825FC, VT5828FC	1
+010750402361	20041122		Visiontec Tecnologia Ltda.	0	Brasil	Antena Direcional	S	20090808	VT2419FC, VT2424FC, VT2427FC	VT2419FC, VT2424FC, VT2427FC	1
+010760402361	20041122		Visiontec Tecnologia Ltda.	0	Brasil	Antena Direcional	C	20050808	VT2412ST	VT2412ST	1
+010770402361	20041122		Visiontec Tecnologia Ltda.	0	Brasil	Antena Direcional	C	20050808	VT2415GR, VT2419GR, VT2421GR, VT2424GR	VT2415GR, VT2419GR, VT2421GR, VT2424GR	1
+010780401931	20041123		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Modulação Digital	C	20061025	DWL-G520+	DWL-G520+	0
+010790401577	20041123		DMC Stratex Networks, Inc	0	Estados Unidos	Transceptor Digital	C	20061108	Eclipse 7,5 GHz	Eclipse 7, 5 GHz	0
+010800401593	20050808		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20081108	SRAL XD 7,5GHz	SRAL XD 7, 5GHz	1
+010810402362	20041123		Livetech da Bahia Indústria e Comércio Ltda	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061026	SYSW-USB-PEN-1403	SYSW-USB-PEN-1403	1
+010820400746	20050606		KF Tecnologia Ltda.	0	Brasil	Transceptor Digital	C	20061007	KFT 1500 / 2E1	KFT 1500 / 2E1	1
+010830400380	20080821		Parks S/A Comunicações Digitais	0	Brasil	Modem Digital XDSL	S	20130724	Powerlink 810R 2F, Powerlink 810R 4F	Powerlink 810R 2F, Powerlink 810R 4F	1
+010840401593	20041123		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20080920	SRA4 8GHz	SRA4 8GHz	1
+010850401593	20050808		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20081110	SRAL XD 18GHz	SRAL XD 18GHz	1
+010870401350	20070629		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor para Estação Rádio Base	S	20101101	Metrosite 900 MHz GSM/EDGE	Metrosite 900 MHz GSM/EDGE	1
+010880401350	20070629		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor para Estação Rádio Base	S	20101101	Metrosite 1800 MHz GSM/EDGE	Metrosite 1800 MHz GSM/EDGE	1
+010900402445	20041123		Solomon Technology Corp.	0	Taiwan	Estação Terminal de Acesso	C	20051027	SCMi250u	SCMi250u	0
+010910402445	20041123		Solomon Technology Corp.	0	Taiwan	Estação Terminal de Acesso	C	20051027	SCWi275u	SCWi275u	0
+010920402372	20041123		Lucent Technologies	0	Estados Unidos	Multiplex SDH - Equipamento STM-1	E		AMS-E1-16	AMS-E1-16	0
+010930401171	20180206		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Multiplex SDH - Equipamento STM-64	E		OptiX OSN 3500	OptiX OSN 3500	0
+010940401171	20041124		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Modem Digital XDSL	C	20050928	SmartAX MT820	SmartAX MT820	0
+010950400256	20201127		Lightera Latam S.A.	0	Brasil	Cabo para Transmissão de Dados	S	20231117	UTP 24 AWG X 25P Cat. 5E	UTP - Backbone	1
+010960401892	20070910		Lexmark International Inc.	0	Estados Unidos	Equipamento de Fac-Símile	S	20080705	X4270, X4250	X4270, X4250	1
+010970400361	20041207		Splice do Brasil Telecomunicações e Eletrônica S/A	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	C	20061029	SR 10	SR 10	1
+010980402410	20041129		Gemtek Technology Co., Ltd.	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	C	20061006	WRTA-108GD	WRTA-108GD	0
+010990402456	20041130		Palm Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061119	Tungsten T5	Tungsten T5	0
+011000401171	20041130		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Modem Digital XDSL	C	20050928	SmartAX MT840	SmartAX MT840	0
+011010402439	20041130		Zebra Technologies Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061123	QL320 Mobile Printer	QL320 Mobile Printer	0
+011020402439	20050713		Zebra Technologies Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061116	QL420 Mobile Printer	QL420 Mobile Printer	0
+011030400609	20041130		Communications & Power Industries Canada Inc.	0	Canadá	Amplificador de Potência RF	C	20061116	VZU6992V3	VZU6992V3	0
+011050401130	20041129		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	S	20071020	SDGOB 0305-02	SDGOB 0305-02	1
+011060402454	20060203		Nextnet Wireless Inc.	0	Estados Unidos	Transceptor MMDS-Retorno	C	20061019	BTS 2500A, BTS 2500C	BTS 2500A, BTS 2500C	1
+011070402454	20041130		Nextnet Wireless Inc.	0	Estados Unidos	Transceptor MMDS-Retorno	C	20061019	OSU 2510AV	OSU 2510AV	1
+011080402454	20041130		Nextnet Wireless Inc.	0	Estados Unidos	Transceptor MMDS-Retorno	C	20061019	OSU 2510V	OSU 2510V	1
+011090402454	20041130		Nextnet Wireless Inc.	0	Estados Unidos	Transceptor MMDS-Retorno	C	20061019	RSU 2510AV	RSU 2510AV	1
+011100402454	20041130		Nextnet Wireless Inc.	0	Estados Unidos	Transceptor MMDS-Retorno	C	20060623	RSU 2510BV	RSU 2510BV	1
+011110402454	20041130		Nextnet Wireless Inc.	0	Estados Unidos	Transceptor MMDS-Retorno	C	20060903	RSU 2510V	RSU 2510V	1
+011120401003	20041129	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20061112	LG-BD5130	LG-BD5130	1
+011130401718	20041229		Konica Minolta Business Solutions do Brasil Ltda	0	Brasil	Equipamento de Fac-Símile	C	20051018	Di 1610 f	Di 1610 f	1
+011140401705	20080930		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20121119	DB876G65A-XY	DB876G65A-XY	1
+011150401989	20041130		Alvarion Ltd.	0	Israel	Antena Direcional	C	20061119	AN1164	AN1164	1
+011160401718	20041207		Konica Minolta Business Solutions do Brasil Ltda	0	Brasil	Equipamento de Fac-Símile	C	20051018	Di 2011	Di 2011	1
+011170402391	20041207		Filtronic Comtek Australia	0	Austrália	Amplificador de Potência RF	C	20061109	CA915F1V2	CA915F1V2	0
+011180402260	20041129		Lipman Electronic Engineering Ltd.	0	Israel	Modem Analógico	C	20051008	NURIT 3020S	NURIT 3020S	0
+011190402260	20041129		Lipman Electronic Engineering Ltd.	0	Israel	Modem Analógico	C	20051008	NURIT 3020S	NURIT 3020S	0
+011200402260	20041129		Lipman Electronic Engineering Ltd.	0	Israel	Modem Analógico	C	20061008	NURIT 8320	NURIT 8320	0
+011210401641	20041207		Proxim Corp	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20061117	ORiNOCO AP-4000 - 802.11a + b/g	ORiNOCO AP-4000 - 802.11a + b/g	0
+011220402460	20060213		Siemens Home and Office Equip. de Comunicação Ltda	0	Brasil	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20061122	Gigaset CL5010, Gigaset C5010	Gigaset CL5010, Gigaset C5010	1
+011230401171	20041207		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Modem Digital XDSL	C	20050928	SmartAX MT810	SmartAX MT810	0
+011240402444	20080930		Giltec Brasil Comercial Ltda. - ME	0	Brasil	Fio Telefônico DG	E		FDG	FDG	1
+011250401171	20170906		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Multiplex SDH - Equipamento STM-16	E		OptiX OSN 2500	OptiX OSN 2500	0
+011260402227	20041207		Celite Systems, Inc	0	Estados Unidos	Equipamento para Interconexão de Redes	E		CS600, CS400, CS300, CS500, CS100, CS200	CS100, CS200, CS300, CS400, CS500, CS600	0
+011270402380	20041207		Redline Communications, Inc.	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	C	20061122	AN-30e/T58	AN-30e/T58	0
+011280402380	20050622		Redline Communications, Inc.	0	Canadá	Sistema de Acesso sem Fio em Banda Larga - Redes Locais	C	20061122	AN-30e/T54	AN-30e/T54	0
+011290402454	20041207		Nextnet Wireless Inc.	0	Estados Unidos	Transceptor MMDS-Retorno	C	20060527	BTS 2500	BTS 2500	1
+011300402372	20041207		Lucent Technologies	0	Estados Unidos	Multiplex SDH - Equipamento STM-1	E		AM1-X2S11-DI-DC	AM1-X2S11-DI-DC	0
+011310401403	20041207		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20081202	DR651702DC3Q, DR651700DC3Q, DR651704DC3Q, DR651706DC3Q, DR651800DC3Q, DR651802DC3Q	DR651702DC3Q, DR651700DC3Q, DR651704DC3Q, DR651706DC3Q, DR651800DC3Q, DR651802DC3Q, DR651804DC3Q, DR651806DC3Q	1
+011320401538	20041207		Vtech Telecommunications Ltd	0	China	Telefone de Assinante	C	20051117	MC1215	MC1215	0
+011330400228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	S	20051118	SK65	SK65	1
+011340400506	20041209		Motorola Solutions Malaysia Sdn Bhd.	0	Malásia	Transceptor Portátil FM	S	20101105	P24SSF03B2AM (XTN XU-2601)	P24SSF03B2AM (XTN XU-2601)	1
+011350400484	20170626		3m Do Brasil Ltda	0	Brasil	Módulo Protetor	E		SID MP-R-BR	SID MP-R-BR	1
+011360401082	20041209		Trimble Navigation Ltd	0	Estados Unidos	Estação Terminal de Acesso	C	20050830	Trim Trac	Trim Trac	0
+011370401547	20070817		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	S	20071206	7270	7270	0
+011380401293	20041209		Kathrein Mobilcom Brasil Ltda	0	Brasil	Antena Direcional	C	20061206	813 413 / A0315SHP, 813 423 / A0615SHP, 813 443 / A1215SHP, 813 453 / A1815SHP, 813 463 / A2415SHP	813 413 / A0315SHP, 813 423 / A0615SHP, 813 443 / A1215SHP, 813 453 / A1815SHP, 813 463 / A2415SHP	1
+011390401293	20041209		Kathrein Mobilcom Brasil Ltda	0	Brasil	Antena Direcional	C	20061206	813 424 / A0615DHP, 813 444 / A1215DHP, 813 454 / A1815DHP, 813 464 / A2415DHP, 813 414 / A0315DHP	813 414 / A0315DHP, 813 424 / A0615DHP, 813 444 / A1215DHP, 813 454 / A1815DHP, 813 464 / A2415DHP	1
+011400400273	20200824		Digital Security Controls Ltd	0	Canadá	Alarme para Linha Telefônica	C	20200820	PC5020	PC5020	0
+011410401869	20041209		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060816	BCM94306MPLNA	BCM94306MPLNA	0
+011420401869	20041209		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20060924	BCM94309MPC0	BCM94309MPC0	0
+011430400273	20041209		Digital Security Controls Ltd	0	Canadá	Alarme para Linha Telefônica	C	20071110	PC5010	PC5010	0
+011440402441	20070629		D-Link Corporation	0	China	Modem Digital XDSL	S	20071025	DSL-G604T	DSL-G604T	0
+011450400256	20260427		Lightera Latam S.A.	0	Brasil	Cabo para Transmissão de Dados	E	20271117	UTP 24 AWG X 4P Cat.6, UTP 24 AWG X 4P Cat. 6	MULTILAN CAT.6, FAST-LAN U/UTP, GIGALAN U/UTP, SOHOPLUS, UTP	1
+011460400256	20260120		Lightera Latam S.A.	0	Brasil	Cabo para Transmissão de Dados	E	20271214	FURUKAWA FAST-LAN STP CATEGORIA 6 23AWG x 4P	FURUKAWA FAST-LAN STP, FURUKAWA ELECTRIC, FAST-LAN F/UTP, GIGALAN F/UTP, GIGALAN AUGMENTED F/UTP	1
+011470402435	20041209	sony	Sony Mobile Communications AB	0	Suécia	Telefone Móvel Celular	C	20051206	P910i	P910i	1
+011480402456	20051007		Palm Inc	0	Estados Unidos	Telefone Móvel Celular	C	20051129	Treo 600	Treo 600	0
+011490402142	20041213		3Com Corporation	0	Estados Unidos	Modem Digital XDSL	C	20051208	Router 3031	Router 3031	0
+011500402142	20041213		3Com Corporation	0	Estados Unidos	Modem Digital XDSL	C	20051207	Router 3030	Router 3030	0
+011510401782	20041213		Siemens AG	0	Alemanha	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060901	LKO: PTE100 (OptiPoint WL1 Professional), LKO: PTX150 (OptiPoint W1 Professional)	LKO: PTE100 (OptiPoint WL1 Professional), LKO: PTX150 (OptiPoint W1 Professional)	1
+011520402312	20041213		Lucent Technologies	0	Estados Unidos	Equipamento para Interconexão de Redes	E		TNT-2DC-H	TNT-2DC-H	0
+011530401515	20041215		Alcatel Italia SPA	0	Itália	Multiplex SDH - Equipamento STM-64	E		1660 SM	1660 SM	1
+011540401327	20041215		Lucent Technologies Inc.	0	Estados Unidos	Multiplex SDH - Equipamento STM-16	E		Wavestar ADM 16/1	Wavestar ADM 16/1	0
+011550402270	20041215		Lucent Technologies Inc	0	Estados Unidos	Multiplex SDH - Equipamento STM-64	E		Metropolis ADM MultiService Mux Universal	Metropolis ADM MultiService Mux Universal	0
+011560402471	20041215		SAF Tehnika A/S	0	Letônia	Transceptor Digital	S	20081202	CFM-7-LM	CFM-7-LM	0
+011570402471	20041215		SAF Tehnika A/S	0	Letônia	Transceptor Digital	S	20081202	CFM-38-LM	CFM-38-LM	0
+011580402471	20041215		SAF Tehnika A/S	0	Letônia	Transceptor Digital	S	20081202	CFM-8-LM	CFM-8-LM	0
+011590402465	20041215		Gigaset Communications GMBH	0	Alemanha	Sistema de Ramal sem Fio de CPCT	C	20061125	Gigaset SL5010	Gigaset SL5010	0
+011600400450	20170419		Ge Mds, Llc	0	Estados Unidos	Transceptor de Radiação Restrita	S	20180511	MDS entraNET 900 (Serial Remote), MDS entraNET 900 (Ethernet Remote), MDS entraNET 900 (Dual Ethernet/Serial R	MDS entraNET 900 (Serial Remote), MDS entraNET 900 (Ethernet Remote), MDS entraNET 900 (Dual Ethernet/Serial Remote)	0
+011610400450	20090902		Ge Mds, Llc	0	Estados Unidos	Transceptor de Radiação Restrita	S	20180608	MDS entraNET 900 (Access Point)	MDS entraNET 900 (Access Point)	0
+011620402428	20041215		Sphairon Access Systems GmbH	0	Alemanha	Modem Digital XDSL	C	20051101	Turbolink AR800	Turbolink AR800	1
+011630402482	20041215		Extreme Networks, Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	C	20061124	A300-2d (15707), A300-2i (15706)	A300-2d (15707), A300-2i (15706)	0
+011640400920	20041215		Tropico Sistemas E Telecomunicacoes Da Amazonia Ltda	0	Brasil	Central de Comutação Digital	E		Vectura Edge Switch (VES)	Vectura Edge Switch (VES)	1
+011650401130	20041215		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	C	20051020	SDGOB 0305-01	SDGOB 0305-01	1
+011660401593	20050808		Siemens Mobile Communications S.p.A.	0	Itália	Transceptor Digital	S	20081109	SRAL XD 8,5GHz	SRAL XD 8, 5GHz	1
+011670400920	20041215		Tropico Sistemas E Telecomunicacoes Da Amazonia Ltda	0	Brasil	Plataforma Multisserviço	E		Vectura Softswitch (VSS)	Vectura Softswitch (VSS)	1
+011680401547	20041217		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	C	20051214	6170	6170	0
+011690401641	20041217		Proxim Corp	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	C	20061110	ORiNOCO AP-600 11b/g	ORiNOCO AP-600 11b/g	0
+011700401641	20041217		Proxim Corp	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20061203	ORINOCO 11 a/b/g PCI Card (8482-XXX)	ORINOCO 11 a/b/g PCI Card (8482-XXX)	0
+011710402486	20041217		CommScope, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20051206	SYSTIMAX AirSPEED AP542	SYSTIMAX AirSPEED AP542	0
+011720401171	20170904		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Equipamento de Rede de Dados	E		QUIDWAY AR 18-12	QUIDWAY AR 18-12	0
+011730402470	20201202		Tasman Networks, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	C		6200E, 1400E	6200E, 1400E	0
+011740402470	20201202		Tasman Networks, Inc.	0	Estados Unidos	Equipamento de Rede de Dados	C		1004E, 1002E	1004E, 1002E	0
+011750402487	20041217		Thomson Télécom	0	China	Central Privada de Comutação Telefônica	C	20051210	Versatis 790	Versatis 790	0
+011760402384	20041217		Sendo Brasil Ltda. - Telefonia Celular	0	Brasil	Telefone Móvel Celular	C	20051213	Sendo X	Sendo X	1
+011770402489	20051116		Andrew Corporation	0	Estados Unidos	Antena para Estação Terrena	S	20101213	TYPE 0,96m OFFSET, TYPE 1,0m OFFSET, TYPE 1,2m OFFSET, TYPE 1,8m OFFSET, TYPE 2,4m OFFSET	TYPE 0, 96m OFFSET, TYPE 1, 0m OFFSET, 2m OFFSET, 8m OFFSET, TYPE 2, 4m OFFSET	1
+011780400953	20041217	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20051213	SCH-A815	SCH-A815	1
+011790402303	20061213	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	C	20071213	SCH-A815	SCH-A815	1
+011800402380	20050622		Redline Communications, Inc.	0	Canadá	Sistema de Acesso sem Fio em Banda Larga - Redes Locais	C	20061122	AN-50e/T54	AN-50e/T54	0
+011810400643	20041223		AsGa S/A.	0	Brasil	Multiplex SDH - Equipamento STM-1	E		SDH NG	SDH NG	1
+011820402421	20041223		Blackberry Limited	0	Canadá	Telefone Móvel Celular	C	20061020	BlackBerry 7230 Wireless Handheld R6230GE	BlackBerry 7230 Wireless Handheld R6230GE	1
+011830400643	20041223		AsGa S/A.	0	Brasil	Terminal de Linha Óptica com Multiplex Integrado	E		MMO 16E1 NG	MMO 16E1 NG	1
+011850402184	20041228		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20061025	RAY54	RAY54	0
+011860402184	20041229		Raymarine Incorporation	0	Estados Unidos	Transceptor Móvel FM	C	20110106	RAY48	RAY48	0
+011870402461	20080930		Saturno Telecom Ind. de Equip.para Radiocom. EPP	0	Brasil	Transceptor Fixo (Assinante Rural)	S	20091215	RMS 10 - 250 MHz (assinante)	RMS 10 - 250 MHz (assinante)	1
+011880402461	20080911		Saturno Telecom Ind. de Equip.para Radiocom. EPP	0	Brasil	Transceptor Fixo (Base Rural)	S	20101119	RMS 10 – 250 – Central	RMS 10 – 250 – Central	1
+011890402461	20041229		Saturno Telecom Ind. de Equip.para Radiocom. EPP	0	Brasil	Transceptor Fixo (Assinante Rural)	C	20051215	RMS 10 - 170 MHz (assinante)	RMS 10 - 170 MHz (assinante)	1
+011900400502	20041229	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	19000101	C156 (G9/1.8)	C156 (G9/1.8)	1
+011910402447	20041229		Eaton Powerware	0	Nova Zelândia	Unidade Retificadora	E		NPR24	NPR24	0
+011920402447	20041229		Eaton Powerware	0	Nova Zelândia	Unidade Retificadora	E		NPR48	NPR48	0
+011930402481	20041229		Proqualit Telecom Ltda	0	Brasil	Antena Direcional	S	20141206	PQAS-1910, PQAS-2110, PQAS-2410	PQAS-1910, PQAS-2110, PQAS-2410	1
+011940401403	20041229		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20061213	FR801000DB2, FR801005DB2, FR801010DB2, FR801100DBL2, FR801105DBL2, FR801110DBL2	FR801000DB2, FR801005DB2, FR801010DB2, FR801100DBL2, FR801105DBL2, FR801110DBL2, FR801200DB2, FR801205DB2	1
+011950401705	20041230		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20101222	CTSDG-03016-0DM, CTSDG-03019-0DM	CTSDG-03016-0DM, CTSDG-03019-0DM	1
+011960401176	20041230		UtStarcom Inc	0	Estados Unidos	Multiplex de Acesso DSL - DSLAM	E		AN2000B-100	AN2000B-100	1
+011970402461	20041230		Saturno Telecom Ind. de Equip.para Radiocom. EPP	0	Brasil	Transceptor Fixo (Base Rural)	C	20061119	RMS 10 - 170 MHz (base)	RMS 10 - 170 MHz (base)	1
+011980400506	20041230		Motorola Solutions Malaysia Sdn Bhd.	0	Malásia	Transceptor Portátil FM	S	20101209	P23SSF03B2AM (XTN XV-2601)	P23SSF03B2AM (XTN XV-2601)	1
+011990402504	20050525		Sagem SA	0	França	Telefone Móvel Celular	C	20051019	S1160+	S1160+	0
+012000400853	20090407		Technicolor Brasil Midia E Entretenimento Ltda.	0	Brasil	Equipamento Terminal de Usuário de TV por Assinatura	S	20110108	DCI10NET	DCI10NET	1
