@@ -20,7 +20,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 000250500670	20050112		BrasilSat Harald S/A	0	Brasil	Antena Direcional	C	20081111	ADX 77-12, ADX 77-18, ADX 77-24, ADX 77-30, ADX 77-36, ADX 77-45	ADX 77-12, ADX 77-18, ADX 77-24, ADX 77-30, ADX 77-36, ADX 77-45	1
 000260502377	20050113		ADC Telecommunications Inc.	0	Estados Unidos	Modem Digital XDSL	C	20050909	UTU-914, UTU-912, UTU-911	UTU-914, UTU-912, UTU-911	1
 000270500643	20050113		AsGa S/A.	0	Brasil	Terminal de Linha Óptica com Multiplex Integrado	E		MMO 4E1 NG	MMO 4E1 NG	1
-000280502468	20060216		2Wire, Inc.	0	Estados Unidos	Modem Digital XDSL	C	20051125	Home Portal 1000HG, Home Portal 1700HG, Home Portal 1800HG	Home Portal 1800HG, Home Portal 1000HG, Home Portal 1700HG	0
+000280502468	20060216		2Wire, Inc.	0	Estados Unidos	Modem Digital XDSL	C	20051125	Home Portal 1700HG, Home Portal 1800HG, Home Portal 1000HG	Home Portal 1800HG, Home Portal 1000HG, Home Portal 1700HG	0
 000290502403	20201009		Felitron Tecnologia Ltda	0	Brasil	Telefone Dedicado	S	20210919	S 8010, 8010		1
 000300501190	20050114		Powerwave Technologies Inc.	0	Suécia	Repetidor Celular	C	20061028	AR1700 (AR1100/002 R9A)	AR1700 (AR1100/002 R9A)	1
 000310501065	20050114		Mikom GmbH	0	Alemanha	Repetidor Celular	C	20061214	MMR8/19	MMR8/19	0
@@ -45,7 +45,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 000500502510	20050119		Hypercom Corporation	0	Estados Unidos	Multiplexador de Dados	E		IEN 2000	IEN 2000	1
 000510502510	20050119		Hypercom Corporation	0	Estados Unidos	Multiplexador de Dados	E		IEN 2500	IEN 2500	1
 000520500330	20050119	motorola	Motorola Mobility LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061210	HS850	HS850	1
-000530502478	20090129		FreeWave Technologies, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20161203	FGR-115RE, RANGER RS, FGRCP, FGR-HTP-900RE, FGR-115WC, FGR-115RC	FGR09xx, FGR-115RE, FGR-115RC, FGR-115WC, FGR-HTP-900RE, RANGER RS, FGRCP	0
+000530502478	20090129		FreeWave Technologies, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20161203	RANGER RS, FGR-115RE, FGR09xx, FGRCP, FGR-115WC, FGR-115RC	FGR09xx, FGR-115RE, FGR-115RC, FGR-115WC, FGR-HTP-900RE, RANGER RS, FGRCP	0
 000540500657	20050120		Icom Incorporated	0	Japão	Repetidor não TV	C	20061202	IC-FR 3000	IC-FR 3000	0
 000550502232	20050121		Cisco - Linksys, LLC	0	Estados Unidos	Equipamento para Interconexão de Redes	E		PAP2	PAP2	0
 000560500554	20050121		Digitel S/A - Indústria Eletrônica	0	Brasil	Equipamento para Interconexão de Redes	E		MCE1P, MCE1G	MCE1P, MCE1G	1
@@ -70,7 +70,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 000770500256	20171212		Lightera Latam S.A.	0	Brasil	Cabo Telefônico - Uso Interno	S	20171216	CCI	CCI	1
 000780500706	20050128		Celta Indústria e Comércio Ltda.	0	Brasil	Antena Direcional	S	20141129	CE-1419LX-2, CE-1419LX-4, CE-1409X, CE-1419X, CE-1419SX, CE-1419LX	CE-1409X, CE-1419X, CE-1419SX, CE-1419LX, CE-1419LX-2, CE-1419LX-4	1
 000790500691	20050128		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	E		NPS SR 2500A/-48V/1.4.2, NPS SR 2500A/-48V/1.4.3, NPS SR 2500A/-48V/1.4.4, NPS SR 2500A/-48V/2.4.2, NPS SR 250	NPS SR 2500A/-48V/1.4.2, NPS SR 2500A/-48V/1.4.3, NPS SR 2500A/-48V/1.4.4, NPS SR 2500A/-48V/2.4.2, NPS SR 2500A/-48V/2.4.3, NPS SR 2500A/-4	1
-000800500691	20050128		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	E		NPS SR 1330A/+24V/1.4.2, NPS SR 1330A/+24V/1.4.3, NPS SR 1330A/+24V/1.4.4, NPS SR 1330A/+24V/2.4.2, NPS SR 133	NPS SR 1330A/+24V/1.4.2, NPS SR 1330A/+24V/1.4.3, NPS SR 1330A/+24V/1.4.4, NPS SR 1330A/+24V/2.4.2, NPS SR 1330A/+24V/2.4.3, NPS SR 1330A/+2	1
+000800500691	20050128		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	E		NPS SR 110A/+24V/2.4.4, NPS SR 1330A/+24V/1.4.2, NPS SR 1330A/+24V/1.4.3, NPS SR 1330A/+24V/1.4.4, NPS SR 1330	NPS SR 1330A/+24V/1.4.2, NPS SR 1330A/+24V/1.4.3, NPS SR 1330A/+24V/1.4.4, NPS SR 1330A/+24V/2.4.2, NPS SR 1330A/+24V/2.4.3, NPS SR 1330A/+2	1
 000810502420	20050128		Wavecom, Inc.	0	Estados Unidos	Estação Terminal de Acesso	C	20051025	Integra M2106B	Integra M2106B	0
 000820502420	20050128		Wavecom, Inc.	0	Estados Unidos	Estação Terminal de Acesso	C	20051018	M1206B-ON	M1206B-ON	0
 000830502523	20050128		Alcatel Telecom Equipment (Shanghai) Co, Ltd	0	China	Multiplex SDH - Equipamento STM-1	E		1642 Edge Multiplexer	1642 Edge Multiplexer	1
@@ -135,12 +135,12 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 001420502347	20050223		Suzhou Logitech Electronics Co, LTD	0	China	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061105	M-RAB81 (967312-0403 ou 930970-0403)	M-RAB81 (967312-0403 ou 930970-0403)	0
 001430502328	20050223		Logitech Inc.	0	China	Sistema de Telecomando	C	20061214	Y-RQ57 (967407-0403)	Y-RQ57 (967407-0403)	0
 001440502347	20050223		Suzhou Logitech Electronics Co, LTD	0	China	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061118	Y-RM42 (967312-0403)	Y-RM42 (967312-0403)	0
-001450501461	20050223		Emerson Network Power Do Brasil Ltda.	0	Brasil	Sistema de Retificadores	E		SR600A/-48V/2.4.3, SR600A/-48V/2.4.4, SR800A/-48V/2.4.4, SR1200A/-48V/2.4.3, SR800A/-48V/2.4.3, SR1200A/-48V/2	SR600A/-48V/2.4.3, SR800A/-48V/2.4.3, SR1200A/-48V/2.4.3, SR600A/-48V/2.4.4, SR800A/-48V/2.4.4, SR1200A/-48V/2.4.4	1
+001450501461	20050223		Emerson Network Power Do Brasil Ltda.	0	Brasil	Sistema de Retificadores	E		SR1200A/-48V/2.4.3, SR800A/-48V/2.4.3, SR600A/-48V/2.4.3, SR800A/-48V/2.4.4, SR1200A/-48V/2.4.4, SR600A/-48V/2	SR600A/-48V/2.4.3, SR800A/-48V/2.4.3, SR1200A/-48V/2.4.3, SR600A/-48V/2.4.4, SR800A/-48V/2.4.4, SR1200A/-48V/2.4.4	1
 001460501461	20050223		Emerson Network Power Do Brasil Ltda.	0	Brasil	Sistema de Retificadores	E		SR 100A/-48V/1.4.2, SR 100A/-48V/1.4.3, SR 200A/-48V/1.4.3, SR 400A/-48V/1.4.3, SR 600A/-48V/1.4.3, SR 100A/-4	SR 100A/-48V/1.4.2, SR 100A/-48V/1.4.3, SR 200A/-48V/1.4.3, SR 400A/-48V/1.4.3, SR 600A/-48V/1.4.3, SR 100A/-48V/1.4.4, SR 200A/-48V/1.4.4, 	1
 001470502347	20050223		Suzhou Logitech Electronics Co, LTD	0	China	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061116	Y-RN43 (967301-0403)	Y-RN43 (967301-0403)	0
 001480502522	20050223		Logitech Inc.	0	Tailândia	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061214	Y-RP20 (967301-0403)	Y-RP20 (967301-0403)	0
 001490502533	20050223		AFAR Communications Ltda.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20070120	AR 24027	AR 24027	0
-001500500554	20050221		Digitel S/A - Indústria Eletrônica	0	Brasil	Equipamento de Rede de Dados	E		NR-2G 2101/DC, NR-2G 2102/DC, NR-2G 2104/DC, NR-2G 2101, NR-2G 2102, NR-2G 2104	NR-2G 2101, NR-2G 2102, NR-2G 2104, NR-2G 2101/DC, NR-2G 2102/DC, NR-2G 2104/DC	1
+001500500554	20050221		Digitel S/A - Indústria Eletrônica	0	Brasil	Equipamento de Rede de Dados	E		NR-2G 2104, NR-2G 2101/DC, NR-2G 2102/DC, NR-2G 2104/DC, NR-2G 2101, NR-2G 2102	NR-2G 2101, NR-2G 2102, NR-2G 2104, NR-2G 2101/DC, NR-2G 2102/DC, NR-2G 2104/DC	1
 001510500554	20050221		Digitel S/A - Indústria Eletrônica	0	Brasil	Equipamento de Rede de Dados	E		NR-2G 4200, NR-2G 4200/DC	NR-2G 4200, NR-2G 4200/DC	1
 001520500444	20050303		Miteq Inc.	0	Estados Unidos	Conversor de Subida para Estação Terrena	S	20120630	U-9695-2	U-9695-2	0
 001530501705	20070207		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110204	DB872G60A-XY, DB876G60A-XY, DB878G60A-XY, 878G60T2A-XY, 878G60T4A-XY	DB872G60A-XY, DB876G60A-XY, DB878G60A-XY, 878G60T2A-XY, 878G60T4A-XY	1
@@ -203,7 +203,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 002170500485	20050418		Corning Comunicações Ópticas S.A.	0	Brasil	Conector para Cabo Telefônico	E		101-E SG	101-E SG	1
 002180502579	20050314		Conexant Systems Netherlands B.V.	0	Holanda	Transceptor de Radiação Restrita - Híbrido	C	20070301	D1450U	D1450U	0
 002190502527	20050314		Terabeam Wireless Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20070107	MBS58HEXN, MPA58HEXN, MPB58HEXN	MBS58HEXN, MPA58HEXN, MPB58HEXN	0
-002200502527	20050314		Terabeam Wireless Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20070107	MCL58HFP23I, MPA58HFP23I, MPB58HFP23I	MCL58HFP23I, MPA58HFP23I, MPB58HFP23I	0
+002200502527	20050314		Terabeam Wireless Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20070107	MPA58HFP23I, MPB58HFP23I, MCL58HFP23I	MCL58HFP23I, MPA58HFP23I, MPB58HFP23I	0
 002210502288	20050314		Radyne Comstream Inc	0	Estados Unidos	Conversor de Subida para Estação Terrena	S	20060422	SFC 6400 A	SFC 6400 A	0
 002220502288	20050314		Radyne Comstream Inc	0	Estados Unidos	Conversor de Subida para Estação Terrena	C	20090112	SFC 1450 A	SFC 1450 A	0
 002230500800	20050314		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo Telefônico	E		CTP-APL-SN	CTP-APL-SN	1
@@ -245,7 +245,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 002600501931	20050318		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	S	20070216	DWL-AG530	DWL-AG530	0
 002610500502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20080405	V635	V635	1
 002620502560	20101029		Alcatel Shanghai Bell Co., Ltd	0	China	Equipamento para Interconexão de Redes	E		7515 Media Gateway	7515 Media Gateway	1
-002630502430	20050318		Mobile Mark	0	Estados Unidos	Antena Omnidirecional	C	20061007	OD6-2400, OD3-2400	OD3-2400, OD6-2400	0
+002630502430	20050318		Mobile Mark	0	Estados Unidos	Antena Omnidirecional	C	20061007	OD3-2400, OD6-2400	OD3-2400, OD6-2400	0
 002640502490	20050322		Zinwell Corporation	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	C	20070221	VTECH-VD850G	VTECH-VD850G	0
 002650502490	20050322		Zinwell Corporation	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	C	20070221	VTECH - VD870G	VTECH - VD870G	0
 002660500256	20180129		Lightera Latam S.A.	0	Brasil	Cabo de Fibras Ópticas	E		CFOA-SM-ARD-G-144		1
@@ -253,7 +253,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 002680501993	20201106		Apple Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20090228	A1114	A1114	0
 002690501910	20050322		Zyxel Communications Co.	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20070210	B-120	B-120	0
 002700501171	20170906		Shenzhen Huawei Technologies Service Co. Ltd.	0	China	Plataforma Multisserviço	E		U-SYS AMG5000	U-SYS AMG5000	0
-002710502323	20050323		Media5 Corporation	0	Canadá	Equipamento para Interconexão de Redes	E		Mediatrix 1102, Mediatrix 2102	Mediatrix 2102, Mediatrix 1102	0
+002710502323	20050323		Media5 Corporation	0	Canadá	Equipamento para Interconexão de Redes	E		Mediatrix 1102, Mediatrix 2102	Mediatrix 1102, Mediatrix 2102	0
 002720500731	20100305		MCL, Inc	0	Estados Unidos	Amplificador de Potência RF	S	20070218	MT3200-400K	MT3200-400K	0
 002730501869	20060221		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20090317	BCM94318MPAGH	BCM94318MPAGH	0
 002740501003	20050324	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	C	20131207	MG200c	MG200c	1
@@ -282,11 +282,11 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 002970501693	20050401		Pst Eletronica Ltda.	0	Brasil	Dispositivo de Operação Periódica	S	20150317	PX32	PX32	1
 002980502566	20050401	elgin	Darfon Electronic (Suzhou) Co., Ltd.	0	China	Sistema de Telecomando	C	20070216	M310	M310	0
 002990502301	20060801	motorola	Motorola Inc	0	Estados Unidos	Sistema de Acesso sem Fio em Banda Larga - Redes Locais	S	20110316	Canopy 5400SM, Canopy 5401SM, Canopy 5450SM, Canopy 5451SM, Canopy 5460SM	Canopy 5400SM, Canopy 5401SM, Canopy 5450SM, Canopy 5451SM, Canopy 5460SM	1
-003000502301	20060302	motorola	Motorola Inc	0	Estados Unidos	Sistema de Acesso sem Fio em Banda Larga - Redes Locais	S	20110316	Canopy 5400BH20, Canopy 5401BH20, Canopy 5400BH, Canopy 5401BH	Canopy 5400BH, Canopy 5401BH, Canopy 5400BH20, Canopy 5401BH20	1
+003000502301	20060302	motorola	Motorola Inc	0	Estados Unidos	Sistema de Acesso sem Fio em Banda Larga - Redes Locais	S	20110316	Canopy 5400BH, Canopy 5401BH, Canopy 5400BH20, Canopy 5401BH20	Canopy 5400BH, Canopy 5401BH, Canopy 5400BH20, Canopy 5401BH20	1
 003010502301	20090212	motorola	Motorola Inc	0	Estados Unidos	Sistema de Acesso sem Fio em Banda Larga - Redes Locais	S	20110316	Canopy 5400AP, Canopy 5401AP, Canopy 5450AP, Canopy 5451AP, Canopy 5400SMHZ, Canopy 5450SMHZ	Canopy 5400AP, Canopy 5401AP, Canopy 5450AP, Canopy 5451AP, Canopy 5400SMHZ, Canopy 5450SMHZ, Canopy 5400APHZ, Canopy 5450APHZ	1
 003020502599	20050404		Brasilsat Harald S/A	0	Brasil	Antena Direcional	S	20170322	PVS2500-10	PVS2500-10	1
 003030502593	20050404		Telecomunicações IDEAL Ind e Com. de Antenas Ltda.	0	Brasil	Antena Direcional	S	20070321	GI 09 25	GI 09 25	1
-003040500502	20060427	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20070315	E815, E816	E815, E816	1
+003040500502	20060427	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20070315	E816, E815	E815, E816	1
 003050500502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20080330	A840	A840	1
 003060501714	20050404		Opticom Communications do Brasil Ltda.	0	Brasil	Transceptor de Radiação Restrita - Híbrido	S	20070317	AirLAN 812	AirLAN 812	1
 003070502601	20050920		Dataregis S/A	0	Brasil	Estação Terminal de Acesso	S	20070324	WT35	WT35	1
@@ -307,8 +307,8 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 003220501387	20050408		Wi Lan Inc	0	Canadá	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20070109	AWE 120-58 Ultima3	AWE 120-58 Ultima3	0
 003230502303	20050408	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	S	20070329	SCH-N480	SCH-N480	1
 003240500953	20050408	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20060329	SCH-N480	SCH-N480	1
-003250501403	20050411		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20070308	RR6518VDPL3, RR651200DP, RR651704DPL2, RR651806DP3, RR651804DPL3, RR651702DPL3	RR651200DP, RR651204DP, RR651500DP, RR651504DP, RR651500DPL2, RR651504DPL2, RR651700DPL2, RR651702DPL2	1
-003260501403	20050411		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20070308	RR901404DPL3, RR901104DP3, RR901400DP3, RR901400DPL3, RR901404DP3, RR901600DPL3	RR901100DP, RR901104DP, RR901400DP, RR901404DP, RR901404DPL2, RR901600DPL2, RR901602DPL2, RR901604DPL2	1
+003250501403	20050411		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20070308	RR651900DP, RR651800DPL2, RR651500DPL2, RR651700DPL3, RR651500DPL3, RR651804DPL2	RR651200DP, RR651204DP, RR651500DP, RR651504DP, RR651500DPL2, RR651504DPL2, RR651700DPL2, RR651702DPL2	1
+003260501403	20050411		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20070308	RR901100DP, RR901104DP, RR901400DP, RR901404DP, RR901802DPL3, RR9018VDP3	RR901100DP, RR901104DP, RR901400DP, RR901404DP, RR901404DPL2, RR901600DPL2, RR901602DPL2, RR901604DPL2	1
 003270502388	20050411		Beijing Capitel Nokia Telecommunications Ltd	0	China	Telefone Móvel Celular	S	20060406	6681	6681	0
 003280502612	20050411		FlexTelecom Condutores Ltda.	0	Brasil	Cabo Telefônico	E		CTP-APL	CTP-APL	1
 003290502441	20080130		D-Link Corporation	0	China	Transceptor de Radiação Restrita	S	20110317	DWL-2100AP	DWL-2100AP	0
@@ -383,7 +383,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 004030501933	20050505		Radio Frequency Systems	0	França	Antena Direcional	S	20070408	AP923712, AP923715	AP923712, AP923715	0
 004040501705	20060515		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110428	VHLP1-15, VHLP2-15, VHLP2.5-15, VHLP4-15, VHLP6-15	VHLP1-15, VHLP2-15, VHLP2.5-15, VHLP4-15, VHLP6-15	1
 004050501705	20060515		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110428	VHLP1-18, VHLP2-18, VHLP2.5-18, VHLP4-18, VHLP6-18	VHLP1-18, VHLP2-18, VHLP2.5-18, VHLP4-18, VHLP6-18	1
-004060501705	20070123		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110428	VHLP2-23, VHLP2.5-23, VHLP1-23, VHLP4-23, VHLP6-23	VHLP1-23, VHLP2-23, VHLP2.5-23, VHLP4-23, VHLP6-23	1
+004060501705	20070123		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110428	VHLP6-23, VHLP2-23, VHLP4-23, VHLP1-23, VHLP2.5-23	VHLP1-23, VHLP2-23, VHLP2.5-23, VHLP4-23, VHLP6-23	1
 004070500502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20080428	V557p	V557p	1
 004080502634	20050919		Atheros Communications Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20070425	AR5BMB-44	AR5BMB-44	0
 004090501869	20050516		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20081222	BCM94318MPG	BCM94318MPG	0
@@ -392,7 +392,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 004120502618	20071004		TELIT Communications S.p.A.	1	Itália	Estação Terminal de Acesso	S	20090411	Telit Modulo GE863-GPS/QUAD/PY, Telit Modulo GE864-GPS/QUAD/PY, Telit Modulo GC864-GPS/QUAD/PY	Telit Modulo GE863-GPS/QUAD/PY, Telit Modulo GE864-GPS/QUAD/PY, Telit Modulo GC864-GPS/QUAD/PY	0
 004130502387	20050516		Nokia Mobile Phones	0	Alemanha	Telefone Móvel Celular	S	20060408	3230	3230	0
 004140501003	20050516	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Telefone Móvel Celular	S	20080502	MX500	MX500	1
-004150500559	20090415		Rftools Ind. E Com. De Equip. Eletrônicos Ltda.	0	Brasil	Transmissor de Radiodifusão Sonora em FM	S	20130329	TA-500-S, TA-300-S, TA-2000-S, TA-1000-S	TA-2000-S, TA-1000-S, TA-500-S, TA-300-S	1
+004150500559	20090415		Rftools Ind. E Com. De Equip. Eletrônicos Ltda.	0	Brasil	Transmissor de Radiodifusão Sonora em FM	S	20130329	TA-1000-S, TA-500-S, TA-300-S, TA-2000-S	TA-2000-S, TA-1000-S, TA-500-S, TA-300-S	1
 004160502641	20050629		Ziv Communications S.A.U.(Dimat)	0	Espanha	Equipamento de Ondas Portadoras	S	20090329	TAF224, TAF244, TAF222, TAF242	TAF224, TAF244, TAF222, TAF242	0
 004170501064	20050516		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20070304	2299A - WL528	2299A - WL528	0
 004190502007	20050516		Panasonic Communications de Mexico, S.A. de C.V.	0	México	Sistema de Telefone sem Cordão	C	20060509	KX-TG2835LB, KX-TG2836LB	KX-TG2835LB, KX-TG2836LB	1
@@ -417,13 +417,13 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 004410502647	20050520		Nokia Mobile Phone, Inc.	0	México	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20070511	HDW-3	HDW-3	0
 004420502234	20050520		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	S	20110505	DI-524	DI-524	0
 004430502631	20100323		Famar Fueguina S.A.	0	Argentina	Dispositivo de Operação Periódica	S	20110401	T-AM 433,92 MHz - 93.336.541, T-AM 433,92 MHz - 93.300.431, T-AM 433,92 MHz - 93.286.048, T-AM 433,92 MHz - 93	T-AM 433, 92 MHz - 93.336.541, 92 MHz - 93.300.431, 92 MHz - 93.286.048, 92 MHz - 93.383.762, 92 MHz - 93.373.878	0
-004440502546	20060214		Zoom Technologies Inc.	0	Estados Unidos	Modem Digital XDSL	C	20060427	5660, 5651	5651, 5660	0
+004440502546	20060214		Zoom Technologies Inc.	0	Estados Unidos	Modem Digital XDSL	C	20060427	5651, 5660	5651, 5660	0
 004450502639	20050520		Atlinks USA, Inc.	0	Estados Unidos	Sistema de Telefone sem Cordão	C	20060505	26928GE1-A	26928GE1-A	0
 004460502639	20050520		Atlinks USA, Inc.	0	Estados Unidos	Sistema de Telefone sem Cordão	S	20060505	26992GE1-C	26992GE1-C	0
 004470502285	20050520		4RF Comunications Ltd.	0	Nova Zelândia	Transceptor Digital	S	20141106	Aprisa XE 400	Aprisa XE 400	0
 004480502632	20050520		Kenwood Electronics Technologies (S) Pte Ltd.	0	Singapura	Transceptor Analógico Troncalizado - Móvel	C	20060426	TK-885	TK-885	0
 004490502007	20050520		Panasonic Communications de Mexico, S.A. de C.V.	0	México	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20060519	KX-TG2826LB, KX-TG2825LB, KX-TG2815LB	KX-TG2826LB, KX-TG2825LB, KX-TG2815LB	1
-004500501900	20050520		Panasonic Corporation	0	Japão	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20060517	KX-TG5426LB, KX-TG5425LB	KX-TG5426LB, KX-TG5425LB	1
+004500501900	20050520		Panasonic Corporation	0	Japão	Sistema de Telefone sem Cordão - Espalhamento Espectral	C	20060517	KX-TG5425LB, KX-TG5426LB	KX-TG5426LB, KX-TG5425LB	1
 004510502456	20050520		Palm Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20110517	Tungsten E2	Tungsten E2	0
 004520502076	20050520		Stracta Ind. e Com. de Prod. de Telecom. Ltda. EPP	0	Brasil	Identificador de Chamada Telefônica	S	20110516	Box ID	Box ID	1
 004530502232	20100430		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita	S	20110219	WRE54G	WRE54G	0
@@ -561,7 +561,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 005930502303	20050628	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	S	20070627	SCH-A845	SCH-A845	1
 005940500953	20050628	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20060627	SCH-A845	SCH-A845	1
 005950500444	20050630		Miteq Inc.	0	Estados Unidos	Conversor de Subida para Estação Terrena	S	20070329	U-9455-2	U-9455-2	0
-005960501705	20070712		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110622	932LG65T2E-B, 932LG65R2E-B, 936LG65VTE-B, 931LG65VTE-B, 932LG65VTE-B-H, 932LG65VTE-B	931LG65VTE-B, 932LG65R2E-B, 932LG65T2E-B, 932LG65VTE-B, 932LG65VTE-B-H, 936LG65VTE-B	1
+005960501705	20070712		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110622	932LG65VTE-B, 932LG65R2E-B, 932LG65VTE-B-H, 936LG65VTE-B, 932LG65T2E-B, 931LG65VTE-B	931LG65VTE-B, 932LG65R2E-B, 932LG65T2E-B, 932LG65VTE-B, 932LG65VTE-B-H, 936LG65VTE-B	1
 005970501919	20050630		Nokia Mobile Phones, Inc	0	Hungria	Telefone Móvel Celular	S	20080624	6101	6101	0
 005980502232	20050630		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20070530	WET54G	WET54G	0
 005990502232	20050630		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20070530	WET54GS5	WET54GS5	0
@@ -569,14 +569,14 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 006010501547	20050701		Microsoft Mobile Oy	0	Finlândia	Telefone Móvel Celular	S	20070628	N90	N90	0
 006020502142	20050701		3Com Corporation	0	Estados Unidos	Equipamento para Interconexão de Redes	E		NBX 100, NBX V5000	NBX 100, NBX V5000	0
 006030501705	20080507		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110620	UMWD-04517-XD, HBX-4517DS-VTM, HBX-4519DS-VTM	UMWD-04517-XD, HBX-4517DS-VTM, HBX-4519DS-VTM	1
-006040502142	20080310		3Com Corporation	0	Estados Unidos	Equipamento para Interconexão de Redes	E		6040, 6080	6040, 6080	0
+006040502142	20080310		3Com Corporation	0	Estados Unidos	Equipamento para Interconexão de Redes	E		6080, 6040	6040, 6080	0
 006050501130	20050701		Hewlett Packard Company	0	Estados Unidos	Equipamento de Fac-Símile	S	20080609	SDGOB-0505	SDGOB-0505	1
-006060502668	20060605		Radio Frequency Systems	0	França	Antena Direcional	S	20070601	PAL12-W71AD, PAL15-W71AD, SP2-W71AD, SP4-W71AD, SP6-W71BD, PAL8-W71AD	SP2-W71AD, SP4-W71AD, SP6-W71BD, PAL8-W71AD, PAL10-W71AD, PAL12-W71AD, PAL15-W71AD	0
+006060502668	20060605		Radio Frequency Systems	0	França	Antena Direcional	S	20070601	PAL15-W71AD, SP2-W71AD, SP4-W71AD, SP6-W71BD, PAL8-W71AD, PAL10-W71AD	SP2-W71AD, SP4-W71AD, SP6-W71BD, PAL8-W71AD, PAL10-W71AD, PAL12-W71AD, PAL15-W71AD	0
 006080502435	20050704	sony	Sony Mobile Communications AB	0	Suécia	Telefone Móvel Celular	C	20060627	W800i	W800i	1
 006090501705	20050704		Andrew do Brasil Ltda.	0	Brasil	Antena Direcional	S	20110628	VHLP1-38, VHLP2-38	VHLP1-38, VHLP2-38	1
 006100500502	20050829	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20060823	C305	C305	1
 006110502086	20050704		Panasonic Mobile Communic. of the Philippines	0	Filipinas	Telefone Móvel Celular	C	20060628	EB-A210	EB-A210	1
-006120501933	20081121		Radio Frequency Systems	0	França	Antena Direcional	S	20070613	APX13G8-15D6L-(*), APX13GV-15DVB-(*), APX15G0-16D2-(*), APX15G2-16D2-(*), APX15G6-16D2-(*), APX15G6-16D6-(*)	APX13G8-15D6L-(*), APX13GV-15DVB-(*), APX15G0-16D2-(*), APX15G2-16D2-(*), APX15G6-16D2-(*), APX15G6-16D6-(*), APX15GV-15DV-(*), APX15GV-15DV	0
+006120501933	20081121		Radio Frequency Systems	0	França	Antena Direcional	S	20070613	APX15GV-15DVB-(*), APX13GV-15DVB-(*), APX15G0-16D2-(*), APX15G2-16D2-(*), APX15G6-16D2-(*), APX15G6-16D6-(*)	APX13G8-15D6L-(*), APX13GV-15DVB-(*), APX15G0-16D2-(*), APX15G2-16D2-(*), APX15G6-16D2-(*), APX15G6-16D6-(*), APX15GV-15DV-(*), APX15GV-15DV	0
 006130502318	20240603		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Ponto a Ponto	E	20261220	YBM 25430, YBM 17430, YBM 11430, YBM 14430, YBM 20430, YBM 23430		1
 006140501989	20050713		Alvarion Ltd.	0	Israel	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20070627	AP-10D PRO.11, WB-10D PRO.11	AP-10D PRO.11, WB-10D PRO.11	1
 006150502697	20050706		Infratec Infra-Estrutura Técnica de Sistema Ltda.	0	Brasil	Modem Analógico	C	20060617	BILT	BILT	1
@@ -622,7 +622,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 006550501919	20050713		Nokia Mobile Phones, Inc	0	Hungria	Telefone Móvel Celular	S	20060708	6030	6030	0
 006560501919	20050713		Nokia Mobile Phones, Inc	0	Hungria	Telefone Móvel Celular	S	20070708	1110	1110	0
 006570502626	20050714		IBCEL Indústria Brasileira de Condutores Elétricos	0	Brasil	Cabo Coaxial Flexível	S	20160420	IBCEL MULTICOAXIAL 0,3/1,8 x 4C, IBCEL MULTICOAXIAL 0,3/1,8 x 8C, IBCEL MULTICOAXIAL 0,3/1,8 x 12C, IBCEL MULT	IBCEL MULTICOAXIAL 0, 3/1, 8 x 4C, 8 x 8C, 8 x 12C, 8 x 16C, 8 x 21C, 8 x 32C	1
-006580502626	20050713		IBCEL Indústria Brasileira de Condutores Elétricos	0	Brasil	Cabo Coaxial Flexível	S	20160420	IBCEL MULTICOAXIAL 0,4/2,5 x 4C, IBCEL MULTICOAXIAL 0,4/2,5 x 8C, IBCEL MULTICOAXIAL 0,4/2,5 x 12C, IBCEL MULT	IBCEL MULTICOAXIAL 0, 4/2, 5 x 4C, 5 x 8C, 5 x 12C, 5 x 16C, 5 x 21C, 5 x 32C	1
+006580502626	20050713		IBCEL Indústria Brasileira de Condutores Elétricos	0	Brasil	Cabo Coaxial Flexível	S	20160420	IBCEL MULTICOAXIAL 0,4/2,5 x 32C, IBCEL MULTICOAXIAL 0,4/2,5 x 4C, IBCEL MULTICOAXIAL 0,4/2,5 x 16C, IBCEL MUL	IBCEL MULTICOAXIAL 0, 4/2, 5 x 4C, 5 x 8C, 5 x 12C, 5 x 16C, 5 x 21C, 5 x 32C	1
 006600502133	20050714		Pantech Co. Ltd	0	Coreia do Sul	Telefone Móvel Celular	S	20070705	PC-1000L	PC-1000L	1
 006610500643	20090415		AsGa S/A.	0	Brasil	Transceptor Digital	S	20170630	AW-1500-1A	AW-1500-1A	1
 006620502459	20050714		Alpha Networks Inc.	0	Taiwan	Transceptor de Radiação Restrita - Híbrido	C	20061112	CP 7515	CP 7515	0
@@ -641,7 +641,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 006750502717	20050718		Verint Systems Canada Inc.	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	S	20090613	S3100-5x, S3100-RP-5x	S3100-5x, S3100-RP-5x	0
 006760502717	20050718		Verint Systems Canada Inc.	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	S	20090613	S1100W-24VAC-5x, S1100-24VAC-5x, S1100W-12VDC-5x, S1100-12VDC-5x	S1100W-24VAC-5x, S1100-24VAC-5x, S1100W-12VDC-5x, S1100-12VDC-5x	0
 006770502717	20050718		Verint Systems Canada Inc.	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	S	20070613	S3100-24, S3100-RP-24	S3100-24, S3100-RP-24	0
-006780502717	20050718		Verint Systems Canada Inc.	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	S	20070613	S1100-24VAC-24, S1100W-12VDC-24, S1100-12VDC-24, S1100W-24VAC-24	S1100W-24VAC-24, S1100-24VAC-24, S1100W-12VDC-24, S1100-12VDC-24	0
+006780502717	20050718		Verint Systems Canada Inc.	0	Canadá	Transceptor de Radiação Restrita - Modulação Digital	S	20070613	S1100W-24VAC-24, S1100-24VAC-24, S1100W-12VDC-24, S1100-12VDC-24	S1100W-24VAC-24, S1100-24VAC-24, S1100W-12VDC-24, S1100-12VDC-24	0
 006790501064	20080115		3Com Corporation	0	Estados Unidos	Transceptor de Radiação Restrita	S	20090623	WL-555	WL-555	0
 006800502358	20050805		The Leadership Group	0	China	Equipamento de Radiocomunicação de Radiação Restrita	C	20060903	Pack 3 em 1 RF	Pack 3 em 1 RF	1
 006810500999	20050719		Paradox Security Systems	0	Canadá	Alarme para Linha Telefônica	C	20060714	DGP-NE96	DGP-NE96	0
@@ -653,11 +653,11 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 006870502703	20261204		Rosenberger Domex Telecomunicações Ltda.	0	Brasil	Conector de Fibra Óptica	E	20290609	SC-APC	SC-APC	1
 006880502703	20260707		Rosenberger Domex Telecomunicações Ltda.	0	Brasil	Conector de Fibra Óptica	E	20290209	SC-PC	SC-PC	1
 006890502703	20261204		Rosenberger Domex Telecomunicações Ltda.	0	Brasil	Conector de Fibra Óptica	E	20290609	FC-PC	FC-PC	1
-006900502703	20260707		Rosenberger Domex Telecomunicações Ltda.	0	Brasil	Conector de Fibra Óptica	E	20290209	LC-PC, LC-PC-SM, LC-PC-MM, LC-UPC-SM, LC-UPC-MM	LC-PC	1
+006900502703	20260707		Rosenberger Domex Telecomunicações Ltda.	0	Brasil	Conector de Fibra Óptica	E	20290209	LC-UPC-SM, LC-PC-SM, LC-PC-MM, LC-UPC-MM, LC-PC	LC-PC	1
 006910501636	20060103	motorola	Motorola Inc	0	Estados Unidos	Transceptor para Estação Rádio Base	C	20070616	SC480	SC480	1
 006920501149	20050718		Tekmar Sistemi S. R. L.	0	Itália	Repetidor não TV	C	20070706	TFAM80/19-14	TFAM80/19-14	0
 006930501934	20050718		Panasonic System Networks Malaysia Sdn. Bhd.	0	Malásia	Sistema de Telefone sem Cordão	C	20060713	KX-TC2105LB	KX-TC2105LB	1
-006940501933	20090209		Radio Frequency Systems	0	França	Antena Direcional	S	20110711	AP909011-(X)T0, AP909014-(X)T0, AP909016-(X)T0	AP909011-(X)T0, AP909014-(X)T0, AP909016-(X)T0	0
+006940501933	20090209		Radio Frequency Systems	0	França	Antena Direcional	S	20110711	AP909014-(X)T0, AP909016-(X)T0, AP909011-(X)T0	AP909011-(X)T0, AP909014-(X)T0, AP909016-(X)T0	0
 006950502549	20050718		Nera Telecommunications Ltd	0	Singapura	Transceptor Digital	S	20070701	CompactLink 7,5GHz	CompactLink 7, 5GHz	0
 006960500485	20050718		Corning Comunicações Ópticas S.A.	0	Brasil	Módulo Protetor	E		MP R-S BP	MP R-S BP	1
 006970502286	20050719		Enterasys Networks, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061130	RBTBG-AW	RBTBG-AW	0
@@ -667,7 +667,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 007010500069	20050719		Fuji Xerox Co. Ltd.	0	Japão	Equipamento de Radiocomunicação de Radiação Restrita	C	20061216	HFD1	HFD1	0
 007020500069	20050719		Fuji Xerox Co. Ltd.	0	Japão	Equipamento de Radiocomunicação de Radiação Restrita	C	20061216	HFD2	HFD2	0
 007030502386	20080509	tcl-semp	Arcadyan Technology Corporation	0	Taiwan	Transceptor de Radiação Restrita	S	20090518	WN4401C1-ZZ	WN4401C1-ZZ	0
-007040501334	20050719		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Móvel FM	S	20070704	VX-4207-7-45, VX-4107-7-45	VX-4207-7-45, VX-4107-7-45	0
+007040501334	20050719		Vertex Standard USA, Inc.	0	Estados Unidos	Transceptor Móvel FM	S	20070704	VX-4107-7-45, VX-4207-7-45	VX-4207-7-45, VX-4107-7-45	0
 007050501334	20050719		Vertex Standard USA, Inc.	0	Estados Unidos	Repetidor não TV	S	20070704	VXR-7000U	VXR-7000U	0
 007060501399	20050719		CDCOM Teleprodutos e Informática Ltda.	0	Brasil	Módulo Protetor	E		MP-N(S)	MP-N(S)	1
 007070502435	20070613		Sony Mobile Communications AB	0	Suécia	Estação Terminal de Acesso	S	20080119	GM 47	GM 47	0
@@ -690,7 +690,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 007240502644	20070620		EADS Telecom España S.A.U.	0	Espanha	Transceptor Troncalizado - Móvel	C	20060505	BER-B	BER-B	0
 007250500502	20050729	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Transceptor Troncalizado - Portátil	C	20070715	i275	i275	1
 007260502413	20090407		Orbitel Telecomunicações e Informática Ltda.	0	Brasil	Transceptor de Radiação Restrita	S	20101221	OBT-2411, OBT-2454, OBT-2411 CPE	OBT-2411, OBT-2454, OBT-2411 CPE	1
-007270502508	20080625		Telecrane Lee Hi-Tech Ent. Co. Ltd.	0	Taiwan	Dispositivo de Operação Periódica	S	20110428	F24-6D, F24-10D	F24-10D, F24-6D	0
+007270502508	20080625		Telecrane Lee Hi-Tech Ent. Co. Ltd.	0	Taiwan	Dispositivo de Operação Periódica	S	20110428	F24-10D, F24-6D	F24-10D, F24-6D	0
 007280502508	20050729		Telecrane Lee Hi-Tech Ent. Co. Ltd.	0	Taiwan	Dispositivo de Operação Periódica	S	20110508	F21-E1B	F21-E1B	0
 007290502508	20050729		Telecrane Lee Hi-Tech Ent. Co. Ltd.	0	Taiwan	Dispositivo de Operação Periódica	S	20110508	F21-2D	F21-2D	0
 007300502508	20050729		Telecrane Lee Hi-Tech Ent. Co. Ltd.	0	Taiwan	Dispositivo de Operação Periódica	S	20110508	F21-4D	F21-4D	0
@@ -703,7 +703,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 007370502722	20050805		Delta Electronics Industrial (Dongguan) Co., Inc.	0	Taiwan	Equipamento de Rede de Dados	E		Power Connect 3424, Power Connect 3448	Power Connect 3424, Power Connect 3448	0
 007380500856	20050805		Jotron Electronics A/S	0	Noruega	Transceptor Portátil FM	C	20050919	TRON TR 20 GMDSS	TRON TR 20 GMDSS	0
 007390502731	20061017		Nokia Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		EM3100/5i, EM3100/10i, EM3100/IP45	EM3100/5i, EM3100/10i, EM3100/IP45	0
-007400501936	20090723		Advantech Wireless Technologies	0	Canadá	Transceptor para Estação Terrena (não SMM)	S	20150422	SSPBM-K80-BRE, SSPBM-K200-BRE, SSPBM-K125-BRE, SSPBM-K100-BRE	SSPBM-K125-BRE, SSPBM-K100-BRE, SSPBM-K80-BRE, SSPBM-K200-BRE	0
+007400501936	20090723		Advantech Wireless Technologies	0	Canadá	Transceptor para Estação Terrena (não SMM)	S	20150422	SSPBM-K125-BRE, SSPBM-K100-BRE, SSPBM-K80-BRE, SSPBM-K200-BRE	SSPBM-K125-BRE, SSPBM-K100-BRE, SSPBM-K80-BRE, SSPBM-K200-BRE	0
 007410501276	20050805		Kyocera Wireless Corp.	0	Estados Unidos	Telefone Móvel Celular	C	20060717	Topaz KX7	Topaz KX7	1
 007420501276	20050805		Kyocera Wireless Corp.	0	Estados Unidos	Telefone Móvel Celular	C	20060728	Milan KX9C	Milan KX9C	1
 007430501276	20050805		Kyocera Wireless Corp.	0	Estados Unidos	Telefone Móvel Celular	C	20060715	Slider Remix KX5	Slider Remix KX5	1
@@ -717,7 +717,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 007510502722	20050805		Delta Electronics Industrial (Dongguan) Co., Inc.	0	Taiwan	Equipamento de Rede de Dados	E		Power Connect 2216	Power Connect 2216	0
 007520502722	20050805		Delta Electronics Industrial (Dongguan) Co., Inc.	0	Taiwan	Equipamento de Rede de Dados	E		Power Connect 5324	Power Connect 5324	0
 007530502722	20050805		Delta Electronics Industrial (Dongguan) Co., Inc.	0	Taiwan	Equipamento de Rede de Dados	E		Power Connect 2324, Power Connect 2224	Power Connect 2324, Power Connect 2224	0
-007540502720	20050805		Danfoss Power Solutions Telecontrol, S.L.U.	0	Espanha	Equipamento de Radiocomunicação de Radiação Restrita	S	20070704	TM 60/4, TM 60/5, TM 60/6, TM 60/7, TM 60/8, TM 60/1	TM 60/1, TM 60/2, TM 60/3, TM 60/4, TM 60/5, TM 60/6, TM 60/7, TM 60/8	0
+007540502720	20050805		Danfoss Power Solutions Telecontrol, S.L.U.	0	Espanha	Equipamento de Radiocomunicação de Radiação Restrita	S	20070704	TM 60/7, TM 60/8, TM 60/1, TM 60/2, TM 60/3, TM 60/4	TM 60/1, TM 60/2, TM 60/3, TM 60/4, TM 60/5, TM 60/6, TM 60/7, TM 60/8	0
 007550502620	20090121		Alcatel CIT	0	França	Transceptor Digital	S	20090704	9418AWY/340	9418AWY/340	1
 007560502729	20151027		ST Engineering Telematics Wireless Ltd.	0	Israel	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20170713	SubReader Dialog 3G	SubReader Dialog 3G	0
 007570502729	20050805		ST Engineering Telematics Wireless Ltd.	0	Israel	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20170713	Dialog 3G Meter, Dialog 3G Universal	Dialog 3G Meter, Dialog 3G Universal	0
@@ -754,7 +754,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 007890502301	20150202		Motorola Inc	0	Estados Unidos	Transceptor Portátil FM	S	20170727	CU1462BKV4AA (VLR 150), VLR 150	CU1462BKV4AA (VLR 150), VLR 150	1
 007910500324	20200901		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial Flexível	S	20210801	RGC-8		1
 007920500324	20100730		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial Flexível	S	20080801	RF 75 0,8/4,8 DT	RF 75 0, 8/4, 8 DT	1
-007930500324	20200728		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial Flexível	S	20210801	RG-59, RG-59 EVO		1
+007930500324	20200728		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial Flexível	S	20210801	RG-59 EVO, RG-59		1
 007940500324	20200901		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial Flexível	S	20210801	RG-213		1
 007950501714	20050812		Opticom Communications do Brasil Ltda.	0	Brasil	Estação Terminal de Acesso	C	20060621	AirMODEM M80, AirMODEM 410	AirMODEM M80, AirMODEM 410	1
 007970502744	20050812		Connect House Comércio, Indústria e Serviços Ltda.	0	Brasil	Conector de Fibra Óptica	E		SC-APC	SC-APC	1
@@ -813,7 +813,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 008520500563	20050823		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	S	20070818	2255	2255	1
 008530500468	20050819		Evadin Industria Amazonia S.A.	0	Brasil	Telefone Móvel Celular	C	20060817	17G	17G	1
 008540502764	20050822		Le Son Laboratório de Engenharia Sônica Ltda	0	Brasil	Microfone sem Fio	S	20070804	LS-102 HT	LS-102 HT	1
-008550502119	20051213		BIOTRONIK SE & Co. KG	0	Alemanha	Sistema de Comunicação de Implantes Médicos (MICS)	C	20071125	LUMOS VR-T, LUMOS DR-T	LUMOS VR-T, LUMOS DR-T	1
+008550502119	20051213		BIOTRONIK SE & Co. KG	0	Alemanha	Sistema de Comunicação de Implantes Médicos (MICS)	C	20071125	LUMOS DR-T, LUMOS VR-T	LUMOS VR-T, LUMOS DR-T	1
 008560502520	20200511		Cooperativa De Producao Dos Metalurgicos De Salto - Coopersalto	0	Brasil	Cabo Telefônico - Uso Interno	S	20230418	CCI		1
 008570501802	20050822		Hon Hai Precision Ind. Co., Ltd.	0	Taiwan	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20070810	J07H081	J07H081	0
 008580502782	20050822		Novadata Sistemas e Computadores S/A	0	Brasil	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20060625	Pro/Wireless 2100 LAN 3B MiniPCI Adapter	Pro/Wireless 2100 LAN 3B MiniPCI Adapter	1
@@ -845,7 +845,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 008850501702	20050829		Comtech EF Data	0	Estados Unidos	Modem para Estação Terrena	S	20110819	CDM 570L	CDM 570L	0
 008860502634	20050829		Atheros Communications Inc	0	Estados Unidos	Transceptor de Radiação Restrita - Modulação Digital	S	20070817	AR5BMB6	AR5BMB6	0
 008880502772	20050830	dell	Dell Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		Power Connect 2608	Power Connect 2608	1
-008890502772	20051011	dell	Dell Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		Power Connect 2016, Power Connect 2024	Power Connect 2016, Power Connect 2024	1
+008890502772	20051011	dell	Dell Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		Power Connect 2024, Power Connect 2016	Power Connect 2016, Power Connect 2024	1
 008900502772	20050830	dell	Dell Inc.	0	Estados Unidos	Equipamento de Rede de Dados	S	20130304	Power Connect 2624, Power Connect 2616	Power Connect 2624, Power Connect 2616	1
 008910502772	20050830	dell	Dell Inc.	0	Estados Unidos	Equipamento de Rede de Dados	S	20130804	Power Connect 3324	Power Connect 3324	1
 008920502772	20050830	dell	Dell Inc.	0	Estados Unidos	Equipamento de Rede de Dados	S	20140106	Power Connect 3348	Power Connect 3348	1
@@ -885,13 +885,13 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 009260501105	20050905		Nortel Networks Ltd.	0	Canadá	Plataforma Multisserviço	E		USP	USP	1
 009270500871	20050905		Hughes Network Systems	0	Estados Unidos	Transmissor para Estação Terrena	S	20130304	1035818-0002 (Osiris 2W)	1035818-0002 (Osiris 2W)	0
 009280500871	20050905		Hughes Network Systems	0	Estados Unidos	Transmissor para Estação Terrena	S	20130304	1035008-0002 (Osiris 1W)	1035008-0002 (Osiris 1W)	0
-009290501256	20080415		CommScope, Inc.	0	Estados Unidos	Cabo Coaxial	E		P3 500 JCA, P3 500 JCA M, P3 750 JCA, P3 750 JCA M, P3 500 JCA-T, P3 500 JCA-T M	P3 500 JCA, P3 500 JCA M, P3 750 JCA, P3 750 JCA M, P3 500 JCA-T, P3 500 JCA-T M, P3 750 JCA-T, P3 750 JCA-T M	1
+009290501256	20080415		CommScope, Inc.	0	Estados Unidos	Cabo Coaxial	E		P3 625 JCA, P3 625 JCA M, P3 625 JCA-T, P3 625 JCA-T M, P3 500 JCA, P3 500 JCA M	P3 500 JCA, P3 500 JCA M, P3 750 JCA, P3 750 JCA M, P3 500 JCA-T, P3 500 JCA-T M, P3 750 JCA-T, P3 750 JCA-T M	1
 009300501086	20050905		Cisco Systems, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		Cisco VG200 series	Cisco VG200 series	0
 009310502279	20050905		Lite-On Technology Corp	0	Taiwan	Transceptor de Radiação Restrita - Modulação Digital	S	20070831	WN5401A	WN5401A	0
 009320502520	20200916		Cooperativa De Producao Dos Metalurgicos De Salto - Coopersalto	0	Brasil	Cabo Telefônico - Uso Interno	S	20210812	CTI-PE, CI		1
 009330501629	20170713		Avaya ECS Ltd.	0	Reino Unido	Equipamento para Interconexão de Redes	E		IP 406V2 Office		0
 009340500912	20050913		Plp-Produtos Para Linhas Preformados Ltda	0	Brasil	Cabo para Transmissão de Dados	S	20080318	K-UTP4P6	K-UTP4P6	1
-009350500912	20051027		Plp-Produtos Para Linhas Preformados Ltda	0	Brasil	Cabo para Transmissão de Dados	S	20070531	K-UTP4P5ECM, K-UTP4P6, KX-UTP4P5E	KX-UTP4P5E, K-UTP4P5ECM, K-UTP4P6	1
+009350500912	20051027		Plp-Produtos Para Linhas Preformados Ltda	0	Brasil	Cabo para Transmissão de Dados	S	20070531	K-UTP4P6, KX-UTP4P5E, K-UTP4P5ECM	KX-UTP4P5E, K-UTP4P5ECM, K-UTP4P6	1
 009370500330	20050913	motorola	Motorola Mobility LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20070810	HT820	HT820	1
 009380502387	20050913		Nokia Mobile Phones	0	Alemanha	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20070804	616	616	0
 009390500563	20070817		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	C	20070905	6060	6060	1
@@ -934,7 +934,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 009770500324	20200922		Rfs Brasil Telecomunicacoes Ltda.	0	Brasil	Cabo Coaxial Flexível	S	20210902	RF 75 0,4/2,5, RFE 75 0,4/2,5 DT, 8 x RF 75 0,4/2,5, 16 x RF 75 0,4/2,5, 21 x RF 75 0,4/2,5, 4 x RF 75 0,4/2,5	RF 75 0, 4/2, 5, RFE 75 0, 5 DT, 8 x RF 75 0, 16 x RF 75 0, 21 x RF 75 0	1
 009780500804	20090408		Brascopper CBC Brasileira de Condutores Ltda.	0	Brasil	Fio Telefônico Externo	S	20140913	FE-AA-80-PEAD	FE-AA-80-PEAD	1
 009790501869	20070518		Broadcom Corporation	1	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20090905	BCM94311MCG	BCM94311MCG	0
-009810501699	20140901		Motorola Solutions, Inc.	0	Estados Unidos	Transceptor Troncalizado - Móvel	S	20170801	XTL2500 800 MHz (M21URM9PW1AN), XTL2200 800 MHz (M21URM9PW1ANI), XTL1500 800 MHz (M28URS9PW1AN), XTL5000 800 M	XTL5000 800 MHz (M20URS9PW1AN), XTL1500 800 MHz (M28URS9PW1AN), XTL2500 800 MHz (M21URM9PW1AN), XTL2200 800 MHz (M21URM9PW1ANI)	1
+009810501699	20140901		Motorola Solutions, Inc.	0	Estados Unidos	Transceptor Troncalizado - Móvel	S	20170801	XTL1500 800 MHz (M28URS9PW1AN), XTL2200 800 MHz (M21URM9PW1ANI), XTL5000 800 MHz (M20URS9PW1AN), XTL2500 800 M	XTL5000 800 MHz (M20URS9PW1AN), XTL1500 800 MHz (M28URS9PW1AN), XTL2500 800 MHz (M21URM9PW1AN), XTL2200 800 MHz (M21URM9PW1ANI)	1
 009820501381	20050921		Gilat Satellite Networks Ltd.	0	Israel	Modulador Digital	S	20130914	ASM 988A	ASM 988A	0
 009830500804	20080708		Brascopper CBC Brasileira de Condutores Ltda.	0	Brasil	Fio Telefônico DG	E		FDG	FDG	1
 009840502826	20051013		The Timken Company	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	C	20061215	StatusCheck SCVT599002, StatusCheck SCVT599003, StatusCheck SCVT599004, StatusCheck SCVT599005	StatusCheck SCVT599002, StatusCheck SCVT599003, StatusCheck SCVT599004, StatusCheck SCVT599005	0
@@ -951,7 +951,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 009950502835	20050926		Rim Research In Motion Limited	0	Canadá	Telefone Móvel Celular	S	20070916	BlackBerry 7100g	BlackBerry 7100g	0
 009960502722	20051006		Delta Electronics Industrial (Dongguan) Co., Inc.	0	Taiwan	Equipamento de Rede de Dados	E		Power Connect 6024, Power Connect 6024F	Power Connect 6024, Power Connect 6024F	0
 009970500540	20050926		Qualcomm Inc.	0	Estados Unidos	Estação Terminal de Acesso	S	20070609	GCK 1410	GCK 1410	0
-009980502828	20050926		Teledyne Paradise Datacom LLC	0	Estados Unidos	Amplificador de Potência RF	S	20070909	HPAC2050AREXXXX, HPAC2200AREXXXX, HPAC2100AREXXXX, HPAC2140AREXXXX, HPAC2300AREXXXX, HPAC2250AREXXXX	HPAC2050AREXXXX, HPAC2100AREXXXX, HPAC2140AREXXXX, HPAC2200AREXXXX, HPAC2250AREXXXX, HPAC2300AREXXXX	0
+009980502828	20050926		Teledyne Paradise Datacom LLC	0	Estados Unidos	Amplificador de Potência RF	S	20070909	HPAC2300AREXXXX, HPAC2100AREXXXX, HPAC2200AREXXXX, HPAC2140AREXXXX, HPAC2250AREXXXX, HPAC2050AREXXXX	HPAC2050AREXXXX, HPAC2100AREXXXX, HPAC2140AREXXXX, HPAC2200AREXXXX, HPAC2250AREXXXX, HPAC2300AREXXXX	0
 010000502286	20050926		Enterasys Networks, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20070830	RBTBH-R2W	RBTBH-R2W	0
 010010502144	20190913		Tel Telecomunicacoes E Eletronica Ltda	0	Brasil	Telefone de Assinante	S	20200815	MUTG ID		1
 010020500468	20050926		Evadin Industria Amazonia S.A.	0	Brasil	Telefone Móvel Celular	S	20070913	AIKO 21C	AIKO 21C	1
@@ -973,7 +973,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 010200500228	20060215		BenQ Eletroeletrônica Ltda.	0	Brasil	Telefone Móvel Celular	C	20060926	C72	C72	1
 010210501152	20050929		Teltronic S/A Sociedad Unipersonal	0	Espanha	Transceptor Móvel FM	S	20150804	M-4000V F1, M-4000V F400	M-4000V F1, M-4000V F400	1
 010220501152	20050929		Teltronic S/A Sociedad Unipersonal	0	Espanha	Transceptor Analógico Troncalizado - Móvel	S	20150222	M-4000U F1, M-4000U F400	M-4000U F1, M-4000U F400	1
-010240502317	20050929		SagemCom SAS	0	França	Transceptor Digital	S	20070927	UFH15-A420-02-00, UFB15-A420-01-00, UFH15-A420-01-00, UFB15-A420-02-00	UFB15-A420-01-00, UFH15-A420-01-00, UFB15-A420-02-00, UFH15-A420-02-00	1
+010240502317	20050929		SagemCom SAS	0	França	Transceptor Digital	S	20070927	UFB15-A420-02-00, UFH15-A420-02-00, UFB15-A420-01-00, UFH15-A420-01-00	UFB15-A420-01-00, UFH15-A420-01-00, UFB15-A420-02-00, UFH15-A420-02-00	1
 010250502635	20100920		Universal Global Scientific Industrial Co. Ltd	0	Taiwan	Transceptor de Radiação Restrita	S	20120805	WSAP-5100, WSAP-5110	WSAP-5100, WSAP-5110	0
 010260502133	20050929		Pantech Co. Ltd	0	Coreia do Sul	Telefone Móvel Celular	C	20060927	PG-3200	PG-3200	1
 010270502133	20050929		Pantech Co. Ltd	0	Coreia do Sul	Telefone Móvel Celular	S	20070908	PC-7100	PC-7100	1
@@ -987,7 +987,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 010350501705	20051010		Andrew do Brasil Ltda.	0	Brasil	Cabo Coaxial	E		FSJ2-50, FSJ4-50B, FSJ1-50A	FSJ1-50A, FSJ2-50, FSJ4-50B	1
 010360501705	20070321		Andrew do Brasil Ltda.	0	Brasil	Cabo Coaxial	E		VXL5-50, VXL6-50, VXL7-50, AVA7-50, LDF7-50A, AL7-50	VXL5-50, VXL6-50, VXL7-50, AVA7-50, LDF7-50A, AL7-50	1
 010370501705	20061213		Andrew do Brasil Ltda.	0	Brasil	Cabo Coaxial	E		LDF5-50A, AVA5-50, LDF6-50, AL5-50	LDF5-50A, AVA5-50, LDF6-50, AL5-50	1
-010380501705	20051010		Andrew do Brasil Ltda.	0	Brasil	Cabo Coaxial	E		LDF1-50, LDF4-50A, LDF4.5-50, LDF2-50	LDF1-50, LDF2-50, LDF4-50A, LDF4.5-50	1
+010380501705	20051010		Andrew do Brasil Ltda.	0	Brasil	Cabo Coaxial	E		LDF1-50, LDF4-50A, LDF2-50, LDF4.5-50	LDF1-50, LDF2-50, LDF4-50A, LDF4.5-50	1
 010390501322	20051010		Seabridge Ltd.	0	Israel	Equipamento de Rede de Dados	E		SURPASS hiD 6650	SURPASS hiD 6650	0
 010400501322	20051010		Seabridge Ltd.	0	Israel	Equipamento de Rede de Dados	E		SURPASS hiD 6670	SURPASS hiD 6670	0
 010410502773	20051010		Dongguan City Meisiqi Plastic & Electronic CO. LTD	0	China	Identificador de Chamada Telefônica	S	20070811	TI 771	TI 771	0
@@ -1007,7 +1007,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 010550501293	20051010		Kathrein Mobilcom Brasil Ltda	0	Brasil	Repetidor Celular	S	20070824	880 787, 880 788	880 787, 880 788	1
 010560501293	20051010		Kathrein Mobilcom Brasil Ltda	0	Brasil	Repetidor Celular	S	20070920	880 783, 880 784	880 783, 880 784	1
 010570502851	20060125		Colubris Networks Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20110926	MSC-3300, MAP-330	MSC-3300, MAP-330	0
-010580502851	20060125		Colubris Networks Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20110926	MGW-1250, MAP-320R, MAP-320, MSC-3200, MSC-3200R	MSC-3200, MSC-3200R, MAP-320, MAP-320R, MGW-1250	0
+010580502851	20060125		Colubris Networks Inc.	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20110926	MSC-3200R, MGW-1250, MAP-320R, MSC-3200, MAP-320	MSC-3200, MSC-3200R, MAP-320, MAP-320R, MGW-1250	0
 010590502855	20051010		Giant International Ltd	0	Estados Unidos	Equipamento de Radiocomunicação de Uso Geral	S	20110926	T5025	T5025	0
 010600502855	20051010		Giant International Ltd	0	Estados Unidos	Equipamento de Radiocomunicação de Uso Geral	S	20070926	FV225	FV225	0
 010610502232	20051010		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20070920	WRT54GC	WRT54GC	0
@@ -1061,7 +1061,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 011090502112	20051017		Vertex Standard LMR, Inc.	0	Japão	Transceptor Móvel FM	S	20070704	VX-4207-7-45, VX-4107-7-45	VX-4207-7-45, VX-4107-7-45	0
 011100502435	20051017	sony	Sony Mobile Communications AB	0	Suécia	Telefone Móvel Celular	S	20071005	W600i	W600i	1
 011110502574	20051017		Beaucom Co., Ltd.	0	Coreia do Sul	Telefone Móvel Celular	C	20060914	T507F	T507F	1
-011120502318	20090220		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20141114	PB 5357, PB 1257, PB 1857, PB 2257, PB 2657	PB 5357, PB 1257, PB 1857, PB 2257, PB 2657	1
+011120502318	20090220		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Direcional	S	20141114	PB 1257, PB 2257, PB 1857, PB 2657, PB 5357	PB 5357, PB 1257, PB 1857, PB 2257, PB 2657	1
 011130502599	20171019		Brasilsat Harald S/A	0	Brasil	Antena para Estação Terrena	S	20191003	SGB107-60	SGB107-60	1
 011140502599	20100209		Brasilsat Harald S/A	0	Brasil	Antena Ponto a Ponto	S	20151214	AES144-06, AES144-12	AES144-06, AES144-12	1
 011150502796	20090407		Amphenol do Brasil Ltda.	0	Brasil	Antena Direcional	S	20091006	BXA-185063/8CF *, BXA-185063/8CF *2°, BXA-185063/8CF *4°, BXA-185063/8CF *6°, BXA-185063/12CF *, BXA-185063/12	BXA-185063/8CF *, BXA-185063/8CF *2°, BXA-185063/8CF *4°, BXA-185063/8CF *6°, BXA-185063/12CF *, BXA-185063/12CF *2°	1
@@ -1085,7 +1085,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 011340502112	20051025		Vertex Standard LMR, Inc.	0	Japão	Transceptor Portátil FM	S	20070802	VX-427-4-5, VX-417-4-5	VX-427-4-5, VX-417-4-5	0
 011350502807	20051025		3Com do Brasil Serviços Ltda.	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	S	20070816	EXP9300	EXP9300	1
 011360502335	20051025		Vertex Standard Co., Inc.	0	Japão	Repetidor não TV	S	20070114	VXR-7000V	VXR-7000V	0
-011390502852	20060731		Gertec Brasil Ltda	0	Brasil	Estação Terminal de Acesso	C	20060921	GSM/GPRS USB, GSM/GPRS SERIAL RJ-45, GSM/GPRS SERIAL	GSM/GPRS USB, GSM/GPRS SERIAL RJ-45, GSM/GPRS SERIAL	1
+011390502852	20060731		Gertec Brasil Ltda	0	Brasil	Estação Terminal de Acesso	C	20060921	GSM/GPRS USB, GSM/GPRS SERIAL, GSM/GPRS SERIAL RJ-45	GSM/GPRS USB, GSM/GPRS SERIAL RJ-45, GSM/GPRS SERIAL	1
 011400502857	20051025		EMS Technologies, Inc.	0	Estados Unidos	Repetidor Celular	C	20070928	Ekomini-8-CAE-N	Ekomini-8-CAE-N	0
 011410502085	20051025		Ingenico do Brasil Ltda	0	Brasil	Estação Terminal de Acesso	C	20061005	I7910	I7910	1
 011420502085	20051025		Ingenico do Brasil Ltda	0	Brasil	Modem Analógico	C	20060411	I7770	I7770	1
@@ -1109,7 +1109,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 011600502632	20051026		Kenwood Electronics Technologies (S) Pte Ltd.	0	Singapura	Transceptor Móvel FM	S	20091004	TK-7160H, TK-7160	TK-7160H, TK-7160	0
 011610502441	20090415		D-Link Corporation	0	China	Transceptor de Radiação Restrita	S	20091010	DWL-G520	DWL-G520	0
 011620501668	20051229		Digitron da Amazônia Indústria e Comércio Ltda.	0	Brasil	Modem Analógico	C	20061014	HPI56M3	HPI56M3	1
-011630501702	20060317		Comtech EF Data	0	Estados Unidos	Amplificador de Potência RF	S	20071004	KPA080, KPA040	KPA080, KPA040	0
+011630501702	20060317		Comtech EF Data	0	Estados Unidos	Amplificador de Potência RF	S	20071004	KPA040, KPA080	KPA080, KPA040	0
 011640502731	20051026		Nokia Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		IP40	IP40	0
 011650502112	20051026		Vertex Standard LMR, Inc.	0	Japão	Transceptor Móvel FM	C	20060413	VX-4204-0-50	VX-4204-0-50	0
 011660502846	20051026		Argo Navigation Inc.	0	Estados Unidos	Estação Terminal de Acesso	C	20060914	FMS-C	FMS-C	0
@@ -1160,7 +1160,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 012110501403	20051104		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071020	RR651704DC3, RR651706DC3, RR6517VDC2, RR6517VDC3, RR651800DC, RR651802DC	RR651500DC, RR651504DC, RR651500DC2, RR651504DC2, RR651500DC3, RR651504DC3, RR651700DC2, RR651702DC2	1
 012120501403	20051104		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071017	FV901600DC, FV901602DC, FV901600DC3, FV901602DC3	FV901600DC, FV901602DC, FV901600DC3, FV901602DC3	1
 012130501403	20051104		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071017	RV332000DCL4, RV332002DCL4, RV332000DCL3, RV332002DCL3	RV332000DCL4, RV332002DCL4, RV332000DCL3, RV332002DCL3	1
-012140501403	20051104		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071018	RS65-12-00*BL2, RS65-12-05*BL2, RS65-12-10*BL2, RS65-13-00*B2, RS65-13-05*B2, RS65-13-10*B2	RS65-11-00*B2, RS65-11-05*B2, RS65-11-10*B2, RS65-12-00*BL2, RS65-12-05*BL2, RS65-12-10*BL2, RS65-13-00*B2, RS65-13-05*B2	1
+012140501403	20051104		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071018	RS65-13-00*B2, RS65-13-05*B2, RS65-13-10*B2, RS65-11-00*B2, RS65-11-05*B2, RS65-11-10*B2	RS65-11-00*B2, RS65-11-05*B2, RS65-11-10*B2, RS65-12-00*BL2, RS65-12-05*BL2, RS65-12-10*BL2, RS65-13-00*B2, RS65-13-05*B2	1
 012150502613	20051104		Comtrend Corporation	0	Taiwan	Modem Digital XDSL	S	20081026	CT 5071	CT 5071	0
 012160501597	20170906		Huawei Technologies Co. Ltd.	0	China	Equipamento de Rede de Dados	E		Quidway S3026C-PWR	Quidway S3026C-PWR	1
 012170501597	20170906		Huawei Technologies Co. Ltd.	0	China	Equipamento de Rede de Dados	E		Quidway S5024G-24/20TP	Quidway S5024G-24/20TP	1
@@ -1196,10 +1196,10 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 012470500563	20051111		Nokia do Brasil Tecnologia Ltda.	0	Brasil	Telefone Móvel Celular	S	20071108	2355	2355	1
 012480501065	20051111		Mikom GmbH	0	Alemanha	Repetidor Celular	C	20071026	Node G 930	Node G 930	0
 012490502892	20060626		Karitec Sistemas Ltda.	0	Brasil	Estação Terminal de Acesso	S	20091027	CK 2300	CK 2300	1
-012500500502	20070726	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20071103	V3m, V3c	V3c, V3m	1
+012500500502	20070726	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20071103	V3c, V3m	V3c, V3m	1
 012510500502	20051111	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20071027	L6 e3	L6 e3	1
 012520500502	20070910	motorola	Motorola Mobility Comercio De Produtos Eletronicos Ltda	0	Brasil	Telefone Móvel Celular	C	20071018	C261 e2	C261 e2	1
-012530500691	20051111		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	E		APS SR 625A/-48V/2.4.3, APS SR 78A/-48V/2.4.4, APS SR 625A/-48V/1.4.4, APS SR 468A/-48V/2.4.2, APS SR 312A/-48	APS SR 625A/-48V/1.4.2, APS SR 625A/-48V/1.4.3, APS SR 625A/-48V/1.4.4, APS SR 625A/-48V/2.4.2, APS SR 625A/-48V/2.4.3, APS SR 625A/-48V/2.4	1
+012530500691	20051111		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	E		APS SR 78A/-48V/2.4.2, APS SR 78A/-48V/1.4.4, APS SR 78A/-48V/1.4.3, APS SR 156A/-48V/2.4.3, APS SR 156A/-48V/	APS SR 625A/-48V/1.4.2, APS SR 625A/-48V/1.4.3, APS SR 625A/-48V/1.4.4, APS SR 625A/-48V/2.4.2, APS SR 625A/-48V/2.4.3, APS SR 625A/-48V/2.4	1
 012540500691	20051111		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	E		APS SR 37,5A/-48V/1.4.3, APS SR 37,5A/-48V/1.4.4, APS SR 37,5A/-48V/2.4.1, APS SR 37,5A/-48V/2.4.2, APS SR 37,	APS SR 300A/-48V/1.4.2, APS SR 300A/-48V/1.4.1, APS SR 300A/-48V/1.4.3, APS SR 300A/-48V/1.4.4, APS SR 300A/-48V/2.4.1, APS SR 300A/-48V/2.4	1
 012550500691	20051111		Saturnia Sistemas de Energia Ltda.	0	Brasil	Sistema de Retificadores	S	20150118	APS SR312A/+24V/1.4.2, APS SR312A/+24V/1.4.3, APS SR312A/+24V/1.4.4, APS SR312A/+24V/2.4.2, APS SR312A/+24V/2.	APS SR312A/+24V/1.4.2, APS SR312A/+24V/1.4.3, APS SR312A/+24V/1.4.4, APS SR312A/+24V/2.4.2, APS SR312A/+24V/2.4.3, APS SR312A/+24V/2.4.4, AP	1
 012560500547	20051219		STM Networks Inc.	0	Estados Unidos	Modem para Estação Terrena	S	20071108	GTU-V, Solante Voice Module	GTU-V, Solante Voice Module	0
@@ -1212,7 +1212,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 012630501144	20051117		Trellis Tecnologia Sociedade Ltda.	0	Brasil	Equipamento de Rede de Dados	E		Trellis NC-ETH	Trellis NC-ETH	1
 012640502437	20051117		Alcatel Internetworking, Inc.	0	Estados Unidos	Equipamento para Interconexão de Redes	E		OmniAccess 601	OmniAccess 601	1
 012650502613	20051117		Comtrend Corporation	0	Taiwan	Modem Digital XDSL	S	20070919	CT-536B+	CT-536B+	0
-012660500580	20160805		Jwsat- Industria E Comercio De Equipamentos Eletronicos E Radiodifusao Ltda	0	Brasil	Transmissor de Televisão	S	20151025	STR 120U, STR 500U, STR 2000U, STR 250U, STR 30U, STR 60U	STR 2000U, STR 1000U, STR 500U, STR 250U, STR 120U, STR 60U, STR 30U, STR 12U	1
+012660500580	20160805		Jwsat- Industria E Comercio De Equipamentos Eletronicos E Radiodifusao Ltda	0	Brasil	Transmissor de Televisão	S	20151025	STR 250U, STR 1000U, STR 2000U, STR 30U, STR 60U, STR 120U	STR 2000U, STR 1000U, STR 500U, STR 250U, STR 120U, STR 60U, STR 30U, STR 12U	1
 012670502896	20051117		Mobi-Click AG	0	Suíça	Estação Terminal de Acesso	C	20061101	Senior Tel 2	Senior Tel 2	0
 012680502896	20051117		Mobi-Click AG	0	Suíça	Estação Terminal de Acesso	C	20061103	Compact II	Compact II	0
 012690502742	20051117		Multi-Tech Systems Inc.	0	Estados Unidos	Estação Terminal de Acesso	C	20071013	MTCBA-C	MTCBA-C	0
@@ -1223,7 +1223,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 012740502727	20100205		Bozak Antenna Company	0	Estados Unidos	Antena Omnidirecional	S	20110711	Omni-Directional Base Antenna	Omni-Directional Base Antenna	0
 012750501637	20051118		Timex Corporation	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	S	20080909	M185	M185	0
 012760502812	20051118		Renishaw PLC	0	Reino Unido	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20150817	RMI	RMI	1
-012770502812	20130910		Renishaw PLC	0	Reino Unido	Transceptor de Radiação Restrita	S	20150817	RMP60M, RMP60	RMP60, RMP60M	1
+012770502812	20130910		Renishaw PLC	0	Reino Unido	Transceptor de Radiação Restrita	S	20150817	RMP60, RMP60M	RMP60, RMP60M	1
 012780501330	20051118		Alps Automotive Inc.	0	Estados Unidos	Dispositivo de Operação Periódica	S	20091116	F8DB-15K601-AA	F8DB-15K601-AA	0
 012790502317	20051118		SagemCom SAS	0	França	Modem Digital XDSL	C	20061111	SAGEM – F@ST™ 1200	SAGEM – F@ST™ 1200	1
 012800502439	20170410		Zebra Technologies Corporation	0	Estados Unidos	Transceptor de Radiação Restrita - Espalhamento Espectral	S	20220726	RW 420 Mobile Printer	RW 420 Mobile Printer	0
@@ -1253,7 +1253,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 013040502232	20051125		Cisco - Linksys, LLC	0	Estados Unidos	Transceptor de Radiação Restrita - Híbrido	S	20071107	WPC54Gv3	WPC54Gv3	0
 013050502654	20060215		BenQ (IT) Co., Ltd.	0	China	Telefone Móvel Celular	C	20061014	CF110	CF110	0
 013060502879	20060202		Mach Electronics SA	0	Argentina	Estação Terminal de Acesso	C	20061021	USB GSM/GPRS, RS 232 GSM/GRPS	USB GSM/GPRS, RS 232 GSM/GRPS	0
-013070502543	20240306		Af Datalink Cabos, Conexoes E Sistemas Ltda	0	Brasil	Cabo Coaxial Flexível	S	20251101	RG-213, RG-213PE	RG-213, RG-213PE	1
+013070502543	20240306		Af Datalink Cabos, Conexoes E Sistemas Ltda	0	Brasil	Cabo Coaxial Flexível	S	20251101	RG-213PE, RG-213	RG-213, RG-213PE	1
 013080502303	20051125	samsung	Samsung Eletronica Da Amazonia Ltda	0	Brasil	Telefone Móvel Celular	S	20071121	SCH-A915	SCH-A915	1
 013090500800	20051125		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo OPGW	E		12 SM 92/9ACS	12 SM 92/9ACS	1
 013100501989	20051125		Alvarion Ltd.	0	Israel	Antena Direcional	S	20071119	AN1230	AN1230	1
@@ -1272,7 +1272,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 013230502907	20051128		Guadong Nortel Telecommunications Equipement Co.	0	China	Transceptor para Estação Rádio Base	S	20071109	BTS 1030	BTS 1030	0
 013240502079	20051128		Xicom Technology Inc.	0	Estados Unidos	Amplificador de Potência RF	S	20071025	XTRS-50C	XTRS-50C	0
 013250502079	20051128		Xicom Technology Inc.	0	Estados Unidos	Amplificador de Potência RF	S	20071107	XTS-100C	XTS-100C	0
-013260502079	20110616		Xicom Technology Inc.	0	Estados Unidos	Amplificador de Potência RF para Estação Terrena	S	20111025	XTS-100C, XTS-200C	XTS-200C, XTS-100C	0
+013260502079	20110616		Xicom Technology Inc.	0	Estados Unidos	Amplificador de Potência RF para Estação Terrena	S	20111025	XTS-200C, XTS-100C	XTS-200C, XTS-100C	0
 013270502079	20111010		Xicom Technology Inc.	0	Estados Unidos	Amplificador de Potência RF	S	20111025	XTRS-100C, XTRS-200C	XTRS-200C, XTRS-100C	0
 013280502922	20070213		Injetel Ind. e Com. de Componentes Plásticos Ltda.	0	Brasil	Microfiltro	S	20120118	029G6-ANT	029G6-ANT	1
 013290502922	20070213		Injetel Ind. e Com. de Componentes Plásticos Ltda.	0	Brasil	Microfiltro	S	20120117	029D6-ANT, 029S6-ANT	029D6-ANT, 029S6-ANT	1
@@ -1286,7 +1286,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 013370501291	20051202		Delta Greentech (Brasil) S.A.	0	Brasil	Unidade Retificadora	E		UR 22A/-48V/4.1.2	UR 22A/-48V/4.1.2	1
 013380501291	20051202		Delta Greentech (Brasil) S.A.	0	Brasil	Unidade Retificadora	E		UR 100A/+24V/4.1.2	UR 100A/+24V/4.1.2	1
 013390501988	20190703		IFE Indústria e Comércio de Cabos Especiais	0	Brasil	Cabo Coaxial Flexível	S	20191116	21x RF 75 0,4/2,5, 16x RF 75 0,4/2,5, 10x RF 75 0,4/2,5, 8x RF 75 0,4/2,5, 6x RF 75 0,4/2,5, 4x RF 75 0,4/2,5	21x RF 75 0, 4/2, 5, 16x RF 75 0, 10x RF 75 0, 8x RF 75 0, 6x RF 75 0, 4x RF 75 0	1
-013400502599	20190503		Brasilsat Harald S/A	0	Brasil	Antena para Estação Terrena	S	20191010	SOB107-18T, SOB107-098, SOB107-12, SOB107-18, SOB107-24, SOB107-24R	SOB107-24R, SOB107-075, SOB107-096, SOB107-098, SOB107-12, SOB107-18, SOB107-24	1
+013400502599	20190503		Brasilsat Harald S/A	0	Brasil	Antena para Estação Terrena	S	20191010	SOB107-18T, SOB107-098, SOB107-12, SOB107-18, SOB107-24, SOB107-24R	SOB107-075, SOB107-096, SOB107-098, SOB107-12, SOB107-18, SOB107-24, SOB107-24R	1
 013410502599	20140314		Brasilsat Harald S/A	0	Brasil	Antena Ponto a Ponto	S	20151121	PSS144-06, PSS144-12, PSS144-18, PSS144-24, PSS144-30	PSS144-06, PSS144-12, PSS144-18, PSS144-24, PSS144-30	1
 013420502599	20140314		Brasilsat Harald S/A	0	Brasil	Antena Ponto a Ponto	S	20151121	PSS177-06, PSS177-12, PSS177-18, PSS177-24	PSS177-06, PSS177-12, PSS177-18, PSS177-24	1
 013430500800	20051209		Telcon Fios e Cabos para Telecomunicações S/A	0	Brasil	Cabo Telefônico	E		Cabo CTP-APL-xDSL 40-200 pares	Cabo CTP-APL-xDSL 40-200 pares	1
@@ -1363,10 +1363,10 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 014140501124	20051229		Tellabs Oy	0	Finlândia	Multiplex SDH - Equipamento STM-16	E		Tellabs 6340	Tellabs 6340	1
 014150501403	20051229		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071215	FS451400*BL2, FS451405*BL2, FS451410*BL2	FS451400*BL2, FS451405*BL2, FS451410*BL2	1
 014160502632	20051229		Kenwood Electronics Technologies (S) Pte Ltd.	0	Singapura	Transceptor Portátil FM	S	20071206	TK-2202	TK-2202	0
-014170501403	20051229		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071211	RV651500DC, RV651504DC, RV651500DC3, RV651504DC3, RV651800DC3, RV651802DC3	RV651500DC, RV651504DC, RV651500DC3, RV651504DC3, RV651800DC, RV651802DC, RV651804DC, RV651800DC2	1
+014170501403	20051229		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071211	RV651500DC, RV651504DC, RV651500DC3, RV651504DC3, RV651800DC, RV651802DC	RV651500DC, RV651504DC, RV651500DC3, RV651504DC3, RV651800DC, RV651802DC, RV651804DC, RV651800DC2	1
 014180501403	20051229		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071212	RV901702DC3, RV901704DC3, RV901702DC, RV901704DC, RV901700DC2, RV901702DC2	RV901400DC, RV191404DC, RV191400DC3, RV901404DC3, RV901700DC, RV901702DC, RV901704DC, RV901700DC2	1
 014190501403	20051229		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071213	RS45-14-00*BL2, RS45-14-05*BL2, RS45-14-10*BL2	RS45-14-00*BL2, RS45-14-05*BL2, RS45-14-10*BL2	1
 014200501403	20051229		EMS Wireless do Brasil Ltda.	0	Brasil	Antena Direcional	C	20071127	RR901400DC, RR901404DC, RR901400DC3, RR901404DC3, RR901600DC2, RR901602DC2	RR901400DC, RR901404DC, RR901400DC3, RR901404DC3, RR901600DC2, RR901602DC2, RR901604DC2, RR901600DC3	1
-014210502121	20120905		DTR Informática Ltda.	0	Brasil	Antena Direcional	S	20131125	PTX16-58-120C, PTX16-58-120B, PTX16-58-120A	PTX16-58-120A, PTX16-58-120B, PTX16-58-120C	1
+014210502121	20120905		DTR Informática Ltda.	0	Brasil	Antena Direcional	S	20131125	PTX16-58-120B, PTX16-58-120A, PTX16-58-120C	PTX16-58-120A, PTX16-58-120B, PTX16-58-120C	1
 014220501914	20051229		ZTE Corporation	0	China	Multiplex Óptico WDM	E		ZXMP M600	ZXMP M600	1
 014230502874	20051229		UTStarcom Telecom CO., LTD.	0	China	Plataforma Multisserviço	E		AN-2000	AN-2000	1
