@@ -57,7 +57,7 @@ function situacao(P,r){
   return ['N',''];
 }
 async function anvisa(hoje){
-  const cont={},R=[],vis=new Set(),longe=soma(hoje,2550),t12=fimMes(hoje,12),t15=fimMes(hoje,15);
+  const cont={},R=[],vis=new Set(),longe=soma(hoje,2550),t12=fimMes(hoje,12),t15=fimMes(hoje,18);
   const poeItem=x=>{const k=x.o+(x.n||x.p);if(vis.has(k))return;vis.add(k);R.push(x)};
   await linhas('TA_PRODUTO_SAUDE_SITE.csv',(l,i)=>{
     const c=l.split(';');

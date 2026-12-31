@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 Sitemap: https://lucascdcarmo-byte.github.io/sitemap.xml
 Sitemap: https://lucascdcarmo-byte.github.io/mesma-fabrica/sitemap.xml
+Sitemap: https://lucascdcarmo-byte.github.io/vence-quando/sitemap.xml
