@@ -17,12 +17,14 @@ function sit(r){const h=HOJE.replace(/-/g,'');
 function outras(r,m=r.b){const x=!r.mod&&FAB[chave(r.f)];if(!x)return null;const bs=x.slice(1).filter(b=>b!==m),n=x[0];
   return E('div',{},bs.length?E('p',{},m?'Também faz para ':'Faz para ',...lista(bs),'.'):null,n>1?E('p',{textContent:pl(n,'empresa brasileira registrou','empresas brasileiras registraram')+' produto desta fábrica desde 2022.'}):null)}
 async function porCodigo(d){
+  conta('codigo');
   const n=d.padStart(12,'0'),y=n.slice(5,7);mostra(E('p',{class:'sub',textContent:'Procurando o '+cod(n)+'.'}));
   const r=ANOS.includes(y)?(await ano(y)).find(x=>x.n===n):null;await fabricas();
   if(!r)return mostra(E('h2',{textContent:'Não achei esse número'}),E('p',{class:'sub',textContent:'O '+cod(n)+' não está na lista da Anatel de '+HOJE.split('-').reverse().join('/')+'. Confira no aparelho: são 12 números, e o zero do começo às vezes some.'}));
   const l=[['Produto',[r.m,r.nc!==r.m?r.nc:''].filter(Boolean).join(', ')],['Tipo',TIPO[r.t]||r.t],['Fábrica no registro',r.f+(r.p?', '+r.p:'')],['Situação',sit(r)],['Data na lista',dia(r.d)]];
   mostra(E('h2',{textContent:'Número '+cod(n)}),r.mod?E('p',{class:'mod',textContent:'Este fabricante costuma fazer só o módulo sem fio, não o aparelho inteiro.'}):null,E('dl',{class:'ficha'},...l.flatMap(([a,b])=>b?[E('dt',{textContent:a}),E('dd',{textContent:b})]:[]),...(r.b?[E('dt',{textContent:'Marca'}),E('dd',{},elo(r.b))]:[])),r.pr?null:outras(r))}
 async function porModelo(t){
+  conta('busca');
   const q=norm(t),ys=ANOS.filter(y=>y>='22').reverse();let L=[];
   for(const y of ys){mostra(E('p',{class:'sub',textContent:'Procurando “'+t+'” nos registros de 20'+y+'.'}));L=L.concat(await ano(y))}
   await fabricas();const j=q.replace(/ /g,'');

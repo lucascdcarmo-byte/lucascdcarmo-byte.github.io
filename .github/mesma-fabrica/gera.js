@@ -72,6 +72,7 @@ const comoLer=`<section class="ler"><div class="miolo">
 <li>Só entra o que passa pela Anatel: celular, fone, carregador, power bank e o que tem Bluetooth, Wi-Fi ou chip.</li>
 <li>A conta soma registros desde 2022. Um registro pode reunir mais de um modelo.</li>
 <li>Página independente, sem vínculo com a Anatel nem com as marcas. Fonte: <a href="${LISTA}">dados abertos da Anatel</a>.</li>
+<li>A página conta só o número de visitas, sem cookie e sem guardar quem você é.</li>
 <li>Achou erro? <a href="https://github.com/lucascdcarmo-byte/lucascdcarmo-byte.github.io/issues">Avise aqui</a>.</li>
 </ul>
 </div></section>`;
@@ -97,6 +98,7 @@ ${bl?`<section class="romaneio"><div class="miolo">\n${bl}\n</div></section>`:''
 <section class="lista"><div class="miolo"><h2>Outras marcas</h2><p class="toques">${vizinhas.map(b=>`<a href="${b}.html">${h(NOME.get(b))}</a>`).join('')}</p></div></section>
 ${comoLer}
 </main>
+<script src="../conta.js"></script>
 </body>
 </html>
 `;
@@ -143,6 +145,7 @@ ${I.rank.map(f=>`<li><b>${f.e}</b><div><span>${h(f.n)}</span><i style="width:${(
 ${comoLer}
 </main>
 <script>window.MARCAS=${JSON.stringify(I.todas.map(b=>[b,NOME.get(b),MARCAS.find(m=>m[0]===b)[5]]))};window.ANOS=${JSON.stringify(I.anos)};window.HOJE='${I.iso}'</script>
+<script src="conta.js"></script>
 <script src="busca.js"></script>
 </body>
 </html>
