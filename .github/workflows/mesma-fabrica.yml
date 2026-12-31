@@ -9,6 +9,7 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: read
 concurrency:
   group: mesma-fabrica
 jobs:
@@ -31,9 +32,12 @@ jobs:
           if git diff --cached --quiet; then echo "::notice::Lista sem mudança"; exit 0; fi
           git commit -q -m "Lista da Anatel atualizada"
           if git pull -q --rebase && git push -q; then
-            sleep 5
-            r=$(curl -s -o /tmp/pages.txt -w '%{http_code}' -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds")
-            echo "::notice::Lista gravada, publicação pedida ($r)"
+            sleep 25
+            n=$(curl -s -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=$(git rev-parse HEAD)" | grep -c 'pages build and deployment') || true
+            if [ "${n:-0}" = 0 ]; then
+              n=$(curl -s -o /dev/null -w 'pedida %{http_code}' -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds")
+            fi
+            echo "::notice::Lista gravada, publicação: ${n}"
             touch /tmp/gravado
           else
             echo "::warning::Não consegui gravar a lista"

@@ -23,12 +23,15 @@ function le(buf){
     if(!i++){if(c.length!==21||c[1]!=='Número de Homologação')throw Error('a lista mudou de formato');continue}
     if(c.length!==21||!/^\d{12}$/.test(c[1]))continue;
     let o=M.get(c[1]);
-    if(!o){const d=c[0].split('/');M.set(c[1],o={n:c[1],d:d.length===3?d[2]+d[1]+d[0]:'',S:norm(c[2]),doc:c[3].replace(/\D/g,'').slice(0,8),s:c[2],v:(c[6]||'').slice(0,10).replace(/-/g,''),sit:SIT[c[10]]||'R',f:pessoa(limpa(c[11]),limpa(c[2]))?'Nome não mostrado':titulo(limpa(c[11])),t:limpa(c[15]),p:pais(limpa(c[18])),m:new Set(),nc:new Set()})}
+    if(!o){const d=c[0].split('/');M.set(c[1],o={n:c[1],d:d.length===3?d[2]+d[1]+d[0]:'',S:norm(c[2]),doc:c[3].replace(/\D/g,'').slice(0,8),s:c[2],v:(c[6]||'').slice(0,10).replace(/-/g,''),sit:SIT[c[10]]||'R',f:pessoa(limpa(c[11]),limpa(c[2]))?'Nome não mostrado':titulo(limpa(c[11])),T:new Map(),p:pais(limpa(c[18])),m:new Set(),nc:new Set()})}
+    const ti=limpa(c[15]);o.T.set(ti,(o.T.get(ti)||0)+1);
     const m=limpa(c[12]);if(vale(m))o.m.add(m);
     for(const x of limpa(c[13]).split(/\s*[,;]\s*/))if(vale(x))o.nc.add(x);
   }
   if(M.size<80000)throw Error('lista incompleta: '+M.size);
-  return [...M.values()].sort((a,b)=>a.n<b.n?-1:1);
+  const cru=(a,b)=>a<b?-1:a>b?1:0;
+  for(const o of M.values()){o.t=[...o.T].sort((a,b)=>b[1]-a[1]||cru(a[0],b[0]))[0][0];o.m=[...o.m].sort(cru);o.nc=[...o.nc].sort(cru)}
+  return [...M.values()].sort((a,b)=>cru(a.n,b.n));
 }
 function cruza(L){
   const F=new Map(),R=new Map(MARCAS.map(b=>[b[0],[]]));
@@ -83,7 +86,7 @@ function paginaMarca([slug,nome],l,F,indexa,vizinhas){
   const lead=((g.length?`Desde 2022, ${pl(ter.length,'registro','registros')} da Anatel ${ter.length===1?'liga':'ligam'} ${a} a ${pl(g.length,'fabricante','fabricantes')}.`+(T&&T.x.length>1?` ${reais.filter(y=>y.x.length===T.x.length).length>1?'Uma das que mais aparecem':'A que mais aparece'} é a ${T.f.n}${T.f.p?' ('+T.f.p+')':''}, com ${num(T.x.length)}.`:''):'')+(pro?` Em ${g.length?(pro===1?'outro registro':'outros '+num(pro)+' registros'):pl(pro,'registro','registros')}, ${pr2?'as próprias marcas constam':'a própria marca consta'} como fabricante.`:'')).trim();
   const bl=g.map(({k,f,x})=>{
     const vis=[],s=new Set();for(const o of x){const p=prod(o).slice(0,110);if(p&&!s.has(p)){s.add(p);vis.push([p,o.d])}}
-    const outras=[...f.b].filter(b=>b!==slug).sort((a,b)=>NOME.get(a)<NOME.get(b)?-1:1),emp=[...f.e].filter(e=>!meus.has(e)).length;
+    const outras=[...f.b].filter(b=>b!==slug).sort((a,b)=>NOME.get(a).localeCompare(NOME.get(b),'pt-BR')),emp=[...f.e].filter(e=>!meus.has(e)).length;
     return `<article class="fab"><div><h2>${h(f.n)}</h2><p class="p">${[f.p,pl(x.length,'registro','registros')].filter(Boolean).map(h).join(', ')}</p>${f.mod?'<p class="mod">Costuma fazer só o módulo sem fio, não o aparelho inteiro.</p>':''}${!f.mod&&outras.length?`<p class="tb">Também faz para ${outras.map(b=>`<a href="${b}.html">${h(NOME.get(b))}</a>`).join(', ')}</p>`:''}${!f.mod&&emp?`<p class="p">${pl(emp,'outra empresa brasileira traz','outras empresas brasileiras trazem')} desta fábrica</p>`:''}</div><ul>${vis.slice(0,6).map(([p,d])=>`<li>${h(p)} <span>${dia(d)}</span></li>`).join('')}${vis.length>6?`<li><span>e mais ${num(vis.length-6)}</span></li>`:''}</ul></article>`}).join('\n');
   const ld=`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Mesma Fábrica',item:BASE},{'@type':'ListItem',position:2,name:nome,item:url}]})}</script>\n${indexa?'':'<meta name="robots" content="noindex">\n'}`;
   return cab(`Quem fabrica ${nome.replace('!','')}? A fábrica de cada produto`,d,url,'../',ld)+`<header class="fita"><div class="miolo"><a class="marca" href="../">Mesma Fábrica</a><a href="../">Procurar outra marca</a></div></header>
