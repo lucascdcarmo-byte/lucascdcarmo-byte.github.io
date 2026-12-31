@@ -37,7 +37,7 @@ function palavra(w,i,t){
 function empresa(s){
   s=String(s||'').trim().replace(/\s+/g,' ');
   if(/[a-zà-ú]/.test(s))return s;
-  return s.replace(/[^\s\-\/.,&()']+/g,(w,i,t)=>palavra(w,i,t))
+  return s.replace(/[^\s\-\/.,&()'+]+/g,(w,i,t)=>palavra(w,i,t))
     .replace(/\bLtda\b\.?/gi,'Ltda.').replace(/\b(Me|Epp|Eireli)\b\.?$/i,x=>x.toUpperCase().replace('.','')).replace(/\bS[\/.]\s?A\b\.?/gi,'S.A.').replace(/\sS\s?A\.?$/i,' S.A.').replace(/\.\./g,'.');
 }
 const UF={};for(const [u,l] of Object.entries(require('./cidades.json')))UF[u]=new Map(l.map(n=>[letras(n),n]));

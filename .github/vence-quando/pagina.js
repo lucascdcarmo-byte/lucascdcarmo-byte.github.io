@@ -19,7 +19,8 @@ const perg=[
  ['Este site é da Anvisa ou da Anatel?','Não. É um serviço independente, sem vínculo com nenhuma das duas. Para efeito oficial, vale a consulta no site de cada órgão.']
 ];
 const json=JSON.stringify({'@context':'https://schema.org','@type':'FAQPage',mainEntity:perg.map(([a,b])=>({'@type':'Question',name:a,acceptedAnswer:{'@type':'Answer',text:b}}))}).replace(/</g,'\\u003c');
-const compra=V.link?`<a class="bt" id="assinar" href="${h(V.link)}">Assinar a lista</a><p>O pagamento é pela Hotmart, no cartão ou no Pix, com sete dias para pedir o dinheiro de volta.</p><p>Já assina? <a href="lista/">Abrir a lista</a></p>`:'<p>As assinaturas abrem em janeiro de 2027.</p>';
+const compra=V.link?`<a class="bt" id="assinar" href="${h(V.link)}">Assinar a lista</a><p>O pagamento é pela Hotmart, no cartão, no Pix ou no boleto, com sete dias para pedir o dinheiro de volta.</p><p>Já assina? <a href="lista/">Abrir a lista</a></p>`:'<p>As assinaturas abrem em janeiro de 2027.</p>';
+const rodape=`<footer><div class="m"><p>Vence Quando, feito por Lucas Correia do Carmo. Fontes: dados abertos da Anvisa e da Anatel e cadastro CNPJ da Receita Federal.</p><p>Guias: <a href="migrar-sgas-solicita.html">migrar cosmético do SGAS para o Solicita</a> e <a href="prazo-renovacao-registro-anvisa.html">calcular o prazo para renovar o registro</a>.</p><p>Veja também a <a href="../mesma-fabrica/">Mesma Fábrica</a>, que mostra quem fabrica o eletrônico de cada marca.</p></div></footer>`;
 const html=`<!DOCTYPE html>
 <html lang="pt-BR" data-p="marca-vq-inicio">
 <head>
@@ -76,9 +77,9 @@ ${mostra}
 <section class="s k" id="regras"><div class="m">
 <h2>Até quando dá para renovar</h2>
 <div class="regras">
-<div><h3>Cosmético notificado</h3><p>Quem ainda está no sistema antigo, o SGAS, precisa migrar para o Solicita dentro da validade do produto. Sem migrar, a regularização é cancelada. Depois da migração valem mais dez anos, e não há taxa.</p><p class="f">RDC 951/2024 da Anvisa, artigos 2º a 4º.</p></div>
+<div><h3>Cosmético notificado</h3><p>Quem ainda está no sistema antigo, o SGAS, precisa migrar para o Solicita dentro da validade do produto. Sem migrar, a regularização é cancelada. Depois da migração valem mais dez anos, e não há taxa.</p><p><a href="migrar-sgas-solicita.html">Veja como migrar</a></p><p class="f">RDC 951/2024 da Anvisa, artigos 2º a 4º.</p></div>
 <div><h3>Saneante notificado</h3><p>A empresa declara que quer continuar vendendo o produto nos últimos seis meses da validade, que é de dez anos. A declaração é feita no Solicita e não tem custo.</p><p class="f">RDC 313/2019 e página do serviço no gov.br.</p></div>
-<div><h3>Registro de cosmético, saneante ou dispositivo médico</h3><p>A renovação é pedida entre doze e seis meses antes do vencimento. Pedido fora dessa janela é negado. Nos dispositivos médicos, a Anvisa conta o mês inteiro.</p><p class="f">Decreto 8.077/2013, RDC 250/2004 e Nota Técnica 45/2022 da Anvisa.</p></div>
+<div><h3>Registro de cosmético, saneante ou dispositivo médico</h3><p>A renovação é pedida entre doze e seis meses antes do vencimento. Pedido fora dessa janela é negado. Nos dispositivos médicos, a Anvisa conta o mês inteiro.</p><p><a href="prazo-renovacao-registro-anvisa.html">Calcule a data do seu registro</a></p><p class="f">Decreto 8.077/2013, RDC 250/2004 e Nota Técnica 45/2022 da Anvisa.</p></div>
 <div><h3>Homologação da Anatel</h3><p>O certificado do produto tem data de validade. Na lista da Anatel, o que passou da data sem renovação aparece como homologação suspensa.</p><p class="f">Dados abertos de certificação de produtos da Anatel.</p></div>
 </div>
 </div></section>
@@ -88,7 +89,7 @@ ${mostra}
 ${perg.map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).join('\n')}
 </div></div></section>
 </main>
-<footer><div class="m"><p>Vence Quando, feito por Lucas Correia do Carmo. Fontes: dados abertos da Anvisa e da Anatel e cadastro CNPJ da Receita Federal.</p><p>Veja também a <a href="../mesma-fabrica/">Mesma Fábrica</a>, que mostra quem fabrica o eletrônico de cada marca.</p></div></footer>
+${rodape}
 <script src="conta.js" defer></script>
 <script src="consulta.js" defer></script>
 </body>
@@ -96,8 +97,9 @@ ${perg.map(([a,b])=>`<details><summary>${a}</summary><p>${b}</p></details>`).joi
 `;
 fs.mkdirSync(path.join(PARA,'c'),{recursive:true});fs.mkdirSync(path.join(PARA,'lista'),{recursive:true});
 fs.writeFileSync(path.join(PARA,'index.html'),html);
-for(const f of ['estilo.css','consulta.js','conta.js','familjen.woff2','icone.svg','capa.png','produto.png'])if(fs.existsSync(path.join(AQUI,f)))fs.copyFileSync(path.join(AQUI,f),path.join(PARA,f));
+const G=require('./guias.js')(R,{num,br,mes,h,URL_,rodape});for(const [f,t] of G)fs.writeFileSync(path.join(PARA,f),t);
+for(const f of ['estilo.css','consulta.js','conta.js','prazo.js','familjen.woff2','icone.svg','capa.png','produto.png'])if(fs.existsSync(path.join(AQUI,f)))fs.copyFileSync(path.join(AQUI,f),path.join(PARA,f));
 for(const f of fs.readdirSync(path.join(AQUI,'lista')))fs.copyFileSync(path.join(AQUI,'lista',f),path.join(PARA,'lista',f));
 for(const f of fs.readdirSync(path.join(DE,'c')))fs.copyFileSync(path.join(DE,'c',f),path.join(PARA,'c',f));
-fs.writeFileSync(path.join(PARA,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${URL_}</loc><lastmod>${R.data}</lastmod></url></urlset>\n`);
+fs.writeFileSync(path.join(PARA,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${['',...G.map(g=>g[0])].map(f=>`<url><loc>${URL_}${f}</loc><lastmod>${R.data}</lastmod></url>`).join('')}</urlset>\n`);
 console.log('página de',br(R.data));

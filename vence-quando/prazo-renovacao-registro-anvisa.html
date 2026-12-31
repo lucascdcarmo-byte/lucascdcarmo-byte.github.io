@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-p="marca-vq-guia-prazo">
+<head>
+<meta charset="utf-8">
+<title>Prazo para renovar registro na Anvisa: calcule a data</title>
+<meta name="description" content="Digite a data de vencimento e veja quando pedir a renovação do registro de dispositivo médico, cosmético ou saneante na Anvisa, com a regra de cada um.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="canonical" href="https://lucascdcarmo-byte.github.io/vence-quando/prazo-renovacao-registro-anvisa.html">
+<meta property="og:type" content="article"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Vence Quando"><meta property="og:title" content="Prazo para renovar registro na Anvisa: calcule a data"><meta property="og:description" content="Digite a data de vencimento e veja quando pedir a renovação do registro de dispositivo médico, cosmético ou saneante na Anvisa, com a regra de cada um."><meta property="og:url" content="https://lucascdcarmo-byte.github.io/vence-quando/prazo-renovacao-registro-anvisa.html"><meta property="og:image" content="https://lucascdcarmo-byte.github.io/vence-quando/capa.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#c4e6db">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preload" href="familjen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"O que acontece se eu pedir fora do prazo?","acceptedAnswer":{"@type":"Answer","text":"A Anvisa nega o pedido. Nos dispositivos médicos, a Nota Técnica 45/2022 fala em indeferimento sumário, mesmo que o registro ainda esteja valendo."}},{"@type":"Question","name":"E se a Anvisa não decidir até o vencimento?","acceptedAnswer":{"@type":"Answer","text":"Se o pedido foi feito dentro do prazo, o registro é considerado renovado, mesmo sem a decisão."}},{"@type":"Question","name":"Por que o dispositivo médico conta o mês inteiro?","acceptedAnswer":{"@type":"Answer","text":"Porque a Nota Técnica 45/2022 conta os prazos por mês. Um registro que vence em 10/10/2030 pode ter a renovação pedida de 01/10/2029 a 30/04/2030."}},{"@type":"Question","name":"Cosmético isento de registro tem renovação?","acceptedAnswer":{"@type":"Answer","text":"Não com esse nome. O que está no SGAS precisa ser migrado para o Solicita até o vencimento. Veja como migrar."}}]}</script>
+</head>
+<body class="guia">
+<header class="topo"><div class="m"><a class="nome" href="./">Vence Quando</a><nav aria-label="Páginas"><a href="./">Consultar CNPJ</a><a href="./#lista">Para consultorias</a></nav></div></header>
+<main>
+<section class="abre"><div class="m">
+<h1>Calcule o prazo para renovar o registro na Anvisa</h1>
+<p class="lead">A renovação é pedida antes do vencimento, dentro de uma janela de seis meses. Pedido feito fora dela é negado, e o registro acaba na data do vencimento.</p>
+<form class="calc" id="calc" novalidate>
+<label>Produto<select id="tipo"><option value="D">Dispositivo médico registrado</option><option value="K">Cosmético registrado</option><option value="S">Saneante registrado</option><option value="M">Cosmético isento de registro, no SGAS</option><option value="L">Saneante notificado</option></select></label>
+<label>Vencimento<input id="venc" type="date" required></label>
+<button class="bt">Calcular</button>
+</form>
+<div id="res" class="res" role="status" hidden></div>
+</div></section>
+<section class="s b"><div class="m">
+<h2>A regra de cada produto</h2>
+<div class="rola"><table><thead><tr><th scope="col">Produto</th><th scope="col">Quando pedir</th><th scope="col">Norma</th></tr></thead><tbody>
+<tr><td>Dispositivo médico registrado</td><td>Do primeiro dia do mês do vencimento, um ano antes, até o último dia do sexto mês anterior</td><td>Nota Técnica 45/2022</td></tr>
+<tr><td>Cosmético e saneante registrados</td><td>Entre doze e seis meses antes do vencimento</td><td>Decreto 8.077/2013 e RDC 250/2004</td></tr>
+<tr><td>Cosmético isento de registro, no SGAS</td><td>Migração para o Solicita até o vencimento</td><td>RDC 951/2024</td></tr>
+<tr><td>Saneante notificado</td><td>Declaração de interesse nos últimos seis meses da validade</td><td>RDC 313/2019</td></tr>
+</tbody></table></div>
+<div class="texto"><p>Na leitura de 31/12/2026, 2.235 registros de 740 empresas estavam com a janela aberta e sem pedido nos dados da Anvisa. Outros 1.347, de 486 empresas, já passaram do prazo.</p>
+<p>Não sabe a data? <a href="./">Consulte pelo CNPJ</a>, de graça.</p>
+<p class="nota">Fontes: <a href="https://www.gov.br/anvisa/pt-br/setorregulado/regularizacao/produtos-para-saude/notas-tecnicas/nota-tecnica-ggtps-no-02-de-2008.pdf">Nota Técnica 45/2022 da Anvisa</a> e <a href="https://www.gov.br/pt-br/servicos/renovar-registro-de-dispositivo-medico">serviço de renovação de dispositivo médico no gov.br</a>. Conferidas em 31 de dezembro de 2026.</p></div>
+</div></section>
+<section class="venda"><div class="m"><h2>Para consultorias: quem está com o prazo correndo</h2><p>Toda segunda-feira sai a lista das empresas com registro para renovar e sem pedido, com o CNPJ, a cidade e a data de cada produto.</p><p class="vai"><a class="bt" href="./#lista">Ver o que vem na lista</a></p></div></section>
+<section class="s k"><div class="m">
+<h2>Perguntas</h2>
+<div class="pd"><details><summary>O que acontece se eu pedir fora do prazo?</summary><p>A Anvisa nega o pedido. Nos dispositivos médicos, a Nota Técnica 45/2022 fala em indeferimento sumário, mesmo que o registro ainda esteja valendo.</p></details><details><summary>E se a Anvisa não decidir até o vencimento?</summary><p>Se o pedido foi feito dentro do prazo, o registro é considerado renovado, mesmo sem a decisão.</p></details><details><summary>Por que o dispositivo médico conta o mês inteiro?</summary><p>Porque a Nota Técnica 45/2022 conta os prazos por mês. Um registro que vence em 10/10/2030 pode ter a renovação pedida de 01/10/2029 a 30/04/2030.</p></details><details><summary>Cosmético isento de registro tem renovação?</summary><p>Não com esse nome. O que está no SGAS precisa ser migrado para o Solicita até o vencimento. <a href="migrar-sgas-solicita.html">Veja como migrar</a>.</p></details></div>
+</div></section>
+</main>
+<footer><div class="m"><p>Vence Quando, feito por Lucas Correia do Carmo. Fontes: dados abertos da Anvisa e da Anatel e cadastro CNPJ da Receita Federal.</p><p>Guias: <a href="migrar-sgas-solicita.html">migrar cosmético do SGAS para o Solicita</a> e <a href="prazo-renovacao-registro-anvisa.html">calcular o prazo para renovar o registro</a>.</p><p>Veja também a <a href="../mesma-fabrica/">Mesma Fábrica</a>, que mostra quem fabrica o eletrônico de cada marca.</p></div></footer>
+<script src="conta.js" defer></script>
+<script src="prazo.js" defer></script>
+</body>
+</html>
