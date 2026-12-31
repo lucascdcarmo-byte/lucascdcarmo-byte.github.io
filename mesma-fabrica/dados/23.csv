@@ -3150,7 +3150,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 130662300848	20230814		Nansen Instrumentos De Precisao Ltda.	0	Brasil	Transceptor de Radiação Restrita	S	20250718	E00-RW24		1
 130672312051	20231110		GoodWe Technologies Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20251026	WiFi Kit-20, WiFi/LAN Kit-20		0
 130682313191	20251022	knup	Shenzhen Vigrand Electronic Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270714	KP-GM032		0
-130692311704	20261119	mondial	Dongguan Falaou Electrical Appliances Co.,Ltd	0	China	Transceptor de Radiação Restrita	E	20270919	AWS-BBS-01-B, AWS-BBS-01-BG, AWS-BBS-01-GR, AWS-BBS-01-LBL, AWS-BBS-01-LW, AWS-BBS-01B	AWS-BBS-01	0
+130692311704	20261119	aiwa	Dongguan Falaou Electrical Appliances Co.,Ltd	0	China	Transceptor de Radiação Restrita	E	20270919	AWS-BBS-01-B, AWS-BBS-01-BG, AWS-BBS-01-GR, AWS-BBS-01-LBL, AWS-BBS-01-LW, AWS-BBS-01B	AWS-BBS-01	0
 130702315935	20230727		Ceragon America Latina Ltda.	0	Brasil	Transceptor Digital	S	20260713	IP-50C-E-13w-266-01W04-H, IP-50C-E-13w-266-01W04-L	IP-50C 13GHz	1
 130712304858	20230718		Datalogic S.R.L.	0	Itália	Transceptor de Radiação Restrita	S	20250714	POWERSCAN PBT9501	POWERSCAN PBT9501-AR	0
 130732312396	20230926		Laager Tecnologias Sustentaveis Ltda.	0	Brasil	Estação Terminal de Acesso	S	20250917	LPU NB-IOT		1
@@ -3694,8 +3694,8 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 155362300160	20261117	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0		Equipamento de Rede de Dados	E	20291015	SC 3170-48GP-6X		1
 155372300160	20261113	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0		Equipamento de Rede de Dados	E	20291012	SC 3170-48G-6X		1
 155382300160	20261117	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0		Equipamento de Rede de Dados	E	20291015	SC 3170-24GP-4X		1
-155392308567	20251211	mondial	Shenzhen Gogosunny Electronics Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270922	AWS-CA-D-01		0
-155412308567	20251211	mondial	Shenzhen Gogosunny Electronics Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20271019	AWS-CA-DD-01		0
+155392308567	20251211	aiwa	Shenzhen Gogosunny Electronics Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270922	AWS-CA-D-01		0
+155412308567	20251211	aiwa	Shenzhen Gogosunny Electronics Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20271019	AWS-CA-DD-01		0
 155422315421	20260209		Netskope Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	E	20270825	NSG-1500	NSG-1500	0
 155432313834	20260610		Chongqing Langyidi Industrial Co., Ltd.	0	China	Equipamento de Rede de Dados	E	20270817	ATS-105, ATS-108		0
 155452309439	20231024		Dongguan Edifier Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20251009	EDF200113	NeoBuds Pro 2	0
@@ -4851,10 +4851,10 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 201292305074	20231124		JFL Equipamentos Eletrônicos Ind. Com. Ltda	0	Brasil	Dispositivo de Operação Periódica	S	20251031	CR 4T DUO	CONTROLE REMOTO RF CR4T DUO 868MHZ	1
 201302305074	20240122		JFL Equipamentos Eletrônicos Ind. Com. Ltda	0	Brasil	Dispositivo de Operação Periódica	S	20251228	ACTIVE FULL 32		1
 201792316235	20251022		BCS Automotive Interface Solutions, s.r.o.	0	República Tcheca	Carregador Indutivo para Telefone Celular	E	20271004	WSPC2		0
-201802315588	20251022	mondial	Dongguan Gold Lycra Technology CO., LTD	0	China	Transceptor de Radiação Restrita	E	20271109	AWS-SP-01		0
-201822315588	20251211	mondial	Dongguan Gold Lycra Technology CO., LTD	0	China	Transceptor de Radiação Restrita	E	20271026	AWS-SP-02		0
-201832316191	20250923	mondial	My Music Group Limited	0	China	Transceptor de Radiação Restrita	E	20271116	AWS-EB-01-B		0
-201842316193	20250825	mondial	Dongguan Yongfang Electronics Technology Co.,Ltd	0	China	Transceptor de Radiação Restrita	E	20271114	AWS-EB-03-B		0
+201802315588	20251022	aiwa	Dongguan Gold Lycra Technology CO., LTD	0	China	Transceptor de Radiação Restrita	E	20271109	AWS-SP-01		0
+201822315588	20251211	aiwa	Dongguan Gold Lycra Technology CO., LTD	0	China	Transceptor de Radiação Restrita	E	20271026	AWS-SP-02		0
+201832316191	20250923	aiwa	My Music Group Limited	0	China	Transceptor de Radiação Restrita	E	20271116	AWS-EB-01-B		0
+201842316193	20250825	aiwa	Dongguan Yongfang Electronics Technology Co.,Ltd	0	China	Transceptor de Radiação Restrita	E	20271114	AWS-EB-03-B		0
 201902316225	20231020		Medcaptain Medical Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20251016	HP TCI, HP TCI PRO, HP-30, HP-30 Neo, HP-30 PRO		0
 201922314074	20261111	elgin	iMin Technology Pte Ltd	0	Singapura	Estação Terminal de Acesso	E	20280409	M10 PRO		0
 201932300160	20240201	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Central Privada de Comutação Telefônica	E	20280104	GW 316 S		1
@@ -6055,7 +6055,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 239372312584	20240112		ART S.p.a. – Voc. Pischiello, 20	0	Itália	Transceptor de Radiação Restrita	S	20251218	ICC		0
 239382315524	20260123		Shen Zhen Zhencb Technology Co., Ltd	0	China	Estação Terminal de Acesso	E	20271226	J16	TP7 4G	0
 239392301914	20250109		ZTE Corporation	0	China	ONT - Terminação de Rede Ótica	S	20261203	ZXHN F6645P		1
-239412311704	20240415	mondial	Dongguan Falaou Electrical Appliances Co.,Ltd	0	China	Transceptor de Radiação Restrita	S	20260405	AWS-PB-01	PARTY BOX	0
+239412311704	20240415	aiwa	Dongguan Falaou Electrical Appliances Co.,Ltd	0	China	Transceptor de Radiação Restrita	S	20260405	AWS-PB-01	PARTY BOX	0
 239422316444	20240112		Zhuhai Vision Medical Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20251215	VS100		0
 239432312648	20240112		Shenzhen Dragino Technology Development co. LTD	0	China	Transceptor de Radiação Restrita	S	20251219	TrackerD		0
 239442312803	20260226		MSA Innovation, LLC.	0	Estados Unidos	Estação Terminal de Acesso	E	20280215	LUNAR		0

@@ -1239,7 +1239,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 057012213997	20220628		Shenzhen HongXin WeiChuang Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20240511	HZM-KB01	SEY-8020, WB-8012, WB-8066, WB-8078	0
 057022202318	20220510		Ideal Industria E Comercio De Antenas Ltda	0	Brasil	Antena Ponto a Ponto	E	20280412	PBCXHP-0906, PBCXHP-1206, PBCXHP-1806, PBCXHP-2406, PBCXHP-3006, PBCXHP-3606		1
 057092205887	20220506		Yealink Network Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20240412	VC200-E		0
-057242208197	20230203	mondial	Shenzhen Aoni Electronic Industry Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20240701	AWS-HP-01-B		0
+057242208197	20230203	aiwa	Shenzhen Aoni Electronic Industry Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20240701	AWS-HP-01-B		0
 057252213881	20250219		Dongguan Xiri Electronic Co., Ltd.	0	China	Bateria de Lítio utilizada em Telefone Celular	S	20260404	Hrg-H111		0
 057262213881	20250219		Dongguan Xiri Electronic Co., Ltd.	0	China	Bateria de Lítio utilizada em Telefone Celular	S	20260404	Hrg-H112		0
 057272206455	20240617		Ecom Instruments GmbH	0	Alemanha	Estação Terminal de Acesso	S	20260526	Tab-Ex 03 DZ2		0
@@ -3630,7 +3630,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 149282213566	20220913		Uwda (HK) Technology Co.,Limited	0	China	Transceptor de Radiação Restrita	S	20240910	KTS-1176		0
 149292205669	20220923		mophie LLC	0	Estados Unidos	Carregador Indutivo para Telefone Celular	S	20240910	SNP-STND	Snap+stand	0
 149302213889	20261209		Huizhou Shengdongshi Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20280912	HDEX-WRSF200	Extensor Wireless 5G de HDMI 200m com 2 antenas	0
-149312214331	20250114	mondial	Dongguan Yongfang Electronics Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20260919	AWS-HP-02-B		0
+149312214331	20250114	aiwa	Dongguan Yongfang Electronics Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20260919	AWS-HP-02-B		0
 149322213889	20241230		Huizhou Shengdongshi Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20260912	WCT1DR2201D		0
 149332215069	20241025		Dongguan Genai Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20260912	FN-B02, FN-BA2, FN-BT2	FN-BA2, FN-BT2	0
 149342205772	20260327		Motoppar Industria E Comercio De Automatizadores Ltda	0	Brasil	Dispositivo de Operação Periódica	E	20280906	SLIM (*)	CX-8102 e CX-8103	1
@@ -4437,7 +4437,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 183442203257	20230526		Huawei Technologies Co. Ltd	0	China	ONU - Unidade de Rede Óptica	S	20241017	OptiXstar P612E		1
 183452201393	20251211		Pst Eletrônica Ltda	0	Brasil	Estação Terminal de Acesso	E	20270622	RT470		1
 183662206468	20230814		Castles Technology Co., Ltd	0	Taiwan	Estação Terminal de Acesso	E	20270222	SATURN1000	SATURN1000 S1F2	0
-183672205236	20240924	mondial	Huizhou Jiemeisi Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20261123	AWS-BBS-02, AWS-BBS-02-A		0
+183672205236	20240924	aiwa	Huizhou Jiemeisi Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20261123	AWS-BBS-02, AWS-BBS-02-A		0
 183682206519	20230317		4RF Limited	0	Nova Zelândia	Transceptor Digital	S	20251018	SX135M150	Aprisa SR, Aprisa SR 135MHz	0
 183702205360	20241227		ZF Autocruise France S.A.S.	0	França	Emissor-sensor de sistema de radar de veículo	S	20261017	AC1000, AC1000T		0
 184152212635	20230103		Guangzhou Veaqee Electronic Co., Ltd	0	China	Carregador para Telefone Celular	S	20241107	VQ-T110	VQ-110, VQ-T110	0
@@ -4738,7 +4738,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 200382212217	20230109		Aptiv Electrical Centers (Shanghai) Co.,Ltd	0	China	Carregador para Telefone Celular	E	20270104	Dual USB Type A Charger	280230033R, 33352432	0
 200402214259	20221202		Shenzhen DiZhiXin Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20241121	LY-ZJT		0
 200412214259	20221202		Shenzhen DiZhiXin Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20241121	B06		0
-200422204646	20250115	mondial	Zhuhai Jieli Technology Co., LTD	1	China	Transceptor de Radiação Restrita	S	20261121	AWS-EB-02-B		0
+200422204646	20250115	aiwa	Zhuhai Jieli Technology Co., LTD	1	China	Transceptor de Radiação Restrita	S	20261121	AWS-EB-02-B		0
 200452214418	20221209		Wuhua County Huacheng Yingtong Electronics Factory	0	China	Carregador para Telefone Celular	S	20241121	HS-CH013	HS-CH013-C, HS-CH013-V8	0
 200462214991	20221221		Dongguan Meisen Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20241206	Smartwatch MS40	I 15.0	0
 200472210859	20261124		PerfectVision Manufacturing, Inc.	0	Estados Unidos	Cabo Coaxial	E	20290829	PV500F4RM, PV500FRM		0
