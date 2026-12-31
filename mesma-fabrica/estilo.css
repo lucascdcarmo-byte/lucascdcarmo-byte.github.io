@@ -21,6 +21,9 @@ a{color:inherit}
 .frente h1{font-size:clamp(42px,8.2vw,84px);max-width:13ch}
 .curta h1{font-size:clamp(38px,6.6vw,68px);max-width:17ch}
 .lead{font-size:20px;line-height:1.45;max-width:60ch;margin:18px 0 0}
+.lead.menor{font-size:17px;margin-top:12px}
+.lead+.toques{margin-top:20px}
+#saida .fab+.toques,#saida .ficha~.toques{margin-top:26px}
 .busca{background:var(--folha);color:var(--texto);border:3px solid var(--linha);padding:18px;margin-top:26px;max-width:720px}
 .busca label{display:block;font-weight:600;margin-bottom:8px}
 .campo{display:flex;gap:10px}

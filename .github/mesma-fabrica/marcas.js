@@ -2,6 +2,7 @@ module.exports=[
 ['kabum','KaBuM!',/^kabum/,/\bkabum\b/,/^kabum/,'kabum husky'],
 ['wap','WAP',/^fresnomaq/,null,/^fresnomaq|^wap\b/,'wap waaw'],
 ['philco-britania','Philco e Britânia',/^britania/,/\bphilco\b/,/^britania|^philco/,'philco britania'],
+['aiwa','Aiwa',null,/^aws \w|\baiwa\b/,/^mk |mondial|\baiwa\b/,'aiwa',/^mk |mondial/,'No Brasil, os produtos da Aiwa são registrados pelo Grupo MK, dono da Mondial. Aqui entram os modelos que começam com AWS.'],
 ['mondial','Mondial',/^mk (br|ne)\b|mondial/,/\bmondial\b/,/^mk |mondial/,'mondial'],
 ['multilaser','Multilaser',/multilaser|^grupo multi\b/,null,/multilaser|^grupo multi\b/,'multilaser multi'],
 ['elgin','Elgin',/^elgin/,/\belgin\b/,/^elgin/,'elgin'],

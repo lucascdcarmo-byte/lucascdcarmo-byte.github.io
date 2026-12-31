@@ -14,7 +14,7 @@ const SOBRE=/\b(silva|souza|sousa|santos|oliveira|pereira|lima|costa|ferreira|ro
 const pessoa=(f,s)=>{const x=norm(f);return /\d{11}/.test(f)||(x===norm(s)&&!/\b(industrial|industria|casa da moeda)\b/.test(x)&&(NOMES.test(x)||(SOBRE.test(x)&&!/\b(ltda|limitada|s a|sa)\b/.test(x))))};
 const PAIS=[[/^hong ?kong/i,'Hong Kong'],[/^(united kingdom|reino unido)/i,'Reino Unido'],[/^estados unidos/i,'Estados Unidos'],[/^cor[eé]ia/i,'Coreia do Sul'],[/^latvia/i,'Letônia'],[/^cingapura/i,'Singapura'],[/^rep[uú]blica checa/i,'República Tcheca'],[/^rep[uú]blica eslovaca/i,'Eslováquia'],[/^belar[uú]s/i,'Belarus'],[/informado/i,'']];
 const pais=x=>{const p=PAIS.find(y=>y[0].test(x));return p?p[1]:x};
-const FAMA=new Set(['samsung','motorola','philco-britania','mondial','elgin','multilaser','positivo','intelbras','jbl','lg','sony','dell','hp','lenovo','asus','wap','kabum','realme','oppo','tcl-semp','bosch','yale','tramontina','technos','mormaii','tectoy','pado','i2go','elg','leroy-merlin','baseus','goldentec']);
+const FAMA=new Set(['samsung','motorola','philco-britania','mondial','aiwa','elgin','multilaser','positivo','intelbras','jbl','lg','sony','dell','hp','lenovo','asus','wap','kabum','realme','oppo','tcl-semp','bosch','yale','tramontina','technos','mormaii','tectoy','pado','i2go','elg','leroy-merlin','baseus','goldentec']);
 const SIT={'Homologação Emitida':'E','Homologação Suspensa':'S','Homologação Cancelada':'C','Homologação Anulada':'A'};
 
 function le(buf){
@@ -39,7 +39,7 @@ function cruza(L){
     o.k=chaveFab(o.f)||'?';o.mod=MODULO.test(o.f)?1:0;o.F=norm(o.f);o.b='';
     o.pr=o.f==='Nome não mostrado'||chaveFab(o.s).slice(0,7)===o.k.slice(0,7)?1:0;
     const X=[...o.m,...o.nc].map(norm);
-    for(const [s,,re,tx,pr] of MARCAS)if((re&&re.test(o.S))||(tx&&X.some(y=>tx.test(y)))){o.b=s;o.pr=pr&&pr.test(o.F)?1:0;break}
+    for(const [s,,re,tx,pr,,so] of MARCAS)if((!so||so.test(o.S))&&((re&&re.test(o.S))||(tx&&X.some(y=>tx.test(y))))){o.b=s;o.pr=pr&&pr.test(o.F)?1:0;break}
     if(o.d<DESDE)continue;
     if(o.b)R.get(o.b).push(o);
     if(o.pr||o.k==='?')continue;
@@ -76,7 +76,7 @@ const comoLer=`<section class="ler"><div class="miolo">
 <li>Achou erro? <a href="https://github.com/lucascdcarmo-byte/lucascdcarmo-byte.github.io/issues">Avise aqui</a>.</li>
 </ul>
 </div></section>`;
-function paginaMarca([slug,nome],l,F,indexa,vizinhas){
+function paginaMarca([slug,nome,,,,,,nota],l,F,indexa,vizinhas){
   const ter=l.filter(o=>!o.pr),pro=l.length-ter.length,G=new Map();
   for(const o of ter)G.has(o.k)?G.get(o.k).push(o):G.set(o.k,[o]);
   const g=[...G].map(([k,x])=>({k,f:F.get(k)||{n:x[0].f,p:x[0].p,mod:x[0].mod,e:new Set(),b:new Set()},x:x.sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:a.n<b.n?-1:1)})).sort((a,b)=>a.f.mod-b.f.mod||b.x.length-a.x.length||(a.f.n<b.f.n?-1:1));
@@ -92,7 +92,7 @@ function paginaMarca([slug,nome],l,F,indexa,vizinhas){
   const ld=`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{'@type':'ListItem',position:1,name:'Mesma Fábrica',item:BASE},{'@type':'ListItem',position:2,name:nome,item:url}]})}</script>\n${indexa?'':'<meta name="robots" content="noindex">\n'}`;
   return cab(`Quem fabrica ${nome.replace('!','')}? A fábrica de cada produto`,d,url,'../',ld)+`<header class="fita"><div class="miolo"><a class="marca" href="../">Mesma Fábrica</a><a href="../">Procurar outra marca</a></div></header>
 <main>
-<section class="frente curta"><div class="miolo"><h1>Quem fabrica o que ${h(a)} ${pr2?'vendem':'vende'}</h1><p class="lead">${h(lead)}</p></div></section>
+<section class="frente curta"><div class="miolo"><h1>Quem fabrica o que ${h(a)} ${pr2?'vendem':'vende'}</h1><p class="lead">${h(lead)}</p>${nota?`<p class="lead menor">${h(nota)}</p>`:''}<p class="toques"><a href="https://wa.me/?text=${encodeURIComponent(`Quem fabrica o que ${a} ${pr2?'vendem':'vende'}, segundo os registros da Anatel: ${url}`)}" target="_blank" rel="noopener nofollow">Mandar no WhatsApp</a></p></div></section>
 ${bl?`<section class="romaneio"><div class="miolo">\n${bl}\n</div></section>`:''}
 <div class="onda"></div>
 <section class="lista"><div class="miolo"><h2>Outras marcas</h2><p class="toques">${vizinhas.map(b=>`<a href="${b}.html">${h(NOME.get(b))}</a>`).join('')}</p></div></section>
@@ -112,7 +112,7 @@ function inicio(I){
 <label for="q">Marca, modelo ou número da Anatel que vem no aparelho</label>
 <div class="campo"><input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" list="nomes" placeholder="Elgin ou ${I.ex}"><button>Procurar</button></div>
 <datalist id="nomes">${I.marcas.map(b=>`<option value="${h(NOME.get(b))}">`).join('')}</datalist>
-<p class="toques">${['kabum','wap','mondial','elgin','philco-britania'].filter(b=>I.todas.includes(b)).map(b=>`<a href="marca/${b}.html">${h(NOME.get(b))}</a>`).join('')}</p>
+<p class="toques">${['kabum','wap','aiwa','mondial','elgin','philco-britania'].filter(b=>I.todas.includes(b)).map(b=>`<a href="marca/${b}.html">${h(NOME.get(b))}</a>`).join('')}</p>
 </form>
 <div class="simbolos" aria-hidden="true">
 <svg viewBox="0 0 60 60" fill="none" stroke="currentColor" stroke-width="5"><path d="M18 46V16M8 26l10-11 10 11M42 46V16M32 26l10-11 10 11M4 54h52"/></svg>
