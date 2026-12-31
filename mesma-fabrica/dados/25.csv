@@ -120,7 +120,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 001542511470	20250214		Fn-Link Technology Limited	1	China	Transceptor de Radiação Restrita	E	20270131	DL-3307		0
 001552501914	20260831		ZTE Corporation	0	China	Transceptor para Estação Rádio Base	E	20280310	R9266 M1821		1
 001572516143	20250212		MicroTech Medical (Hangzhou) Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270127	G7-P02	Leitor Portátil Smart Medlevensohn - LPSM	0
-001582505520	20250128		Qingdao Hisense Communications Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270113	MWH519B		0
+001582505520	20250128		Qingdao Hisense Communications Co., Ltd.	1	China	Transceptor de Radiação Restrita	E	20270113	MWH519B		0
 001592510976	20250311		Wasion Group Limited	0	China	Transceptor de Radiação Restrita	E	20270108	MWOB2V1.0		0
 001602511765	20250218		Hangzhou Tuya Information Technology Co.,Ltd.	1	China	Transceptor de Radiação Restrita	E	20270205	WB2S, WB3S		0
 001612511765	20250218		Hangzhou Tuya Information Technology Co.,Ltd.	1	China	Transceptor de Radiação Restrita	E	20270205	TYWE2S		0

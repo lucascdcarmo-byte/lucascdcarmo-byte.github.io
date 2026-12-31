@@ -2560,7 +2560,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 119992006471	20260626		Shenzhen Kaifa Technology (Chengdu) Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20280617	MA408	Smart Water Meter	0
 120002006471	20260626		Shenzhen Kaifa Technology (Chengdu) Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20280617	RU66	Wireless Communication Module	0
 120012010944	20230920	jbl	Harman Da Amazonia Industria Eletronica E Particip	0	Brasil	Carregador Indutivo para Telefone Celular	E	20270918	VW WLC		1
-120022004646	20200828		Zhuhai Jieli Technology Co.,Ltd	0	China	Transceptor de Radiação Restrita	S	20220814	AC6926A	JL	0
+120022004646	20200828		Zhuhai Jieli Technology Co.,Ltd	1	China	Transceptor de Radiação Restrita	S	20220814	AC6926A	JL	0
 120032006178	20221010		iRobot Inc	0	Estados Unidos	Transceptor de Radiação Restrita	S	20260824	AXF-Y1		0
 120042012305	20210129		Shenzhen Dongzhou Technology Limited	0	China	Estação Terminal de Acesso	S	20210811	CS_905W_TX_2C_VL1.1	DP-001/TX2 4K, DP-002/TX3 MINI, DP-003/TX5 PRO, DP-004/TX6, DP-005/TX9 4K, DP-006/TX9 PRO 4K, DP-007/MXQ 4K, DP-008/MXQ PRO 4K	0
 120052012310	20200903		Shenzhen Yilongte Electronics Co.,Ltd	0	China	Carregador Indutivo para Telefone Celular	S	20230901	KTHWCH01		0
@@ -3107,7 +3107,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 141262006611	20201008		Shenzhen Ogemray Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20220922	GWF-5M02		0
 141272013358	20201013		Shenzhen Besiter Power Bank Co.,Ltd.	0	China	Acessório p/ Telefone Móvel Celular do tipo Bateria Auxiliar	S	20230925	BST-0102		0
 141282008504	20200922		Guangzhou V-Solution Telecommunication Technology CO., Ltd	0	China	ONT - Terminação de Rede Ótica	S	20210917	G/EPON ONU - HG323DAC-A, G/EPON ONU - HG323DAC-B, G/EPON ONU - HG323DAC-C, G/EPON ONU - HG323DAC-D, G/EPON ONU	HG323DAC-A, HG323DAC-B, HG323DAC-C, HG323DAC-D, V2802DAC-A, V2802DAC-B, V2802DAC-C, V2802DAC-D	0
-141292004646	20221010		Zhuhai Jieli Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20240918	AC6928A		0
+141292004646	20221010		Zhuhai Jieli Technology Co., Ltd.	1	China	Transceptor de Radiação Restrita	S	20240918	AC6928A		0
 141302005812	20260601		SBO Hearing A/S	0	Dinamarca	Equipamento de Radiocomunicação de Radiação Restrita	E	20280922	Cros	Oticon Cros	0
 141312008504	20200922		Guangzhou V-Solution Telecommunication Technology CO., Ltd	0	China	ONT - Terminação de Rede Ótica	S	20210917	V2801SG-A, V2801SG-B, V2801SG-C		0
 141322013263	20201221		COLOP Digital GmbH	0	Áustria	Transceptor de Radiação Restrita	S	20221215	CODI Standard 1.0	COLOP e-mark	0

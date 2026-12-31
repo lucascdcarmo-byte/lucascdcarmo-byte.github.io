@@ -930,7 +930,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 014041602824	20161101		Invengo Information Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20180927	XC-1003	XC-1003	0
 014051608356	20240502		Ubiquiti Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20260426	UAP-AC-LITE	UAP-AC-LITE	0
 014061601931	20200602		D-Link Corporation	0	Taiwan	Transceptor de Radiação Restrita	S	20220701	DAP-2230		0
-014071604646	20180327		Zhuhai Jieli Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20200330	AC4601		0
+014071604646	20180327		Zhuhai Jieli Technology Co., Ltd.	1	China	Transceptor de Radiação Restrita	S	20200330	AC4601		0
 014081605950	20160704		Sagemcom SAS	0	França	Equipamento Terminal de Usuário de TV por Assinatura	S	20170609	DGCI384 UHD NET	DGCI384 UHD NET	1
 014091608356	20240422		Ubiquiti Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20260425	UAP-AC-LR	Unifi AP AC LR	0
 014101601795	20200602		Mobix Wireless Solutions Ltd	0	Israel	Equipamento de Radiocomunicação de Radiação Restrita	S	20220331	H-200		0

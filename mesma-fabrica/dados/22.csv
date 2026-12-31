@@ -523,7 +523,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 022852203589	20220506	positivo	Positivo Tecnologia S.A.	0	Brasil	Telefone Móvel Celular	S	20240420	X6815B	ZERO 5G	1
 022862211325	20240723		Fujian Newland Payment Technology Co.,Ltd.	0	China	Estação Terminal de Acesso	S	20260425	SP630 Pro		0
 022872211325	20260323		Fujian Newland Payment Technology Co.,Ltd.	0	China	Estação Terminal de Acesso	E	20280426	ME60		0
-022882205520	20261208		Qingdao Hisense Communications Co., Ltd.	0		Transceptor de Radiação Restrita	E	20280211	MW510		0
+022882205520	20261208		Qingdao Hisense Communications Co., Ltd.	1		Transceptor de Radiação Restrita	E	20280211	MW510		0
 022892201647	20230301		ZTE Corporation	0	China	Estação Terminal de Acesso	S	20240824	MF971R	MF971L	1
 022902207356	20260512		Sennheiser electronic SE & Co. KG	0	Alemanha	Sistemas de Transmissão de Áudio, Vídeo	E	20280223	XSW IEM SR		0
 022912210116	20220324		Hui Zhou Gaoshengda Technology Co.,LTD	1	China	Transceptor de Radiação Restrita	S	20240211	WKC12R2501		0
@@ -2298,7 +2298,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 097542211568	20241010		Sungrow Power Supply Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20260627	WiMeter-T	Wireless Meter	1
 097552201350	20220705		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor para Estação Rádio Base	S	20250627	AWHQQ		1
 097562203445	20240708		Lego System A/S	0	Dinamarca	Transceptor de Radiação Restrita	S	20260622	LEAF No.3		0
-097572211213	20221008	kabum	Beken Corporation	0	China	Sistemas de Identificação por Radiofrequências	S	20240815	BK3435Q	Fechadura Digital KaBuM! Smart 500	0
+097572211213	20221008	kabum	Beken Corporation	1	China	Sistemas de Identificação por Radiofrequências	S	20240815	BK3435Q	Fechadura Digital KaBuM! Smart 500	0
 097582201350	20230216		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor para Estação Rádio Base	E	20280707	AZHN		1
 097592201350	20220721		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor para Estação Rádio Base	E	20280627	AWHQC		1
 097602201086	20220728		Cisco Systems, Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E	20280622	N35-T-48X	NEXUS 3550-T	0
@@ -4193,7 +4193,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 167612215117	20221014		Yiwu Hui Shuo Import E Export Co.Ltd	0	China	Transceptor de Radiação Restrita	S	20241013	HY-1188, HY-1189		0
 167632212261	20240726	multilaser	SZ DJI Osmo Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20261207	P20M		0
 167662205925	20260827		S&C Electric Company	0	Estados Unidos	Transceptor de Radiação Restrita	E	20281031	TSII-CONTRL5, TSII-CONTRL6	TripSaver II cutout-mounted recloser Controller	1
-167682205520	20250910		Qingdao Hisense Communications Co., Ltd.	0	China	Transceptor de Radiação Restrita	C	20250817	AEH-W0G2		0
+167682205520	20250910		Qingdao Hisense Communications Co., Ltd.	1	China	Transceptor de Radiação Restrita	C	20250817	AEH-W0G2		0
 167712212947	20260903		Julius Blum GmbH	0	Áustria	Transceptor de Radiação Restrita	E	20281118	23.A001		0
 167722214195	20250424		Guangxi KHT Electronic Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20261013	WS-887, XDG-321, XDG-322, XDG-323, XDG-324, XDG-887		0
 167732215206	20221021		Termoplex Tecnologia da Informacao Ltda	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	S	20241010	CCLRTTL-USBB/85176248		1
@@ -4651,7 +4651,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 196932215167	20261207		Guangdong Cvasun New Energy Technology Co, Ltd.	0		Acessório p/ Telefone Móvel Celular do tipo Bateria Auxiliar	E	20281112	YD-21		0
 196942214053	20260422		Hi-Target Surveying Instrument Co., Ltd.	0	China	Transceptor Portátil	E	20281206	V200		0
 196952203372	20230420		DongGuan Hele Electronics Co.,Ltd.	0	China	Transceptor de Radiação Restrita	S	20250224	GM-PRO	GAME PRO 8, GAME PRO 9	0
-196962205520	20241230		Qingdao Hisense Communications Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270118	MW604		0
+196962205520	20241230		Qingdao Hisense Communications Co., Ltd.	1	China	Transceptor de Radiação Restrita	E	20270118	MW604		0
 196972214108	20221125		Fujian Baofeng Electronic Co., Ltd.	0	China	Equipamento de Radiocomunicação de Uso Geral	S	20241027	BF-666S, BF-777S, BF-888 Plus, BF-888S	BF-666S, BF-777S, BF-888 Plus, BF-888S	0
 196982214050	20250305		Dongguan Jing Shun Yuan Electronic Technology Co. Ltd	0	China	Carregador para Telefone Celular	S	20261130	CRG-100, HS-500	CRG-100 C, CRG-100 V, CRG-100 i, HS-500 C, HS-500 V, HS-500 i	0
 196992214108	20221125		Fujian Baofeng Electronic Co., Ltd.	0	China	Equipamento de Radiocomunicação de Uso Geral	S	20241027	BF-666S, BF-777S, BF-888 Plus, BF-888S	BF-666S, BF-777S, BF-888 Plus, BF-888S	0
@@ -4738,7 +4738,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 200382212217	20230109		Aptiv Electrical Centers (Shanghai) Co.,Ltd	0	China	Carregador para Telefone Celular	E	20270104	Dual USB Type A Charger	280230033R, 33352432	0
 200402214259	20221202		Shenzhen DiZhiXin Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20241121	LY-ZJT		0
 200412214259	20221202		Shenzhen DiZhiXin Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20241121	B06		0
-200422204646	20250115	mondial	Zhuhai Jieli Technology Co., LTD	0	China	Transceptor de Radiação Restrita	S	20261121	AWS-EB-02-B		0
+200422204646	20250115	mondial	Zhuhai Jieli Technology Co., LTD	1	China	Transceptor de Radiação Restrita	S	20261121	AWS-EB-02-B		0
 200452214418	20221209		Wuhua County Huacheng Yingtong Electronics Factory	0	China	Carregador para Telefone Celular	S	20241121	HS-CH013	HS-CH013-C, HS-CH013-V8	0
 200462214991	20221221		Dongguan Meisen Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20241206	Smartwatch MS40	I 15.0	0
 200472210859	20261124		PerfectVision Manufacturing, Inc.	0	Estados Unidos	Cabo Coaxial	E	20290829	PV500F4RM, PV500FRM		0

@@ -387,7 +387,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 023952311337	20250220		EGICON S.r.l.	0	Itália	Sistemas de Identificação por Radiofrequências	S	20250722	RTADE001		0
 023972313887	20230206		Shenzhen Jinhewang Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20250202	MS-1762BT, MS-1763BT		0
 023992311211	20230206		Yiwu Luckarm Technology Co., Ltd	0	China	Dispositivo de Operação Periódica	E	20270125	CM004-E		0
-024002304646	20230206		Zhuhai Jieli Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270202	JL BP09715-26CB		0
+024002304646	20230206		Zhuhai Jieli Technology Co., Ltd.	1	China	Transceptor de Radiação Restrita	E	20270202	JL BP09715-26CB		0
 024012313673	20230213		Hyperice, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20250201	31020 001-00	Vyper Go	0
 024032315489	20230206		Servision Ltd	0	Israel	Transceptor de Radiação Restrita	S	20250201	BLOKI	BLOKI – CHIP- ANTI FURTO	0
 024052313889	20230323		Huizhou Shengdongshi Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20250323	HZ-T9		0
@@ -845,7 +845,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 040382311923	20260303		Celestica Technology Consultancy (Shanghai) Co.	0	China	Equipamento de Rede de Dados	E	20290312	BRIXIA		0
 040572314043	20230313		Insight SiP	0	França	Transceptor de Radiação Restrita	S	20250312	ISP1807		0
 040682313469	20230418		SpotterRF LLC	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	S	20250227	CK20, CK40		0
-040692305520	20250910		Qingdao Hisense Communications Co., Ltd.	0	China	Transceptor de Radiação Restrita	C	20250817	AEH-W4G2		0
+040692305520	20250910		Qingdao Hisense Communications Co., Ltd.	1	China	Transceptor de Radiação Restrita	C	20250817	AEH-W4G2		0
 040942314059	20260413		Guangdong Openmind Precision Co., Ltd.	0	China	Equipamento de Radiocomunicação de Radiação Restrita	E	20270306	1692T	CP177302	0
 040952314059	20260819		Guangdong Openmind Precision Co., Ltd.	0	China	Equipamento de Radiocomunicação de Radiação Restrita	E	20270306	YX-4T152-3	CP089261, CP107284, CP119806, CP123513, CP127659, CP134778, CP137442, CP142135	0
 040962314273	20230302	lehmox	Zhejiang Qiaotai Electronic Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20250301	LEY-94		0
@@ -1367,7 +1367,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 061802303473	20251022		SHURE Incorporated	0	Estados Unidos	Microfone sem Fio	E	20270330	ULXD8 L50, ULXD8W L50		0
 061852313944	20250930	lehmox	Guangzhou Backwin Technology Co., Limited	0	China	Transceptor de Radiação Restrita	E	20270330	LEF-AIR2, LEF-AIR7, LEF-AP08, LEF-AP10, LEF-AP13, LEF-AP15		0
 061862302925	20230624		COMMSCOPE Inc. Of North Carolina	0	Estados Unidos	Cabo de Fibras Ópticas	E	20290327	COA-MM50-MF-16-COR, COA-MM50-MF-16-COR+LSZH		1
-061872305520	20230331		Qingdao Hisense Communications Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20250328	MWH409S		0
+061872305520	20230331		Qingdao Hisense Communications Co., Ltd.	1	China	Transceptor de Radiação Restrita	S	20250328	MWH409S		0
 061882302925	20230404		COMMSCOPE Inc. Of North Carolina	0	Estados Unidos	Cabo de Fibras Ópticas	E	20290327	COA-MM50-BF-15-COP, COA-MM50-BF-15-LSZH		1
 061892313887	20250127	kapbom	Shenzhen Jinhewang Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20270330	KA-8963, KA-8965, KA-8966, KA-8968, SY-8963, SY-8965		0
 061902304540	20230718		Toshiba Tec Corporation	0	Japão	Transceptor de Radiação Restrita	S	20250713	BV410T-GS02-QM-S, BV410T-TS02-QM-S, BV420T-GS02-QM-S, BV420T-TS02- QM-S		0
@@ -3305,7 +3305,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 136342301796	20230804		Wacom Co., Ltd.	0	Japão	Transceptor de Radiação Restrita	E	20270724	CTC6110WL		0
 136352314072	20230828		Zhendingyun Intelligent Technology (Shenzhen) Co.	0	China	Transceptor de Radiação Restrita	S	20250816	AP-09	9 PRO ULTRA, FKY, MA02, WATCH 8 PRO	0
 136372313927	20230811		Shenzhen Rongke Shengshi Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20250724	YX-P01		0
-136382313976	20230810		Shenzhen Bluetrum Technology CO., Ltd	0	China	Transceptor de Radiação Restrita	E	20270724	AWN51NX 01		0
+136382313976	20230810		Shenzhen Bluetrum Technology CO., Ltd	1	China	Transceptor de Radiação Restrita	E	20270724	AWN51NX 01		0
 136392310561	20230810		Shenzhen Kingboard Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20250724	KTF-1421		0
 138252302432	20261126		Hewlett Packard Enterprise	0	Estados Unidos	Equipamento de Rede de Dados	E	20290728	RSVLC-2202		1
 138272308441	20230807		GoPro, Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20250721	CPKG1		0

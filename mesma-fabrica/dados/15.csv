@@ -3297,7 +3297,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 045741505835	20170109		Screen Service Do Brasil Indústria E Comércio De Produtos Eletrônicos Ltda	0	Brasil	Transmissor de Televisão Digital Terrestre	S	20171202	SDT101UB HE, SDT200UB HE, SDT500UB HE	SDT101UB HE, SDT200UB HE, SDT500UB HE	1
 045751507968	20180809		Quectel Wireless Solutions Co., Ltd	1	China	Estação Terminal de Acesso	S	20181126	UG96		0
 045761504390	20160118	sony	Sony Corporation	0	Japão	Acessório p/ Telefone Móvel Celular do tipo Bateria Auxiliar	S	20180114	CP-S20	CP-S20	1
-045771504646	20151223		Zhuhai Jieli Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20171029	PK-500	PK-500	0
+045771504646	20151223		Zhuhai Jieli Technology Co., Ltd.	1	China	Transceptor de Radiação Restrita	S	20171029	PK-500	PK-500	0
 045781503177	20180314		TP-LINK Technologies Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20200129	TL-WA901ND		0
 045791501967	20171013		Maxtrack Industrial Ltda.	0	Brasil	Estação Terminal de Acesso	S	20181125	MXT-130, MXT-160, MXT-162		1
 045811502096	20240306		JVCKenwood Corporation	0	Japão	Transceptor Troncalizado - Móvel	S	20251209	NX-5700-K, NX-5700S-K		0

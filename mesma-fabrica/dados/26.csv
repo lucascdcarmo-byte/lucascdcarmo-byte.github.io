@@ -5802,7 +5802,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 076572619419	20260916		Gettop Acoustic Co., Ltd.	0	China	Carregador para Telefone Celular	E	20280819	6608120041		0
 076582611928	20260908		Sichuan AI-LINK Technology CO., LTD	1	China	Transceptor de Radiação Restrita	E	20280813	WF8255-U1		0
 076592619139	20260925		Quectel Iot Technologies Pte. Ltd	1	Singapura	Estação Terminal de Acesso	E	20280828	PR12GN	Vehicle Mount Computer	1
-076612619422	20260917		Zhuhai Jieli Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20280827	JL7018M		0
+076612619422	20260917		Zhuhai Jieli Technology Co., Ltd	1	China	Transceptor de Radiação Restrita	E	20280827	JL7018M		0
 076622601086	20260902		Cisco Systems, Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E	20290811	C8231-E-G2, C8235-E-G2		0
 076632611044	20261211		Guangzhou Wesdar Electronic Technology Co., Ltd.	0		Carregador Indutivo para Telefone Celular	E	20280814	WLX-X9A J-21 J-27	WLX-818C J-01 J-09	0
 076642619400	20260909		AMPAK Technology Inc.	1	Taiwan	Transceptor de Radiação Restrita	E	20280817	AP6212		0
@@ -5975,7 +5975,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 079362618516	20260911		LAP GmbH Laser Applikationen	0	Alemanha	Transceptor de Radiação Restrita	E	20280630	CARINAnav (E)		0
 079372614218	20260924		Shenzhen ZONSAN Innovation Technology Co., Ltd.	0	China	Carregador para Telefone Celular	E	20280820	CA-16	CARREGADOR USB 18W USB-C 20W	0
 079382616976	20260826		Zhuhai Hengmao Electronic Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20280820	T4B-N, T4D, T8 MAX		0
-079392619422	20260909		Zhuhai Jieli Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20280806	TC-1800DSP	Tourcab 1800 DSP	0
+079392619422	20260909		Zhuhai Jieli Technology Co., Ltd	1	China	Transceptor de Radiação Restrita	E	20280806	TC-1800DSP	Tourcab 1800 DSP	0
 079402619446	20261218		Inalfa Autonomous Connected Mobility Solution (Beijing) Co., Ltd.	0		Estação Terminal de Acesso	E	20281110	ACM-P-TU4-E100		0
 079412617997	20260909		Aroma Technology Co., Limited	0	China	Transceptor de Radiação Restrita	E	20280820	AG-1ON		0
 079452608616	20261005		Shenzhen Minew Technologies Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20280825	ESP-32U	7908261063488, HS-BL200BT	0
@@ -6134,7 +6134,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 081792609694	20260917		Orbe Do Brasil Acessorios Automotivos Ltda	0	Brasil	Transceptor de Radiação Restrita	E	20280827	MEDIA UNIT - OR5757	MEDIA UNIT	1
 081802619485	20261221	knup	LiveBest Intelligent Technology Co.,Ltd	0		Transceptor de Radiação Restrita	E	20281027	KP-ZN01		0
 081812611873	20261016		Dellking Industrial Co., Ltd.	0		Transceptor de Radiação Restrita	E	20280914	R18		0
-081832619422	20260928		Zhuhai Jieli Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20280828	AC6925		0
+081832619422	20260928		Zhuhai Jieli Technology Co., Ltd	1	China	Transceptor de Radiação Restrita	E	20280828	AC6925		0
 081852619484	20260925		Research Instruments Limited	0	Reino Unido	Sistemas de Identificação por Radiofrequências	E	20280827	RI Witness Embryology Heated Plate		0
 081862619484	20260925		Research Instruments Limited	0	Reino Unido	Sistemas de Identificação por Radiofrequências	E	20280827	RI Witness Sperm Prep Reader		0
 081872619484	20260925		Research Instruments Limited	0	Reino Unido	Sistemas de Identificação por Radiofrequências	E	20280827	RI Witness Card Reader		0
@@ -6609,7 +6609,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 096902611765	20261201		Hangzhou Tuya Information Technology Co.,Ltd.	1		Transceptor de Radiação Restrita	E	20280917	WBR3		0
 096952617896	20261117		Luxottica Group S.P.A	0		Transceptor de Radiação Restrita	E	20280930	AAW0003EL		0
 097052601086	20261124		Cisco Systems, Inc.	0		Transceptor de Radiação Restrita	E	20281001	CW9177D, CW9177E, CW9177I		0
-097122619422	20261124		Zhuhai Jieli Technology Co., Ltd	0		Transceptor de Radiação Restrita	E	20281007	AC6965A		0
+097122619422	20261124		Zhuhai Jieli Technology Co., Ltd	1		Transceptor de Radiação Restrita	E	20281007	AC6965A		0
 097172611753	20261201		Zhejiang Dahua Vision Technology Co., Ltd.	0		Transceptor de Radiação Restrita	E	20281028	DH-EAP6230-C		0
 097252608867	20261214		Fortinet, Inc.	0		Equipamento de Rede de Dados	E	20290930	FG-50G-SFP-POE, FG-51G-SFP-POE		1
 097652603057	20261123		Orica Digital Canada Inc.	0		Transceptor de Radiação Restrita	E	20280430	ADL2168	Affinity Data Logger	0
@@ -7417,5 +7417,5 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 968812616721	20261223		Wuhan Jingchen Intelligent Identif Tech Co., Ltd.	0		Transceptor de Radiação Restrita	E	20281116	NIIMBOT A1		0
 968842614448	20261223		Tebe Comercio de Sensores Ltda	0		Transceptor de Radiação Restrita	E	20281116	T01-TF		1
 969062615652	20261223		Autel Robotics Co., Ltd.	0		Transceptor de Radiação Restrita	E	20281109	MDXM		0
-969102605520	20261223	mondial	Qingdao Hisense Communications Co., Ltd.	0		Transceptor de Radiação Restrita	E	20281019	MWH412B	MWH412B	0
+969102605520	20261223	mondial	Qingdao Hisense Communications Co., Ltd.	1		Transceptor de Radiação Restrita	E	20281019	MWH412B	MWH412B	0
 969122614503	20261224		Hangzhou Microimage Software Co., Ltd	0		Transceptor de Radiação Restrita	E	20281117	AI56, AI56L		0

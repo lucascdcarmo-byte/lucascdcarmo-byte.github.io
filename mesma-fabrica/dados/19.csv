@@ -209,7 +209,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 008471903111	20220610	multilaser	Grupo Multilaser S.A.	0	Brasil	Telefone Móvel Celular	S	20240508	S091	VITA 3G	1
 008541905697	20190228		Synergy Tecnologia Em Sistemas Ltda	0	Brasil	Sistemas de Identificação por Radiofrequências	S	20230125	Identix EZR2500	Identix	1
 008831912039	20261203	hp	HP Information Technology R&D (Shanghai) Co., Ltd	0	China	Equipamento de Fac-Símile	E	20280311	SHNGC-1801-00, SHNGC-1801-02		1
-008851904646	20190628		Zhuhai Jieli Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20210531	AC6901		0
+008851904646	20190628		Zhuhai Jieli Technology Co., Ltd.	1	China	Transceptor de Radiação Restrita	S	20210531	AC6901		0
 008861900953	20200217	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Telefone Móvel Celular	S	20210219	SM-M205M/DS	Galaxy M20	1
 008871900953	20200602	samsung	Samsung Electronics Co Ltd.	0	Coreia do Sul	Equipamento de Radiocomunicação de Radiação Restrita	S	20210206	SM-M305M/DS	Galaxy M30	1
 008891912005	20190619		Dongguan Tw-Scie Co., Ltd	0	China	Cabo Auto-sustentado de Fibras Ópticas - Drop Óptico	S	20230218	CFOAC-BLI A/B-CM-02-CO-COG		0
@@ -1065,7 +1065,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 033401904952	20250725	samsung	Dong Yang E&P, Inc	0	Coreia do Sul	Carregador para Telefone Celular	E	20280425	EP-TA200I		0
 033431907444	20190614		Aerohive Networks Inc.	0	Estados Unidos	Transceptor de Radiação Restrita	S	20210424	AP650, AP650X		0
 033441911868	20230817		i.safe MOBILE GmbH	0	Alemanha	Transceptor de Radiação Restrita	S	20250424	T1100S		0
-033451911213	20190524		Beken Corporation	0	China	Transceptor de Radiação Restrita	S	20210424	BK 2535	AP-1560	0
+033451911213	20190524		Beken Corporation	1	China	Transceptor de Radiação Restrita	S	20210424	BK 2535	AP-1560	0
 033511903785	20190625	hp	Primax Electronics Ltd.	0	Taiwan	Equipamento de Radiocomunicação de Radiação Restrita	S	20210531	HSA-P007M	HP Bluetooth Mouse 250, HP Dual Mode Mouse 300	0
 033521901003	20190906	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Bateria de Lítio utilizada em Telefone Celular	S	20210522	BL-T45		1
 033531901003	20190904	lg	Lg Electronics Do Brasil Ltda	0	Brasil	Bateria de Lítio utilizada em Telefone Celular	S	20210506	BL-T45		1
@@ -2110,7 +2110,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 058281903111	20200407	multilaser	Grupo Multilaser S.A.	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	S	20240131	TC244	TC245, TC246	1
 058291903111	20200303	multilaser	Grupo Multilaser S.A.	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	S	20240131	MO284		1
 058301903111	20230406	multilaser	Grupo Multilaser S.A.	0	Brasil	Telefone Móvel Celular	S	20240130	S120	Vita IV	1
-058311911213	20190917		Beken Corporation	0	China	Transceptor de Radiação Restrita	S	20210812	BL-R7601MU3 V1.0		0
+058311911213	20190917		Beken Corporation	1	China	Transceptor de Radiação Restrita	S	20210812	BL-R7601MU3 V1.0		0
 058321910053	20191016		Riverbed Technology Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		DTAIA		0
 058331910053	20191016		Riverbed Technology Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		1UAPA		0
 058451911765	20210813		Hangzhou Tuya Information Technology Co.,Ltd.	1	China	Transceptor de Radiação Restrita	S	20250809	TYWE1S		0

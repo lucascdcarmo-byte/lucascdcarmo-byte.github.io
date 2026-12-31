@@ -3317,7 +3317,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 041921403257	20150227		Huawei Technologies Co. Ltd	0	China	Antena Ponto a Ponto	S	20170209	A07D06HS, A07D09HS, A07D12HS, A07D18HS, A07D24HS, A07D30HS	A07D06HS, A07D09HS, A07D12HS, A07D18HS, A07D24HS, A07D30HS	1
 041931403257	20150227		Huawei Technologies Co. Ltd	0	China	Antena Ponto a Ponto	S	20170209	A07S06HAC, A07S09HAC, A07S12HAC, A07S18HAC	A07S06HAC, A07S09HAC, A07S12HAC, A07S18HAC	1
 042001405069	20190916		Ritron, Inc.	0	Estados Unidos	Transceptor Móvel	S	20201124	DTX-145OBN5E		0
-042031405520	20150129		Qingdao Hisense Communications Co., Ltd.	0	China	Telefone Móvel Celular	S	20170105	U971	U971	0
+042031405520	20150129		Qingdao Hisense Communications Co., Ltd.	1	China	Telefone Móvel Celular	S	20170105	U971	U971	0
 042041405570	20150120		Eleven Product Development, Inc	0	Estados Unidos	Transceptor de Radiação Restrita	S	20161216	KA20	KA20	0
 042061408328	20150323		SMS Audio, LLC	0	Estados Unidos	Transceptor de Radiação Restrita	S	20161125	SMS-BTWS	SMS-BTWS	0
 042071403133	20150115		Parrot Faurecia Automotive	0	França	Transceptor de Radiação Restrita	S	20161215	Asteroid Smart	Asteroid Smart	0

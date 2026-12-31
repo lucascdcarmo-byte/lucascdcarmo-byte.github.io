@@ -717,7 +717,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 019611810914	20250127		Eos Positioning Systems, Inc	0	Canadá	Transceptor de Radiação Restrita	S	20260813	Arrow 100+ GNSS, Arrow Gold GNSS		0
 019621801086	20261204		Cisco Systems, Inc.	0	Estados Unidos	Estação Terminal de Acesso	E	20280424	Cisco 1100 Series Integrated Services Routers		0
 019631805882	20180419		Sensitech Inc.	0	Estados Unidos	Estação Terminal de Acesso	S	20190301	T11012610, T11012690	TempTale GEO Eagle, VizComm View TempTale GEO Eagle Extended	0
-019641811213	20180703		Beken Corporation	0	China	Transceptor de Radiação Restrita	S	20200425	BK 2452		0
+019641811213	20180703		Beken Corporation	1	China	Transceptor de Radiação Restrita	S	20200425	BK 2452		0
 019661806024	20180731		GuangDong Qunxing Toys Joint-stock Co., Ltd.	0	China	Equipamento de Radiocomunicação de Radiação Restrita	S	20200320	SY-1609T		0
 019671806024	20180731		GuangDong Qunxing Toys Joint-stock Co., Ltd.	0	China	Equipamento de Radiocomunicação de Radiação Restrita	S	20200320	YY-014T		0
 019691806108	20180419		Embisphere	0	França	Transceptor de Radiação Restrita	S	20200315	EMBIPOS		0
@@ -1354,7 +1354,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 036131809710	20180726		Communications & Power Industries Canada Inc.	0	Canadá	Amplificador de Potência RF para Estação Terrena	S	20230525	VZU6994AD		0
 036241801693	20190327		Pst Eletronica Ltda.	0	Brasil	Transceptor de Radiação Restrita	S	20210312	SP4340BT		1
 036251803111	20181003	multilaser	Grupo Multilaser S.A.	0	Brasil	Transceptor de Radiação Restrita	S	20200824	POP BT	POP BT	1
-036281804646	20180925	philco-britania	Zhuhai Jieli Technology Co.,Ltd	0	China	Transceptor de Radiação Restrita	S	20220814	AC6901A	AC6901A	0
+036281804646	20180925	philco-britania	Zhuhai Jieli Technology Co.,Ltd	1	China	Transceptor de Radiação Restrita	S	20220814	AC6901A	AC6901A	0
 036291811178	20180620		SM Optics S.r.l.	0	Itália	Equipamento para Interconexão de Redes	E		LM1-H		0
 036301803111	20181002	multilaser	Grupo Multilaser S.A.	0	Brasil	Transceptor de Radiação Restrita	S	20200827	PRIME BT		1
 036331802220	20260911		Fibracem Teleinformatica Ltda.	0	Brasil	Cabo Auto-sustentado de Fibras Ópticas - Drop Óptico	E	20280719	DROP-F8-FIT-SM XF COG, DROP-F8-FIT-SM XF LSZH	Cabo Óptico Drop F8-SM-FIT-XF, DROP F8 DIELÉTRICO	1
@@ -2292,7 +2292,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 057101807612	20230811		Audio Service GmbH	0	Alemanha	Equipamento de Radiocomunicação de Radiação Restrita	E	20260926	AD5 CIC 120, AD5 CIC 160, AD5 CIC 40, AD5 CIC 60, AD5 CIC 80, AD5 ITC-D 120		0
 057181808863	20181022		Casio Computer Co. Ltd.	0	Japão	Transceptor de Radiação Restrita	S	20200823	GPW-2000		0
 057191804573	20181119		Tacom Projetos De Bilhetagem Inteligente Ltda	0	Brasil	Transceptor de Radiação Restrita	S	20200917	UPEX-V4000, UPEX-V4000/DVR		1
-057201811213	20190228		Beken Corporation	0	China	Transceptor de Radiação Restrita	S	20210120	BK 2535		0
+057201811213	20190228		Beken Corporation	1	China	Transceptor de Radiação Restrita	S	20210120	BK 2535		0
 057211811624	20190301		Shenzhen Duoyi Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20210120	KA8 V108		0
 057221809681	20190108		Acer Incorporated	0	Taiwan	Transceptor de Radiação Restrita	S	20200822	AMR814	Dongle AMR814, Mouse AMR814	0
 057381808867	20181023		Fortinet, Inc.	0	Estados Unidos	Equipamento de Rede de Dados	E		FG-1000D	FortiGate 1000D	0

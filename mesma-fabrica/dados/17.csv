@@ -3014,7 +3014,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 087181707256	20180131		Panasonic Manufacturing U.K. Ltd.	0	Reino Unido	Transceptor de Radiação Restrita	S	20191219	FZ-M1		0
 087191710992	20200324		CSG Science&Technology Co., Ltd. Hefei	0	China	Transceptor Digital	S	20211221	SMART HP IP RADIO 4,5 GHz		0
 087201703930	20171228		Fujian LANDI Commercial Equipment Co., Ltd.	0	China	Estação Terminal de Acesso	S	20181219	APOS A8	APOS A8	0
-087231704646	20180208		Zhuhai Jieli Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20191220	AC6905B	AC6905B	0
+087231704646	20180208		Zhuhai Jieli Technology Co., Ltd.	1	China	Transceptor de Radiação Restrita	S	20191220	AC6905B	AC6905B	0
 087241702585	20190314	hp	HP Inc	0	Estados Unidos	Equipamento de Fac-Símile	S	20200117	BOISB-1606-03, BOISB-1606-04		1
 087251710624	20191014		Solidmation S.A.	0	Argentina	Transceptor de Radiação Restrita	S	20231219	UDIN-4202	UDIN-4202	0
 087261701699	20251203		Motorola Solutions, Inc.	0	Estados Unidos	Transceptor Troncalizado - Portátil	E	20271220	LAH88JCD9SA2AN	SL500e	1
