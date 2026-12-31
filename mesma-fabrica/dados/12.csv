@@ -933,7 +933,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 010641204712	20120523		KYE Systems Corp.	0	Taiwan	Equipamento de Radiocomunicação de Radiação Restrita	S	20160412	GK-100012/R	GK-100012/R	0
 010651204372	20120413	samsung	Salcomp Plc	0	Finlândia	Carregador para Telefone Celular	S	20150402	ETA3S31BBB	ETA3S31BBB	0
 010661204712	20120523		KYE Systems Corp.	0	Taiwan	Equipamento de Radiocomunicação de Radiação Restrita	S	20160412	GK-100012/K	GK-100012/K	0
-010671207876	20261117		Illumina, Inc.	0		Sistemas de Identificação por Radiofrequências	E	20280329	MiSeq, MiSeqDx, MiSeqFGx		1
+010671207876	20261117		Illumina, Inc.	0		Sistemas de Identificação por Radiofrequências	R	20300330	MiSeq, MiSeqDx, MiSeqFGx		1
 010681201882	20120424		Ericsson Telecomunicações S.A.	0	Brasil	Transceptor Digital	S	20160402	MINI-LINK PT 2010 18 GHz	MINI-LINK PT 2010 18 GHz	1
 010691207879	20121114		Proaudio Electronics Co., Ltd.	0	China	Microfone sem Fio	S	20180327	WH116	WH116	0
 010701204712	20120523		KYE Systems Corp.	0	Taiwan	Equipamento de Radiocomunicação de Radiação Restrita	S	20160412	GK-100012/T	GK-100012/T	0

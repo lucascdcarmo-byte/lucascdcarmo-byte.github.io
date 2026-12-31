@@ -2681,7 +2681,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 032821000905	20110207		Lutron Electronics Co., Inc.	0	Estados Unidos	Dispositivo de Operação Periódica	S	20121220	LRF2-OHLB-P, LRF2-OKLB-P, LRF2-OWLB-P	LRF2-OHLB-P, LRF2-OKLB-P, LRF2-OWLB-P	0
 032831000905	20181219		Lutron Electronics Co., Inc.	0	Estados Unidos	Dispositivo de Operação Periódica	S	20201215	HQRA-F6AN-DV, HQRD-F6AN-DV, MRF2-F6AN-DV, RRD-F6AN-DV	HomeWorks QS, Maestro Wireless, RadioRA2	0
 032841003371	20110131		Lea SAS	0	França	Filtro xDSL - Microfiltro Residencial	S	20131220	PMF600P-12	PMF600P-12	0
-032851000905	20241022		Lutron Electronics Co., Inc.	0	Estados Unidos	Dispositivo de Operação Periódica	S	20261213	HQRA-H, HQRA-HN, HQRD-H, HQRD-H3BRL, HQRD-H5BRL, HQRD-H6BRL		0
+032851000905	20261230		Lutron Electronics Co., Inc.	0		Dispositivo de Operação Periódica	E	20281213	HQRA-HN, HQRD-HN, RRD-HN		0
 032871006626	20110412		Ghl System Berhad	0	Malásia	Estação Terminal de Acesso	S	20111108	COMNEcT L-50	COMNEcT L-50	0
 032881006613	20110225		Rayyoung Electronic Ltd.	0	China	Microfone sem Fio	S	20121222	MCC-2200	MCC-2200	0
 032891006616	20110223		Huizhou Okkaido Eletronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20121222	ST-627	ST-627	0

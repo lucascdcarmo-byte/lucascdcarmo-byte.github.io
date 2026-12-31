@@ -1458,7 +1458,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 017611103132	20261227		Cablena do Brasil Ltda	0		Cabo de Fibras Ópticas	E	20291027	CFOA SM ARD S UB 72 NR		1
 017621100160	20120625	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Sistema de Telefone sem Cordão	S	20150412	TS 6130	TS 6130	1
 017631103132	20261227		Cablena do Brasil Ltda	0		Cabo de Fibras Ópticas	E	20291027	CFOA NZD ARD S UB 72 NR		1
-017641103132	20230602		Cablena Do Brasil Ltda	0	Brasil	Cabo de Fibras Ópticas	E	20261230	CFOA 36SM+36NZD ARD S UB 72 NR	CFOA 36SM+36NZD ARD S UB 72 NR	1
+017641103132	20230602		Cablena Do Brasil Ltda	0	Brasil	Cabo de Fibras Ópticas	S	20261230	CFOA 36SM+36NZD ARD S UB 72 NR	CFOA 36SM+36NZD ARD S UB 72 NR	1
 017651103132	20230621		Cablena Do Brasil Ltda	0	Brasil	Cabo de Fibras Ópticas	S	20260820	COA SM MF 16 COG	COA SM MF 16 COG	1
 017671103132	20230602		Cablena Do Brasil Ltda	0	Brasil	Cabo de Fibras Ópticas	S	20260820	COA MM MF 16 COG	COA MM MF 16 COG	1
 017681100160	20110819	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Transceptor de Radiação Restrita	S	20150719	WRH 241	WRH 241	1

@@ -9,7 +9,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 000112314308	20230116	intelbras	Guangzhou Shikun Electronics Co., Ltd	1	China	Transceptor de Radiação Restrita	S	20250105	SKI.WB800DU2.7		0
 000442314808	20230222		Logitech Europe S.A.	0	Suíça	Transceptor de Radiação Restrita	E	20270216	YR0091	Pebble Keys 2 K380S, Pebble Keys 2 K380S for Mac	1
 000452302149	20261203		AUMOVIO Germany GmbH	0		Sistemas de Identificação por Radiofrequências	E	20281223	HFM403		1
-000462313392	20230612		Xiamen Kehua Digital Energy Tech Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20261230	KC762A	WiFi Stick	0
+000462313392	20230612		Xiamen Kehua Digital Energy Tech Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20261230	KC762A	WiFi Stick	0
 000472307968	20230109		Quectel Wireless Solutions Co., Ltd	1	China	Estação Terminal de Acesso	S	20241230	EM06-E		1
 001222314986	20230329	bright	Huizhou Power 3 Electronical Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20250314	0404	MOUSE SEM FIO USB	0
 001232315335	20251022		Shenzhen Lsspower Technology Co., Ltd	0	China	Carregador Indutivo para Telefone Celular	E	20270113	PB10MAGBK, PB10MAGOW, PB10MAGSG		0
@@ -22,7 +22,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 001492313363	20230105		Zhongshan Dongsheng Xiexin Plastic Factory	0	China	Carregador Indutivo para Telefone Celular	S	20250103	YD15		0
 001502315167	20261207		Guangdong Cvasun New Energy Technology Co, Ltd.	0		Acessório p/ Telefone Móvel Celular do tipo Bateria Auxiliar	E	20290103	YD-30		0
 001512315321	20240718		BH EVS Co. ,Ltd.	0	Coreia do Sul	Carregador Indutivo para Telefone Celular	E	20270103	WCGMM00N3C8		0
-001522313873	20230109		Rolling Wireless S.a r.l.	0	Luxemburgo	Estação Terminal de Acesso	E	20261230	RL9428		0
+001522313873	20230109		Rolling Wireless S.a r.l.	0	Luxemburgo	Estação Terminal de Acesso	S	20261230	RL9428		0
 001532315321	20241227		BH EVS Co. ,Ltd.	0	Coreia do Sul	Carregador Indutivo para Telefone Celular	E	20270103	WCGMM00N3C7		0
 001542314998	20230414		Shenzhen Marvo Technology Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20250412	WK	Mouse sem fio recarregável bluetooth	0
 001682314986	20230329	bright	Huizhou Power 3 Electronical Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20250307	0053	Mouse sem Fio	0
@@ -1178,7 +1178,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 054452315613	20230721		Cellocator	0	Israel	Estação Terminal de Acesso	S	20250510	Celo-CANiQ LTE		0
 054472313887	20230320		Shenzhen Jinhewang Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20250318	ZQS1418		0
 054492314049	20230320		Shenzhen Quality of Life Technology Co,. LTD	0	China	Transceptor de Radiação Restrita	S	20250318	KTS-P3W		0
-054502313889	20250529		Huizhou Shengdongshi Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20270318	ms-s350L		0
+054502313889	20261230		Huizhou Shengdongshi Electronics Co., Ltd.	0		Transceptor de Radiação Restrita	E	20270318	MS-S350L, ms-s350L		0
 054522314325	20230320		Dongguan NYGACN Electronics Co., Ltd	0	China	Transceptor de Radiação Restrita	S	20250318	KTS-P4W		0
 054532312675	20230526		Xiamen INNOV Information Science & Technology Co.	0	China	Transceptor de Radiação Restrita	S	20250523	IVF-BU01		0
 054562310281	20230324		Rode Microphones	0	Austrália	Transceptor de Radiação Restrita	S	20250319	Wireless GO II Receiver	Wireless GO II	0
@@ -2633,7 +2633,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 111262313889	20230619		Huizhou Shengdongshi Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20250616	DL-GS38, WS-GS38		0
 111272303257	20261126		Huawei Technologies Co. Ltd	0	China	Equipamento de Rede de Dados	E	20290615	HUAWEI AntiDDoS1905, HiSecEngine USG6615F, HiSecEngine USG6625F, HiSecEngine USG6635F, HiSecEngine USG6655F, H		1
 111282314013	20230622		Hexinchuang Electronic Technology (Shenzhen) Co.	0	China	Transceptor de Radiação Restrita	S	20250618	IPC-i100	ABQ-A8, JTZ-160BW-3B	0
-111292304902	20230620		Hyundai Mobis Co., Ltd	0	Coreia do Sul	Estação Terminal de Acesso	E	20270615	UNIT ASSY-DCU-GEN2		0
+111292304902	20261230		Hyundai Mobis Co., Ltd	0		Estação Terminal de Acesso	E	20270615	UNIT ASSY-DCU-GEN2		0
 111302303237	20230624		Khomp Industria E Comercio Ltda.	0	Brasil	Estação Terminal de Acesso	E	20270616	ITS 402		1
 111322304444	20230824		Hangzhou Hikvision Digital Technology Co., Ltd.	0	China	Sistemas de Identificação por Radiofrequências	S	20250815	DS-KV9503-WBE1		0
 111332304444	20260129		Hangzhou Hikvision Digital Technology Co., Ltd.	0	China	Sistemas de Identificação por Radiofrequências	E	20271011	Acessus 4000F, DS-K1T673DX, DS-K1T673DX-BR, DS-K1T673DX-E1, GF5001		0
@@ -5091,7 +5091,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 208942301912	20261016		Flex Imp.export.ind.e Comer de Maquin.e Motores Ltda	0	Brasil	Estação Terminal de Acesso	E	20280413	BCMG718		1
 208952308993	20240119		Avidyne Corporation	0	Estados Unidos	Transceptor de Radiação Restrita	S	20251028	IFD410, IFD510, IFD545		0
 208962314185	20231114		Dongguan Chuangyi Electronic Technology Co., Ltd	0	China	Carregador para Telefone Celular	S	20251027	TT-3001	TT-3001CC, TT-3001CL	0
-209172312717	20261207		Zhejiang Hanxin Optoelectronic Corp. Ltd.	0	China	Cabo Auto-sustentado de Fibras Ópticas - Drop Óptico	E	20280130	CFOAC-BLI-A-CM-01-CO-LSZH		0
+209172312717	20261230		Zhejiang Hanxin Optoelectronic Corp. Ltd.	0		Cabo Auto-sustentado de Fibras Ópticas - Drop Óptico	E	20280130	CFOAC-BLI A-CM-01-CO-LSZH		0
 209182316124	20260911		YOFC Brasil Cabos e Soluções Ltda.	0	Brasil	Cabo Auto-sustentado de Fibras Ópticas - Drop Óptico	E	20271031	CFOAC-BLI A-CM-04F-AR-LSZH, CFOAC-BLI A-CM-04F-CO-LSZH		1
 209192312051	20251203		GoodWe Technologies Co., Ltd	0	China	Transceptor de Radiação Restrita	E	20280108	EzLogger3000C		0
 209202316124	20260911		YOFC Brasil Cabos e Soluções Ltda.	0	Brasil	Cabo Auto-sustentado de Fibras Ópticas - Drop Óptico	E	20271031	CFOAC-BLI A/B-AS80-UT-S-12FO-LSZH, CFOAC-BLI A/B-AS80-UT-S-12FO-NR	DROP ÓPTICO CFOAC-UT	1

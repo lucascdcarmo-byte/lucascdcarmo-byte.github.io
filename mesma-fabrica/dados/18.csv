@@ -2119,7 +2119,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 052891801568	20230622		Sierra Wireless, Inc	0	Canadá	Estação Terminal de Acesso	S	20250809	WP7609		1
 052901811575	20180919		Changzhou CO-NET Electronic Technology Co., Ltd	0	China	Acoplador / Divisor Óptico Passivo (Splitter)	E		1x16, 1x2, 1x32, 1x4, 1x64, 1x8		0
 052921806353	20221017		Continental Automotive Technologies GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	S	20241010	17101010		0
-052931806353	20240722		Continental Automotive Technologies GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	S	20261009	17101043		0
+052931806353	20261230		AUMOVIO Germany GmbH	0		Sistemas de Identificação por Radiofrequências	E	20281009	17101043		0
 052951803667	20220928		Polar Electro Oy	0	Finlândia	Transceptor de Radiação Restrita	S	20240821	3A	VANTAGE M, VANTAGE M2	1
 052961806353	20240723		Continental Automotive Technologies GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	S	20261009	18020531		0
 052971806353	20221017		Continental Automotive Technologies GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	S	20241009	18020533		0
@@ -3065,7 +3065,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 076251800900	20200727		Redex Telecomunicacoes Ltda	0	Brasil	Caixa Terminal Óptica Aérea	E		CTO-16S		1
 076261801194	20190124		Trw Automotive Electronics	0	Reunião	Equipamento de Radiocomunicação de Radiação Restrita	S	20201211	610490		0
 076331811840	20181122		Shanghai Baud Data Communication Co., Ltd	0	China	Equipamento de Rede de Dados	E		S2200PB Series POE Switches	BDCOM S2210PB, BDCOM S2218PB, BDCOM S2226PB	0
-076341803445	20250115		Lego System A/S	0	Dinamarca	Transceptor de Radiação Restrita	S	20261025	HUB NO.4		0
+076341803445	20261230		Lego System A/S	0		Transceptor de Radiação Restrita	E	20281025	HUB NO.4		0
 076351803445	20250115		Lego System A/S	0	Dinamarca	Transceptor de Radiação Restrita	S	20261026	HANDSET NO.2		0
 076361809891	20181221		Texas Instruments Incorporated	1	Estados Unidos	Transceptor de Radiação Restrita	S	20221018	WL18MODGB	Test Grade:01, WL18MODGB	1
 076371803445	20181213		Lego System A/S	0	Dinamarca	Transceptor de Radiação Restrita	S	20241026	JAJUR1	JAJUR1	0

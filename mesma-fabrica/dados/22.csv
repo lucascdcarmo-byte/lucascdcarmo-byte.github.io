@@ -1654,7 +1654,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 074652206297	20220607	candide	Dongguan L C Technology Co., Ltd	0	China	Equipamento de Radiocomunicação de Radiação Restrita	E	20260603	409244		0
 074662214028	20220722		Shenzhen Guangxun Lishen Technology Co., LTD	0	China	Acessório p/ Telefone Móvel Celular do tipo Bateria Auxiliar	S	20240717	HS-950		0
 074682214028	20220722		Shenzhen Guangxun Lishen Technology Co., LTD	0	China	Acessório p/ Telefone Móvel Celular do tipo Bateria Auxiliar	S	20240717	HS-952		0
-074692206998	20220520		Streamax Technology Co., Ltd.	0	China	Estação Terminal de Acesso	S	20260513	M1N-TKH0401		0
+074692206998	20261230		Streamax Technology Co., Ltd.	0		Estação Terminal de Acesso	E	20280513	M1N-TKH0401		0
 074702212298	20220526		Dawnergy Technologies (Shanghai) Co., Ltd.	0	China	Cabo de Fibras Ópticas	E	20280516	COA-BLI A/B-MF-20-LSZH		0
 074712205418	20220630		Shenzhen Huntkey Electric Co., Ltd.	0	China	Carregador para Telefone Celular	S	20240628	VCB3HAEH, VCB3HDEH		0
 074722207100	20220722		Honeywell Process Solutions	0	Estados Unidos	Transceptor de Radiação Restrita	S	20240530	FDAP3P, PCAP3A, PCAP3D		1
@@ -2221,7 +2221,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 095522201350	20220628		Nokia Solutions and Networks Oy	0	Finlândia	Transceptor para Estação Rádio Base	E	20280623	AWHQE		1
 095542208722	20220627		Hoymiles Power Electronics Inc.	0	China	Equipamento de Radiocomunicação de Radiação Restrita	E	20260620	HMS101		0
 095562206998	20261209		Streamax Technology Co., Ltd.	0	China	Estação Terminal de Acesso	E	20280614	M1N-TKH0401		0
-095572214906	20241003		Acton Industria e Comercio de Eletroeletronicos Ltda	0	Brasil	Dispositivo de Operação Periódica	E	20260615	Botoeira 1 botão sem fio 433MHz, Botoeira 2 botões sem fio 433MHz, Controle Remoto Self, TX UNO		1
+095572214906	20261230		Acton Industria e Comercio de Eletroeletronicos Ltda	0		Dispositivo de Operação Periódica	E	20280615	Botoeira 1 botão sem fio 433MHz, Botoeira 2 botões sem fio 433MHz, Controle Remoto Self, TX UNO		1
 095582204444	20240627		Hangzhou Hikvision Digital Technology Co., Ltd.	0	China	Emissor-Sensor de Variação de Campo Eletromagnético	C	20240830	YJP5474-28-1-R		0
 095592204522	20261118		Byd Auto Industry Company Limited	0		Estação Terminal de Acesso	E	20280719	DiLink 3.0F, MTCF03		0
 095602204858	20220628		Datalogic S.R.L.	0	Itália	Equipamento de Radiocomunicação de Radiação Restrita	S	20240620	WLC4190-BK-433, WLC4190-HC-433, WLC4190-WH-433		0
@@ -3162,10 +3162,10 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 131632214786	20220811		Shenzhen Shanjing Power Supply Co., Ltd.	0	China	Carregador para Telefone Celular	S	20240810	ZY125, ZY129, ZY135, ZY150, ZY155, ZY159	ZY126-V, ZY127-G, ZY128-C, ZY130-V, ZY131-G, ZY132-C, ZY136-V, ZY137-G	0
 131642201993	20221219		Apple Inc.	0	Estados Unidos	Estação Terminal de Acesso	S	20261018	A2843		0
 131652201993	20261229		Apple Inc.	0		Transceptor de Radiação Restrita	E	20281018	A2696		0
-131662201993	20221024		Apple Inc.	0	Estados Unidos	Estação Terminal de Acesso	S	20261018	A2757		0
+131662201993	20261230		Apple Inc.	0		Estação Terminal de Acesso	E	20281018	A2757		0
 131672201993	20261217		Apple Inc.	0		Transceptor de Radiação Restrita	E	20281018	A2759		0
 131682201993	20261217		Apple Inc.	0		Transceptor de Radiação Restrita	E	20281018	A2436		0
-131692201993	20221020		Apple Inc.	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	S	20261018	A2761		0
+131692201993	20261230		Apple Inc.	0		Estação Terminal de Acesso	E	20281018	A2761		0
 131712201993	20221024		Apple Inc.	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	S	20261018	A2437		0
 131732203589	20260715	positivo	Positivo Tecnologia S.A.	0	Brasil	Carregador para Telefone Celular	E	20280822	CR-P10SB-BA, CR-P10SB-PR		1
 131742204902	20250312		Hyundai Mobis Co., Ltd	0	Coreia do Sul	Dispositivo de Operação Periódica	S	20260808	RKE-4F45		0
@@ -4480,7 +4480,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 185952212750	20221117		Dongguan Xinmai Electronic Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20241107	GS-14	14YK, InPods 14, V99, inPods 12 (amarelo), inPods 12 (azul), inPods 12 (rosa), inPods 12 (verde)	0
 185962212750	20221124		Dongguan Xinmai Electronic Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20241116	GS-15	i11, i15 Pods	0
 185972212750	20221121		Dongguan Xinmai Electronic Technology Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20241110	GS-16	Pods 5, Pods PRO 5, Pro 4 (Black), Pro 4 (White), Pro 6	0
-186012212356	20221103		Wertco Ind., Com. e Serv. de Manut. em Bombas de Abastecimento	0	Brasil	Sistemas de Identificação por Radiofrequências	E	20261101	Famílias CLH, CHHS, CHH e CHI		1
+186012212356	20261230		Wertco Industria, Comercio e Servicos em Bombas de Abastecimento de Combustiveis, Importacao e Exportacao Ltda.	0		Transceptor de Radiação Restrita	E	20281101	Famílias CLH, CHHS, CHH e CHI		1
 186032214059	20230324		Guangdong Openmind Precision Co., Ltd.	0	China	Equipamento de Radiocomunicação de Radiação Restrita	S	20241103	YX-4T152-3	STN-017A, STN-017B, STN-017C, STN-017D, STN-017E, STN-017F, STN-017G, STN-017H	0
 186042215248	20250210		Würth Elektronik eiSos GmbH & Co. KG	0	Alemanha	Transceptor de Radiação Restrita	E	20270301	AMB2524		0
 186482210638	20250127	kabum	Guangdong Simpact Technology Corp.	0	China	Cabo para Transmissão de Dados	S	20261202	KBSAJ001	Azul-305 Metros, Cabo de rede Cat6 KaBuM! Smart 500	0
