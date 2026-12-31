@@ -1,29 +1,52 @@
 name: Vence Quando
 on:
+  schedule:
+    - cron: '23 9 * * 1'
   workflow_dispatch:
   push:
     branches: [main]
     paths: ['.github/vence-quando/**']
 permissions:
   contents: write
+  pages: write
+  actions: read
 concurrency:
   group: vence-quando
 jobs:
   lista:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
       - name: Abrir o site
-        run: git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
-      - name: Coletar
-        run: node .github/vence-quando/coleta.js
-      - name: Guardar para teste
         run: |
+          git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+          git fetch -q --depth 1 origin vq-dados && git show FETCH_HEAD:cnpj.json > /tmp/vq-cache.json || true
+      - name: Ler a Anvisa e a Anatel
+        run: node .github/vence-quando/gera.js /tmp/vq-saida || touch /tmp/vq-parado
+      - name: Gravar a lista
+        run: |
+          if [ -f /tmp/vq-parado ]; then exit 0; fi
+          mkdir -p /tmp/w && cd /tmp/w && git init -q . && git config user.name robo && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          cp /tmp/vq-saida/{chave.json,lista.bin,planilha.bin,cnpj.json,resumo.json} . && git add -A && git commit -q -m "Lista da semana"
+          git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:vq-dados || echo "::warning::Não consegui gravar a lista"
+      - name: Atualizar a página
+        run: |
+          if [ -f /tmp/vq-parado ] || [ ! -f .github/vence-quando/pagina.js ]; then exit 0; fi
+          node .github/vence-quando/pagina.js /tmp/vq-saida vence-quando
           git config user.name robo
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git checkout -q --orphan vq-teste
-          git rm -rfq --cached .
-          mkdir -p /tmp/w && cd /tmp/w && git init -q . && git config user.name robo && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          cp /tmp/vq/* . && git add -A && git commit -q -m teste && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:vq-teste
+          git add -A vence-quando
+          if git diff --cached --quiet; then echo "::notice::Página sem mudança"; exit 0; fi
+          git commit -q -m "Vence Quando: prazos da semana"
+          if git pull -q --rebase && git push -q; then
+            sleep 25
+            n=$(curl -s -H "Authorization: Bearer ${GH_TOKEN}" "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/runs?head_sha=$(git rev-parse HEAD)" | grep -c 'pages build and deployment') || true
+            if [ "${n:-0}" = 0 ]; then
+              n=$(curl -s -o /dev/null -w 'pedida %{http_code}' -X POST -H "Authorization: Bearer ${GH_TOKEN}" -H 'Accept: application/vnd.github+json' "https://api.github.com/repos/${GITHUB_REPOSITORY}/pages/builds")
+            fi
+            echo "::notice::Página gravada, publicação: ${n}"
+          else
+            echo "::warning::Não consegui gravar a página"
+          fi
