@@ -1,0 +1,29 @@
+name: Vence Quando
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/vence-quando/**']
+permissions:
+  contents: write
+concurrency:
+  group: vence-quando
+jobs:
+  lista:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Abrir o site
+        run: git clone -q --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - name: Coletar
+        run: node .github/vence-quando/coleta.js
+      - name: Guardar para teste
+        run: |
+          git config user.name robo
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git checkout -q --orphan vq-teste
+          git rm -rfq --cached .
+          mkdir -p /tmp/w && cd /tmp/w && git init -q . && git config user.name robo && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          cp /tmp/vq/* . && git add -A && git commit -q -m teste && git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:vq-teste
