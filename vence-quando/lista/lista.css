@@ -1,0 +1,30 @@
+.fio{background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#porta{min-height:78vh}
+#porta h1{max-width:16ch}
+#entra{margin-top:28px;max-width:460px}
+#entra label{display:block;font-weight:600;margin:16px 0 6px}
+#entra input,.filtros input,.filtros select{width:100%;height:52px;padding:0 14px;background:#fff;border:2px solid var(--tinta);border-radius:8px}
+#entra .bt{margin-top:22px;width:100%}
+#entra .bt[disabled],#planilha[disabled]{opacity:.6;cursor:progress}
+#mesa{background:var(--papel);padding:34px 0 64px;min-height:80vh}
+.cab{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center}
+.cab h1{font-size:clamp(28px,3.6vw,42px);max-width:24ch}
+.cab .bt{min-height:52px}
+.filtros{display:grid;grid-template-columns:minmax(0,2.2fr) repeat(4,minmax(0,1fr));gap:12px 14px;margin-top:24px}
+.filtros label{font-weight:600;font-size:16px}
+.filtros input,.filtros select{height:46px;margin-top:4px;border-width:1px;font-weight:400;font-size:16px}
+#conta{font-size:17px;color:var(--tinta);margin-top:20px}
+#mesa .rola{margin-top:12px}
+#tab{font-size:16px}
+#tab td,#tab th{padding:10px 16px 10px 0}
+#tab .e{background:none;border:0;padding:0;text-align:left;font-weight:600;cursor:pointer;text-decoration:underline;text-decoration-color:var(--linha);text-underline-offset:4px}
+#tab .e:hover{text-decoration-color:currentColor}
+#tab small{font-size:14px}
+#tab td.n{white-space:nowrap}
+#tab .det td{padding:0 0 18px;border-bottom:2px solid var(--tinta)}
+#tab .det ul{list-style:none;margin:0;padding:0}
+#tab .det li{display:grid;grid-template-columns:104px minmax(0,1fr) minmax(0,330px);gap:2px 20px;padding:8px 0;border-top:1px solid var(--linha)}
+#tab .det span{color:var(--fraco);font-size:14px}
+.mais{margin-top:22px}
+@media(max-width:900px){.filtros{grid-template-columns:repeat(2,minmax(0,1fr))}.filtros label:first-child{grid-column:1/-1}#tab .det li{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.cab .bt{width:100%}#tab th:nth-child(2),#tab td:nth-child(2),#tab th:nth-child(3),#tab td:nth-child(3){display:none}#tab .det td{display:table-cell!important}}

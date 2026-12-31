@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-p="marca-vq-lista">
+<head>
+<meta charset="utf-8">
+<title>Lista da semana, Vence Quando</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c4e6db">
+<link rel="icon" href="../icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../estilo.css">
+<link rel="stylesheet" href="lista.css">
+</head>
+<body>
+<header class="topo"><div class="m"><a class="nome" href="../">Vence Quando</a><nav aria-label="Conta"><button id="sair" class="fio" hidden>Sair</button></nav></div></header>
+<main>
+<section class="abre" id="porta"><div class="m">
+<h1>Abrir a lista da semana</h1>
+<p class="lead">Use o e-mail da compra e o código da transação, que começa com HP e está no e-mail da Hotmart. Vale em um aparelho por vez.</p>
+<form id="entra" novalidate>
+<label for="email">E-mail da compra</label><input id="email" type="email" autocomplete="email" required>
+<label for="codigo">Código da transação</label><input id="codigo" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="HP0000000000" required>
+<button class="bt" id="ir">Entrar</button>
+<p class="erro nota" id="aviso" role="alert"></p>
+</form>
+<p class="nota">Ainda não assina? <a href="../#lista">Veja o que vem na lista</a>.</p>
+</div></section>
+<section id="mesa" hidden>
+<div class="m cab"><h1 id="tit"></h1><button class="bt" id="planilha">Baixar planilha</button></div>
+<form class="m filtros" id="filtros">
+<label>Procurar<input id="f-q" type="search" placeholder="Empresa, CNPJ, cidade ou produto"></label>
+<label>Estado<select id="f-uf"><option value="">Todos</option></select></label>
+<label>Porte<select id="f-po"><option value="">Todos</option><option value="1">Micro</option><option value="3">Pequena</option><option value="5">Média ou grande</option></select></label>
+<label>Tipo<select id="f-o"><option value="">Todos</option><option value="M">Cosmético notificado</option><option value="L">Saneante notificado</option><option value="K">Cosmético registrado</option><option value="S">Saneante registrado</option><option value="D">Dispositivo médico</option><option value="T">Homologação Anatel</option></select></label>
+<label>Prazo<select id="f-d"><option value="">Todos</option><option value="30">Vence em 30 dias</option><option value="90">Vence em 90 dias</option><option value="180">Vence em 180 dias</option><option value="J">Renovação aberta agora</option><option value="P">Prazo de renovação encerrado</option><option value="X">Negado, encerrado ou em exigência</option></select></label>
+</form>
+<div class="m"><p id="conta" class="nota" role="status"></p><div class="rola"><table id="tab"><thead><tr><th scope="col">Empresa</th><th scope="col">Cidade</th><th scope="col">Porte</th><th scope="col">Produtos</th><th scope="col">Primeira data</th></tr></thead><tbody></tbody></table></div><button class="bt mais" id="mais" hidden>Mostrar mais empresas</button><p class="nota">Um pedido recente pode demorar a aparecer nos dados abertos. Confira o processo no site do órgão antes de procurar a empresa.</p></div>
+</section>
+</main>
+<script src="../conta.js" defer></script>
+<script src="lista.js" defer></script>
+</body>
+</html>
