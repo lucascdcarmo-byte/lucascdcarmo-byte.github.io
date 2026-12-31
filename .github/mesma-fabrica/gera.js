@@ -3,7 +3,7 @@ const {abreZip,csv,norm,chaveFab,limpa}=require('./base.js'),MARCAS=require('./m
 const LISTA='https://www.anatel.gov.br/dadosabertos/paineis_de_dados/certificacao_de_produtos/produtos_certificados.zip';
 const BASE='https://lucascdcarmo-byte.github.io/mesma-fabrica/',SAI=path.resolve(process.argv[3]||path.join(__dirname,'../../mesma-fabrica'));
 const DESDE='20220101',MIN_FAB=3,MIN_REG=5;
-const MODULO=/\b(tuya|ai-?link|fn-?link|gaoshengda|azurewave|espressif|quectel|fibocom|simcom|murata|u-?blox|telit|realtek|mediatek|laird|silex|nordic semi|texas instruments|cypress|infineon|ampak|bl-?link|b-link|ai-thinker|bilian|intel corp|altobeam|stmicro|telink|feasycom|broadcom|skylab|china dragon|shikun|qingdao intelligent)/i;
+const MODULO=/\b(tuya|ai-?link|fn-?link|gaoshengda|azurewave|espressif|quectel|fibocom|simcom|murata|u-?blox|telit|realtek|mediatek|laird|silex|nordic semi|texas instruments|cypress|infineon|ampak|bl-?link|b-link|ai-thinker|bilian|intel corp|altobeam|stmicro|telink|feasycom|broadcom|skylab|china dragon|shikun|qingdao intelligent|qingdao hisense commun|beken|jieli|bluetrum)/i;
 const OUTRA=/\b(dji|hmd global|infinix|anker|razer|honor device|huawei|juniper)\b/i;
 const titulo=s=>{s=s.replace(/ - \d+$/,'');return /[a-z]/.test(s)?s:s.toLowerCase().replace(/(^|[\s(\-&.,\/])([a-zà-ú])/g,(_,a,b)=>a+b.toUpperCase()).replace(/\b(Sz|Dji|Tcl|Zte|Pax|Xgd|Boe|Rgb|Usa|Hk|Jvc|Ldnio|Uab|Sia)\b/g,x=>x.toUpperCase())};
 const vale=x=>/[a-z0-9]/i.test(x)&&!/^(n\/?a|n[aã]o se aplica|nenhum|sem|vide.*|-+)$/i.test(x);
