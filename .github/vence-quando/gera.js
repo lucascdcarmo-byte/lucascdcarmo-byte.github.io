@@ -1,12 +1,10 @@
 const fs=require('fs'),path=require('path'),zlib=require('zlib'),crypto=require('crypto');
-const {anvisa,anatel,soma,fimMes,mes}=require('./nucleo.js'),{planilha}=require('./xlsx.js'),{enriquece}=require('./empresas.js'),{nota}=require('./fontes.js');
+const {anvisa,anatel,soma,fimMes,mes}=require('./nucleo.js'),{planilha}=require('./xlsx.js'),{enriquece}=require('./empresas.js'),{nota}=require('./fontes.js'),{empresa,cidade}=require('./nomes.js');
 const hoje=process.env.VQ_HOJE||new Date(Date.now()-3*36e5).toISOString().slice(0,10),SAI=process.argv[2]||'/tmp/vq-saida';
 const TIPO={M:'Cosmético notificado',K:'Cosmético registrado',L:'Saneante notificado',S:'Saneante registrado',D:'Dispositivo médico',T:'Homologação Anatel'};
 const PORTE={1:'Micro',3:'Pequena',5:'Média ou grande'};
 const cru=(a,b)=>a<b?-1:a>b?1:0,br=d=>d?d.slice(8)+'/'+d.slice(5,7)+'/'+d.slice(0,4):'';
 const dias=(a,b)=>Math.round((Date.parse(b)-Date.parse(a))/864e5);
-const MIN=new Set(['de','da','do','das','dos','e','em','para','com']);
-const titulo=s=>/[a-zà-ú]/.test(s)?s:s.toLowerCase().replace(/[^\s\-\/.,&()]+/g,(w,i)=>i&&MIN.has(w)?w:w.charAt(0).toUpperCase()+w.slice(1)).replace(/\b(Ltda|Me|Epp|Eireli|Sa|S\.a|S\/a)\b\.?/gi,x=>/^ltda/i.test(x)?'Ltda.':x.toUpperCase()).replace(/\.\./g,'.');
 const fazer=r=>{
   if(r.o==='M')return 'Migrar para o Solicita até o vencimento';
   if(r.o==='L')return 'Declarar interesse até o vencimento';
@@ -25,12 +23,12 @@ const fazer=r=>{
   const G=new Map();
   for(const r of todos){const k=r.cnpj.slice(0,8);let g=G.get(k);if(!g)G.set(k,g={k,cn:new Map(),no:new Map(),it:[]});g.cn.set(r.cnpj,(g.cn.get(r.cnpj)||0)+1);g.no.set(r.emp,(g.no.get(r.emp)||0)+1);g.it.push(r)}
   const maior=m=>[...m].sort((a,b)=>b[1]-a[1]||cru(a[0],b[0]))[0][0];
-  const E=[...G.values()];for(const g of E){g.cnpj=maior(g.cn);g.nome=titulo(maior(g.no))}
+  const E=[...G.values()];for(const g of E){g.cnpj=maior(g.cn);g.nome=empresa(maior(g.no))}
   let cache={};try{cache=JSON.parse(fs.readFileSync(process.env.VQ_CACHE||'/tmp/vq-cache.json','utf8'))}catch(e){}
   const R=await enriquece(E.map(g=>g.cnpj).sort(),cache,hoje,+(process.env.VQ_LIMITE||1500)*1000);
   let fechadas=0;
-  for(const g of E){const v=R.de(g.cnpj)||['','',0,0,0,''];g.uf=v[0];g.cid=titulo(v[1]);g.po=v[2];g.sit=v[3];g.nat=v[4];if(v[5]&&!/\d{8,}/.test(v[5]))g.nome=titulo(v[5]);
-    g.fora=(g.sit&&g.sit!==2)||g.nat===2135||g.nat===4120?1:0;if(g.fora)fechadas++}
+  for(const g of E){const v=R.de(g.cnpj)||['','',0,0,0,''];g.uf=v[0];g.cid=cidade(v[0],v[1]);g.po=v[2];g.sit=v[3];g.nat=v[4];if(v[5]&&!/\d{8,}/.test(v[5]))g.nome=empresa(v[5]);
+    g.fora=(g.sit&&g.sit!==2)||g.nat===2135||g.nat===4120||/\bFALID[OA]\b/i.test(v[5])?1:0;if(g.fora)fechadas++}
   const L=E.filter(g=>!g.fora);
   for(const g of L){
     g.lead=g.it.filter(serve).sort((a,b)=>cru(a.v,b.v)||cru(a.o,b.o)||cru(a.nome,b.nome));
@@ -58,7 +56,7 @@ const fazer=r=>{
     ['Limites'],
     ['Os dados da Anvisa são atualizados todo dia, mas um pedido recente pode demorar a aparecer. Confira o processo no site da Anvisa antes de falar com a empresa.'],
     ['Produto com o mesmo nome já refeito pela mesma empresa foi retirado. Produto refeito com outro nome pode continuar na lista.'],
-    ['Empresa baixada ou inapta na Receita e empresário individual ficaram de fora.'],[''],
+    ['Empresa baixada, inapta ou falida e empresário individual ficaram de fora.'],[''],
     ['Fontes: dados abertos da Anvisa e da Anatel; cadastro CNPJ da Receita Federal. O Vence Quando não tem vínculo com esses órgãos.']];
   const abas=[
     {nome:'Empresas',colunas:[...baseE,['Vence em 30 dias',11],['De 31 a 90 dias',11],['De 91 a 180 dias',11],['Depois de 180 dias',12],['Prazo perdido, negado ou suspenso',16],['Cosméticos',12],['Saneantes',12],['Dispositivos médicos',12],['Anatel',10],['Próximo vencimento',14]],linhas:P.map(g=>[...emp(g),g.d30,g.d90,g.d180,g.d365,g.ruim,g.c,g.l,g.d,g.t,g.px])},
@@ -79,7 +77,7 @@ const fazer=r=>{
     const d=await deriva(g.k),i=d.subarray(32).toString('hex');
     const v=g.it.filter(r=>r.o!=='T'||r.s==='V'||r.s==='U').sort((a,b)=>cru(a.v,b.v)||cru(a.o,b.o)||cru(a.nome,b.nome));
     const M={};for(const r of v){const m=r.v.slice(0,7);(M[m]=M[m]||{})[r.o]=(M[m][r.o]||0)+1}
-    const t=Buffer.from(JSON.stringify({n:titulo(maior(g.no)),m:M,i:v.slice(0,25).map(r=>[r.o,r.n||r.p,r.nome.slice(0,90),r.v,r.ate,r.s,r.de])}));
+    const t=Buffer.from(JSON.stringify({n:empresa(maior(g.no)),m:M,i:v.slice(0,25).map(r=>[r.o,r.n||r.p,r.nome.slice(0,90),r.v,r.ate,r.s,r.de])}));
     const z=zlib.deflateRawSync(t,{level:9}),iv=crypto.createHmac('sha256',d.subarray(0,32)).update(z).digest().subarray(0,12);
     (S[i.slice(0,2)]=S[i.slice(0,2)]||{})[i.slice(2,18)]=fecha(z,d.subarray(0,32),iv).toString('base64');
   };
