@@ -911,7 +911,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 041092111034	20250529		Sonova AG	0	Suíça	Transceptor de Radiação Restrita	E	20270405	Phonak Naída P-PR, Stride B-PR, Stride B-PR Flex: Trial, Stride B-UP, Stride B-UP Flex: Trial	Phonak Naída P-PR Trial, Phonak Naída P30-PR, Phonak Naída P50-PR, Phonak Naída P70-PR, Phonak Naída P90-PR, Stride B1-PR, Stride B1-UP, Str	0
 041122111695	20230804		Minelab Electronics Pty Ltd	0	Austrália	Equipamento de Radiocomunicação de Radiação Restrita	S	20250325	GPX5000		1
 041192108729	20230731	dm-toys	Guangdong Loongon Animation&Culture Co.,Ltd.	0	China	Transceptor de Radiação Restrita	S	20250524	HT-TX2.4G24, HT-TX2.4G24C		0
-041202105908	20230704		Check Point Software Technologies, Ltd.	0	Israel	Transceptor de Radiação Restrita	E	20250318	V-80W	1530/1550	1
+041202105908	20230704		Check Point Software Technologies Ltd.	0	Israel	Transceptor de Radiação Restrita	E	20250318	V-80W	1530/1550	1
 041292108729	20230628	dm-toys	Guangdong Loongon Animation&Culture Co.,Ltd.	0	China	Equipamento de Radiocomunicação de Radiação Restrita	S	20250415	JG-3403T - (49MHz)		0
 041302105908	20210406		Check Point Software Technologies Ltd.	0	Israel	Equipamento de Rede de Dados	E		V-80	1530/1550	1
 041312106140	20210329		Trimble Inc.	0	Estados Unidos	Estação Terminal de Acesso	S	20220325	ILR-32A, PFE-32A, PR-32A, PR-32iA, RG-32A		1
@@ -2131,7 +2131,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 089392103257	20260911		Huawei Technologies Co. Ltd	0	China	Multiplex Óptico WDM	E	20270618	OptiX OSN 1800 II TP, OptiXtrans E6608T		1
 089402104042	20260327		Banner Engineering Corp.	0	Estados Unidos	Equipamento de Radiocomunicação de Radiação Restrita	E	20280108	Q130RA	Q130RA	0
 089412113973	20210707		Manufacture Française des Pneumatiques Michelin	0	França	Transceptor de Radiação Restrita	S	20230621	MTC-V1		0
-089422114039	20240829		Abbott Automation Solutions GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	E	20270901	CrossSwitch, Switch 90 TAM	GLP CROSSSWITCH, GLP DESVIO DE PISTA EM "X", GLP PISTA CUR 90 GRAUS ENTR MOD CAM TAC, GLP SWITCH 90 TAM, GLP12152 CROSSSWITCH, GLP12156 SWIT	0
+089422114039	20240829		Abbott Automation Solutions GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	E	20270901	CrossSwitch, Switch 90 TAM	GLP CROSSSWITCH, GLP DESVIO DE PISTA EM "X, GLP PISTA CUR 90 GRAUS ENTR MOD CAM TAC, GLP SWITCH 90 TAM, GLP12152 CROSSSWITCH, GLP12156 SWITC	0
 089432114039	20240828		Abbott Automation Solutions GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	E	20270902	AccessPoint center, AccessPoint left, AccessPoint right	GLP ACCESSPOINT CENTER, GLP ACCESSPOINT LEFT, GLP ACCESSPOINT RIGHT, GLP PONTO DE ACESSO A DIREITA, GLP PONTO DE ACESSO A ESQUERDA, GLP PONT	0
 089442114039	20241025		Abbott Automation Solutions GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	E	20270901	ChargeLane m	GLP CHARGELANE M, GLP LINHA DE CARREG DE BAT CARROS PRIMAR, GLP12553 CHARGELANE M	0
 089452114039	20240913		Abbott Automation Solutions GmbH	0	Alemanha	Sistemas de Identificação por Radiofrequências	E	20270901	PassPoint	GLP PASSPOINT, GLP PONTO DE PASSAGEM, GLP12191 PASSPOINT	0

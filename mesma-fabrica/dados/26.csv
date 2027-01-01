@@ -5330,7 +5330,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 069922617795	20260814		Geomate Positioning Pte. Ltd.	0	Singapura	Transceptor de Radiação Restrita	E	20280724	GS60		0
 069942612414	20261005		New Wing Interconnect Technology (Bac Giang) Co.	0	Vietnã	Sistemas Operando nas Faixas de RF Ultra Larga	E	20280826	KF01		0
 069952609185	20260919		Xiaomi Communications Co., Ltd.	0	China	Sistemas de Identificação por Radiofrequências	E	20280828	2609FRA74G		0
-069962609185	20261009		Xiaomi Communications Co., Ltd.	0	China	Bateria de Lítio utilizada em Telefone Celular	E	20261231	BM95		0
+069962609185	20261009		Xiaomi Communications Co., Ltd.	0	China	Bateria de Lítio utilizada em Telefone Celular	S	20261231	BM95		0
 069972612414	20260908		New Wing Interconnect Technology (Bac Giang) Co.	0	Vietnã	Sistemas de Identificação por Radiofrequências	E	20280812	INR01		0
 069982611753	20260915		Zhejiang Dahua Vision Technology Co., Ltd.	0	China	Dispositivo de Operação Periódica	E	20280820	DHI-ARD512-W2		0
 069992618733	20260814		Huizhou Weilong Intelligent Manufacturing Technolo	0	China	Transceptor de Radiação Restrita	E	20280721	F9-5	G37	0
@@ -5696,7 +5696,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 075012603330	20261222		Garmin International Inc.	0		Transceptor de Radiação Restrita	E	20281104	A05196		0
 075022603330	20261216		Garmin International Inc.	0		Transceptor de Radiação Restrita	E	20281023	A05197		0
 075032603330	20261222		Garmin International Inc.	0		Transceptor de Radiação Restrita	E	20281030	A05244		0
-075062613824	20261209		Ugreen Group Limited	0		Transceptor de Radiação Restrita	E	20280908	Ugreen Group		0
+075062613824	20261209		Ugreen Group Limited	0		Transceptor de Radiação Restrita	R	20300909	UGREEN USB-C Receiver G1, Ugreen Group		0
 075092618285	20260928		Wenzhou Morning Electronics Co., Ltd.	0	China	Transceptor de Radiação Restrita	E	20280827	BHT-006 GBW		0
 075112619258	20260831		Quectel Wireless Solutions Co., Ltd.	1	China	Estação Terminal de Acesso	E	20280807	EG912U-GL		0
 075122601729	20261001		Akroz Telematics Ltda	0	Brasil	Estação Terminal de Acesso	E	20280810	VIRLOC 08 BT, VIRLOC 08 ECO, VIRLOC 08 FULL, VIRLOC 08 MID		1

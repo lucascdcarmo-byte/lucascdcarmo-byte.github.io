@@ -12,7 +12,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 000662400160	20260205	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0	Brasil	Equipamento de Radiocomunicação de Radiação Restrita	E	20280206	XAC 4003		1
 000682400160	20261112	intelbras	Intelbras S.a. Industria de Telecomunicacao Eletronica Brasileira	0		Equipamento de Rede de Dados	E	20290228	S1108F		1
 000692402673	20240118		Shanghai High-Flying Electronics Tech. Co., Ltd.	0	China	Transceptor de Radiação Restrita	S	20260102	HF LPT270 0		0
-000712414807	20240408		FinDreams Technology Company Limited	0	China	Carregador Indutivo para Telefone Celular	E	20261231	K3CE-00A	Wireless Charging & Smart Access Module	0
+000712414807	20240408		FinDreams Technology Company Limited	0	China	Carregador Indutivo para Telefone Celular	S	20261231	K3CE-00A	Wireless Charging & Smart Access Module	0
 000722415795	20241010		De' Longhi Appliances S.R.L.	0	Itália	Transceptor de Radiação Restrita	S	20260919	GDV5	VERTUO LATISSIMA	0
 000732401643	20240221	dell	Dell Inc.	0	Estados Unidos	Sistemas de Identificação por Radiofrequências	E	20280122	DWRFID2305		1
 000742405369	20260303		Ativa Solucoes Tecnologicas Industria e Comercio S.A.	0	Brasil	Estação Terminal de Acesso	E	20280103	Horizon IoT A800	C23147	1

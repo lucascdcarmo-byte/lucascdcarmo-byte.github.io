@@ -200,7 +200,7 @@ codigo	data	marca	fabrica	modulo	pais	tipo	situacao	validade	modelo	nome	proprio
 002522508968	20260115		Shenzhen Tenda Technology Co., Ltd.	0	China	ONT - Terminação de Rede Ótica	E	20271219	HG10	HG10C, IP-HG12, IP-HG12V	0
 002532508968	20260205		Shenzhen Tenda Technology Co., Ltd.	0	China	ONT - Terminação de Rede Ótica	E	20280114	HG21	HG21C, IP-HG30, IP-HG30V	0
 002542508968	20260205		Shenzhen Tenda Technology Co., Ltd.	0	China	ONT - Terminação de Rede Ótica	E	20280116	HG15	HG15C, IP-HG15, IP-HG15V	0
-002552501401	20250129		Howen Technologies Co. Ltd	0	Hong Kong	Estação Terminal de Acesso	E	20261231	PTH21, PTH22, PTH23, PTH24	MAXCAM-PRO	0
+002552501401	20250129		Howen Technologies Co. Ltd	0	Hong Kong	Estação Terminal de Acesso	S	20261231	PTH21, PTH22, PTH23, PTH24	MAXCAM-PRO	0
 002562511541	20250213	tramontina	Espressif Systems (Shanghai) Co., Ltd.	1	China	Transceptor de Radiação Restrita	E	20270130	ESP32-S3-WROOM-1		0
 002572510079	20250313		Naim Audio Ltd.	0	Reino Unido	Transceptor de Radiação Restrita	E	20270204	CI-Uniti 102		0
 002592501914	20260113		ZTE Corporation	0	China	ONT - Terminação de Rede Ótica	E	20271215	ZXHN F6705 v3		1
